@@ -1,3 +1,13 @@
+Versão 2.0.87
+
+• World Boss: todo dia às 15:00 e 21:00 um chefe aparece em Argent, Shaitan ou Icicle (aviso 15, 5 e 1 min antes). Prêmio para quem ajudar, bônus para quem der mais dano e para o golpe final.
+• Guerra de Guildas: quarta e domingo, 20:00 às 20:40, na Arena Island. Entre pela Pappa em Argent (Lv 40+). Prêmios para as 3 melhores guildas, MVP e quem ficar até o fim.
+• Novato: kit inicial, prêmios nos níveis 10, 20, 30 e 40 e dicas da fada até o Lv 30.
+• Captain's Journal: 4 conquistas novas e 3 títulos (Leviathan Hunter, Guild Champion, Conqueror).
+• Avisos no Discord: World Boss, Guerra de Guildas, drops lendários, Hexathlon, servidor e patches.
+• Tela de dicas e quadro de atalhos do carregamento atualizados (F1-F12, Timers, Market, VIP, Journal).
+• Correções: o jogo não fecha mais com dois avisos coloridos seguidos; a Pappa volta a mostrar as opções.
+
 Versão 2.0.86
 
 • Captain's Journal (Alt+J ou o ícone da rosa dos ventos embaixo do VIP): recompensa diária de login em 28 dias, missões diárias e semanais, conquistas e ranking.
