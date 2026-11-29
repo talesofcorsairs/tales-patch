@@ -459,3 +459,7 @@ texture/icon/sold1.png
 texture/icon/sold2.png
 texture/icon/sold3.png
 texture/icon/sold4.png
+texture/icon/n7303.png
+texture/icon/n7304.png
+texture/icon/n7305.png
+texture/icon/n7306.png
