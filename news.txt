@@ -1,3 +1,12 @@
+Versão 2.0.89
+
+• World Boss: agora é o Mechanical Magic Robot, todo dia às 21:00 nos arredores de Argent (aviso 15, 5 e 1 min antes). Mais fácil que os chefes antigos.
+• Prêmios do World Boss: ouro, item e EXP (até o Lv 60: 15% do nível para quem ajudar, 25% para quem der mais dano e 20% para o golpe final; acima do Lv 60, 1%). Cada peça Lv 45 de chefe da sua classe tem 1% de chance.
+• O anúncio mostra o top 3 de dano e o golpe final. Quem der o golpe final ganha a conquista e o título Colossus Breaker.
+• Drop lendário: todo equipamento com menos de 1% de chance agora é anunciado para o servidor e aparece dourado no Mob Info.
+• Mob Info: janela maior, com até 12 itens, nomes mais longos e o nome inteiro ao passar o mouse.
+• O minimapa da Guerra de Guildas mostra Arena Island (antes aparecia PKmap).
+
 Versão 2.0.88
 
 • VIP Club: preços novos das doações. Cada pacote dá os mesmos IMPs e pontos VIP; agora R$ 1,40 ou US$ 0,40 = 1 ponto VIP. A janela do VIP (Alt+V) mostra o valor novo.
