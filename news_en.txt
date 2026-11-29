@@ -1,3 +1,7 @@
+Version 2.0.99
+
+• Loading screen: the shortcuts board now shows the Timers (Alt+T).
+
 Version 2.0.98
 
 • Below the minimap you now see your ping (with signal bars), your FPS and the server time (Brasília time, the one used by the events).

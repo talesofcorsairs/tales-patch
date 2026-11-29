@@ -1,3 +1,7 @@
+Versão 2.0.99
+
+• Tela de carregamento: o quadro de atalhos agora mostra o Timers (Alt+T).
+
 Versão 2.0.98
 
 • Embaixo do minimapa agora aparecem o ping (com barrinhas de sinal), o FPS e a hora do servidor (horário de Brasília, o dos eventos).
