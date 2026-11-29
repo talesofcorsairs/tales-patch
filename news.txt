@@ -1,3 +1,7 @@
+Versão 2.0.91
+
+• Launcher: o painel agora se chama Mapas e Eventos e mostra o World Boss (todo dia às 21:00, arredores de Argent) e a Guerra de Guildas (quarta e domingo às 20:00), com a contagem para abrir. Sacred War e Mini Sacred War ficaram numa linha só (mesmo horário).
+
 Versão 2.0.90
 
 • Discord: o ícone do Discord no launcher agora abre o convite do servidor. Entre para receber os avisos de eventos e patches e falar com a comunidade.
