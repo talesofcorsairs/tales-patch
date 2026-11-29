@@ -1,3 +1,9 @@
+Versión 2.0.98
+
+• Debajo del minimapa ahora aparecen el ping (con barras de señal), los FPS y la hora del servidor (hora de Brasilia, la de los eventos).
+• Timers: cada jefe y mini jefe aparece con su foto, que se ve apagada cuando no está vivo.
+• Alt+T abre y cierra los Timers.
+
 Versión 2.0.97
 
 • 4 alas nuevas en la Wing Chest: Rose Butterfly Wings (rosa), Twilight Angelic Wings (morada), Crimson Angelic Wings (roja) y Obsidian Gold Wings (grande, negra y dorada). Cada una sale con un 6% de probabilidad y solo viene de la Wing Chest, que ahora tiene 14 alas. Las Fallen siguen con un 5% cada una.

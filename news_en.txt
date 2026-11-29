@@ -1,3 +1,9 @@
+Version 2.0.98
+
+• Below the minimap you now see your ping (with signal bars), your FPS and the server time (Brasília time, the one used by the events).
+• Timers: every boss and mini boss now shows its picture, greyed out when it is not alive.
+• Alt+T opens and closes the Timers.
+
 Version 2.0.97
 
 • 4 new wings in the Wing Chest: Rose Butterfly Wings (pink), Twilight Angelic Wings (purple), Crimson Angelic Wings (red) and Obsidian Gold Wings (large, black and gold). Each one has a 6% chance and only comes from the Wing Chest, which now has 14 wings. The Fallen wings stay at 5% each.
