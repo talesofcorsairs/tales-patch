@@ -1048,7 +1048,7 @@ UI_LoadButtonImage( btnTurnright3d, "texture/ui/corsairs/criar_botoes.png", 32, 
 -----------------------------------------------------------------------
 -- 定义临时背包  2006.8.21 by Leo Temp bag
 -----------------------------------------------------------------------
-frmTempBag = UI_CreateForm( "frmTempBag", FALSE, 192, 206, 0, 0, TRUE, FALSE )
+frmTempBag = UI_CreateForm( "frmTempBag", FALSE, 328, 234, 0, 0, TRUE, FALSE )
 UI_ShowForm( frmTempBag, FALSE )
 UI_AddFormToTemplete( frmTempBag, FORM_MAIN )
 UI_FormSetIsEscClose( frmTempBag, TRUE )
@@ -1058,8 +1058,8 @@ UI_SetFormStyle( frmTempBag,1)
 UI_FormSetHotKey( frmTempBag, ALT_KEY, HOTKEY_D )
 
 --加载背景图片
-imgBakTop = UI_CreateCompent( frmTempBag, IMAGE_TYPE, "imgBakTop", 192, 206, 0, 0 )
-UI_LoadImage( imgBakTop, "texture/ui/corsairs/jogador_janelas.png", NORMAL, 192, 206, 200, 0 )
+imgBakTop = UI_CreateCompent( frmTempBag, IMAGE_TYPE, "imgBakTop", 328, 234, 0, 0 )
+UI_LoadImage( imgBakTop, "texture/ui/corsairs/temp_bag.png", NORMAL, 328, 234, 0, 0 )
 
 --Title
 labTitle = UI_CreateCompent( frmTempBag, LABELEX_TYPE, "labTitle", 400, 150, 10, 5 )
@@ -1067,16 +1067,17 @@ UI_SetCaption( labTitle, "")
 UI_SetTextColor( labTitle, COLOR_YELLOW )
 UI_SetLabelExFont( labTitle, DEFAULT_FONT, TRUE, COLOR_BLACK )
 --创建关闭按钮
-btnClose = UI_CreateCompent( frmTempBag, BUTTON_TYPE, "btnClose", 14, 14, 174, 7 )
+btnClose = UI_CreateCompent( frmTempBag, BUTTON_TYPE, "btnClose", 14, 14, 310, 7 )
 UI_LoadButtonImage( btnClose, "texture/ui/ods/PublicC.tga", 14, 14, 116, 175, TRUE )
 UI_SetButtonModalResult( btnClose, BUTTON_CLOSE )
 
 --创建物品表格
-grdTempBag = UI_CreateCompent( frmTempBag, GOODS_GRID_TYPE, "grdTempBag", 184, 305, 7, 36 ) 
+grdTempBag = UI_CreateCompent( frmTempBag, GOODS_GRID_TYPE, "grdTempBag", 314, 144, 7, 36 ) 
 UI_SetGridSpace( grdTempBag, 2, 3 )
-UI_SetGridContent( grdTempBag, 4, 4 )
+UI_SetGridContent( grdTempBag, 4, 8 )
 UI_SetGridUnitSize( grdTempBag, 32, 32 )
 UI_SetMargin( grdTempBag, 21, 4, 0, 0 )
+UI_CreateCompent( frmTempBag, UI3D_COMPENT_TYPE, "d3dTempBag", 2, 2, 0, 0 )
 
 -----------------------------------------------------------------------
 -- 定义精灵结婚面板  2006.8.29 by Leo pet marriage

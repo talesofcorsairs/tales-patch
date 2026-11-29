@@ -328,3 +328,5 @@ texture/ui/corsairs/jornada.wsd
 scripts/table/mapinfo.bin
 texture/ui/corsairs/monstro_info.png
 texture/ui/corsairs/monstro_info.wsd
+texture/ui/corsairs/temp_bag.png
+texture/ui/corsairs/temp_bag.wsd
