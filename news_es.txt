@@ -1,3 +1,7 @@
+Versión 2.0.94
+
+• Todo el launcher en 3 idiomas: botones, panel de mapas y eventos, tasas, estado de la descarga y la ventana de Opciones cambian junto con las noticias al elegir PT, EN o ES arriba.
+
 Versión 2.0.93
 
 • Títulos: cada jefe del juego ahora da su propio título, y cuanto más fuerte el jefe, más bonito el título (Épico, Legendario, Mítico, Divino y Celestial, con brillo, chispas y hasta arcoíris). Nuevos logros: Godslayer, Boss Collector y Bane of Legends.

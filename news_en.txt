@@ -1,3 +1,7 @@
+Version 2.0.94
+
+• Whole launcher in 3 languages: buttons, the maps and events panel, rates, download status and the Options window change along with the news when you pick PT, EN or ES at the top.
+
 Version 2.0.93
 
 • Titles: every boss now gives its own title, and the stronger the boss, the fancier the title (Epic, Legendary, Mythic, Divine and Celestial, with glow, sparks and even rainbow). New achievements: Godslayer, Boss Collector and Bane of Legends.
