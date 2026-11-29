@@ -1,3 +1,7 @@
+Version 2.0.97
+
+• 4 new wings in the Wing Chest: Rose Butterfly Wings (pink), Twilight Angelic Wings (purple), Crimson Angelic Wings (red) and Obsidian Gold Wings (large, black and gold). Each one has a 6% chance and only comes from the Wing Chest, which now has 14 wings. The Fallen wings stay at 5% each.
+
 Version 2.0.96
 
 • 58 new apparel: BOPE, Soldier, Masked, Iron Man, Gladiator, Funny Bunny, Purple Kylin, Dark Kylin, Rockstar, Adventure, Wrestler and Lance pieces (Eternal, Purse, Street, Custom Hat and Custom Hair). All of them work with Apparel Fusion and come from each character's Apparel Chest (Award Center).

@@ -1,3 +1,7 @@
+Versão 2.0.97
+
+• 4 asas novas na Wing Chest: Rose Butterfly Wings (rosa), Twilight Angelic Wings (roxa), Crimson Angelic Wings (vermelha) e Obsidian Gold Wings (grande, preta e dourada). Cada uma sai com 6% de chance e só vem da Wing Chest, que agora tem 14 asas. As Fallen continuam com 5% cada.
+
 Versão 2.0.96
 
 • 58 apparel novos: BOPE, Soldier, Masked, Iron Man, Gladiator, Funny Bunny, Purple Kylin, Dark Kylin, Rockstar, Adventure, Wrestler e peças do Lance (Eternal, Purse, Street, Custom Hat e Custom Hair). Todos podem ser fundidos com o Apparel Fusion e saem nas caixas de apparel de cada personagem (Award Center).
