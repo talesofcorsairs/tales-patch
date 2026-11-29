@@ -1,0 +1,236 @@
+Versión 2.0.92
+
+• Launcher: ¡noticias en 3 idiomas! Elige PT, EN o ES arriba del launcher (la primera vez sigue el idioma de tu Windows).
+• Launcher: Facebook, YouTube, Discord y el Sitio subieron arriba, con medallones dorados nuevos, más grandes y fáciles de ver. La barra de abajo ahora solo muestra el estado y la versión.
+
+Versión 2.0.91
+
+• Launcher: el panel ahora se llama Mapas y Eventos y muestra el World Boss (todos los días a las 21:00, afueras de Argent) y la Guerra de Gremios (miércoles y domingo a las 20:00), con la cuenta regresiva. Sacred War y Mini Sacred War quedaron en una sola línea (mismo horario).
+
+Versión 2.0.90
+
+• Discord: el icono de Discord en el launcher ahora abre la invitación del servidor. Entra para recibir los avisos de eventos y parches y hablar con la comunidad.
+• Sitio: Unique Coral Voucher a 400 créditos en el Award Center, atajos de la Guía actualizados (Alt+J, Alt+R, Alt+C, F1-F12) y noticias de las últimas versiones.
+
+Versión 2.0.89
+
+• World Boss: ahora es el Mechanical Magic Robot, todos los días a las 21:00 en las afueras de Argent (aviso 15, 5 y 1 min antes). Más fácil que los jefes antiguos.
+• Premios del World Boss: oro, un objeto y EXP (hasta el Lv 60: 15% del nivel para quien ayude, 25% para el mayor daño y 20% para el golpe final; por encima del Lv 60, 1%). Cada pieza Lv 45 de jefe de tu clase tiene 1% de probabilidad.
+• El anuncio muestra el top 3 de daño y el golpe final. Quien da el golpe final gana el logro y el título Colossus Breaker.
+• Drop legendario: todo equipo con menos de 1% de probabilidad ahora se anuncia al servidor y aparece dorado en el Mob Info.
+• Mob Info: ventana más grande, con hasta 12 objetos, nombres más largos y el nombre completo al pasar el ratón.
+• El minimapa de la Guerra de Gremios muestra Arena Island (antes aparecía PKmap).
+
+Versión 2.0.88
+
+• VIP Club: precios nuevos de las donaciones. Cada paquete da los mismos IMPs y puntos VIP; ahora R$ 1,40 o US$ 0,40 = 1 punto VIP. La ventana del VIP (Alt+V) muestra el valor nuevo.
+
+Versión 2.0.87
+
+• World Boss: todos los días a las 15:00 y 21:00 aparece un jefe en Argent, Shaitan o Icicle (aviso 15, 5 y 1 min antes). Premio para quien ayude, bono para el mayor daño y para el golpe final.
+• Guerra de Gremios: miércoles y domingo, de 20:00 a 20:40, en Arena Island. Entra por Pappa en Argent (Lv 40+). Premios para los 3 mejores gremios, el MVP y quien se quede hasta el final.
+• Novato: kit inicial, premios en los niveles 10, 20, 30 y 40 y consejos del hada hasta el Lv 30.
+• Captain's Journal: 4 logros nuevos y 3 títulos (Leviathan Hunter, Guild Champion, Conqueror).
+• Avisos en Discord: World Boss, Guerra de Gremios, drops legendarios, Hexathlon, servidor y parches.
+• Pantalla de consejos y cuadro de atajos de la carga actualizados (F1-F12, Timers, Market, VIP, Journal).
+• Correcciones: el juego ya no se cierra con dos avisos de color seguidos; Pappa vuelve a mostrar sus opciones.
+
+Versión 2.0.86
+
+• Captain's Journal (Alt+J o el icono de la rosa de los vientos bajo el VIP): premio diario de conexión en 28 días, misiones diarias y semanales, logros y ranking.
+• Logros: 39 para desbloquear, con puntos, oro y 19 títulos que aparecen sobre tu nombre.
+• Ranking en el juego y en el sitio: nivel, logros, cazadores, cazadores de jefes, riqueza y PvP.
+
+Versión 2.0.85
+
+• Hell: los Abyss Lords ahora sueltan el cofre de armadura Death Soul (Lv75) de tu clase, con la misma probabilidad que el arma (5%). Cada cofre da el set completo.
+
+Versión 2.0.84
+
+• Launcher: barra inferior renovada, alineada con el marco de madera. Iconos de redes más grandes y estado centrado.
+
+Versión 2.0.83
+
+• Wing Chest nueva: abre un ala aleatoria entre 10. Angel Fallen y Dragon Fallen solo salen de ella (5% cada una) y avisan a todo el servidor.
+
+Versión 2.0.82
+
+• Alas nuevas: Angel Fallen Wings y Dragon Fallen Wings, con efecto animado en la espalda (ponlas en la 1ª casilla del inventario).
+• Corrección del motor: los efectos con animación propia ahora se ven bien, sin que el ala parpadee o se tuerza.
+
+Versión 2.0.81
+
+• Herrero Goldie (Argent): ahora hace Combine y Extract Gem. El Combine Master se fue de la ciudad.
+• Extract Gem con ventana nueva: muestra las gemas de la pieza, cuál sale, cómo queda la ranura y el costo. El clic derecho en el inventario coloca los objetos.
+• Fairies Marriage con ventana nueva y detallada: el hada que nace, probabilidad de Junior, atributos de la cría, skills, materiales de la fruta y costo. El NPC Pets de Argent también casa hadas.
+• Angela Junior: casa un Angela para tener la oportunidad (Angela + Angela = 100%). Da atributos x1.2, +3 de Physical Resist y mejor drop que el Mordo Junior.
+• Angela-Egg en el IMP Mall, a 35 IMPs.
+• Forge Materials Seller: Fusion Scroll 50.000 y Fusion Catalyst 100.000. Refining Gem, Great Fusion Catalyst y las gemas Broken/Cracked/Chipped ahora solo salen de drop.
+
+Versión 2.0.80
+
+• VIP Club: el cofre diario se volvió un premio de nivel. Cada nivel VIP paga su premio una vez por cuenta, y quien subió varios niveles toma uno por clic, del menor al mayor (Alt+V, botón "Claim VIP N reward").
+• Premios mucho más grandes: de 100 mil a 3,5 millones de oro, Auto Ration, Hi-Amplifiers desde el VIP 4, Refining Gem en el VIP 2, 5 y 7, IMP Coin Bags en el VIP 5, 6 y 7, cofre de apparel de tu personaje en el VIP 6 y 7, Stabilizer y Catalyst en el VIP 6 y 7 y Lv5 Refining Gem Box en el VIP 7.
+• Los premios van a la Temp Bag: el del VIP 7 necesita 12 casillas libres.
+
+Versión 2.0.79
+
+• Cofres de apparel en el Award Center del sitio: Lance, Carsise, Phyllis y Ami Apparel Chest. Doble clic para ganar un set de apparel aleatorio de ese personaje (de 39 a 42 sets posibles en cada cofre). Necesitas espacio en la mochila para todas las piezas del set.
+
+Versión 2.0.78
+
+• Skills Expert de la mascota en el IMP Mall (pestaña Fairy > Skills): Expert Protection, Berserk, Magic, Recover y Meditation, el nivel más fuerte, a 20 IMPs. Las Standard pasaron a costar 12 IMPs.
+• Un libro de skill más débil ya no baja la skill de la mascota: si ya tiene el mismo nivel o mayor, el libro no se gasta.
+• IMP Mall: la subpestaña Miscellaneous ahora es Utilities, y las alas aparecen en la pestaña Wings. Great Fairy Ration y Great Auto Ration salieron (iguales a las raciones comunes).
+
+Versión 2.0.77
+
+• Monedas de IMP: la nueva pestaña IMP Coins del IMP Mall cambia IMPs por IMP Coin (vale 1 IMP) e IMP Coin Bag (vale 10 IMPs). Puedes vender las monedas en tu puesto o intercambiarlas con otros jugadores, y con doble clic devuelven los IMPs.
+• Frutas especiales en el IMP Mall (pestaña Fairy > Fruits): +2 al atributo de la mascota en cualquier nivel hasta el Lv 62, siempre con éxito.
+• La pestaña Eggs del IMP Mall ahora vende solo el Egg of Mordo.
+
+Versión 2.0.76
+
+• Launcher nuevo: las noticias son más grandes y fáciles de leer, y el estado del servidor pasó al panel de la izquierda, con una luz verde cuando está en línea.
+• Descarga: la barra de abajo es más grande y muestra el porcentaje, la velocidad y cuánto se descargó. El botón se llena de dorado mientras actualiza.
+• Próximos mapas: una luz al lado de cada mapa muestra si está abierto (verde), si abre en menos de 10 minutos (naranja) o si aún falta mucho (apagada).
+• Botones del launcher e iconos de redes más grandes, con destaque al pasar el ratón.
+
+Versión 2.0.75
+
+• Portales: el nombre sobre los portales (Forsaken City, Demonic World, Dark Swamp y otros) ganó una placa nueva, azul oscuro con marco dorado y un remolino girando.
+• Timers: la pestaña Mini Bosses ahora muestra los mini jefes de los círculos de Argent, Andes, Shaitan, Icicle y otros lugares del mapa, con el tiempo para que vuelvan.
+• Jovial, el teletransportador de Argent, ahora también lleva a Abandon Mine Haven.
+• No-EXP Stone: ahora se vende de una en una. Basta 1 en la mochila para no ganar EXP.
+
+Versión 2.0.74
+
+• Alt+V ahora abre y cierra la ventana del VIP Club. Antes abría una ventana antigua sin uso, con letras raras en la pantalla.
+
+Versión 2.0.73
+
+• Si el juego se cierra con un error, ahora guarda un informe más completo en la carpeta log (exception.txt y crash_*.dmp). Envía esos archivos al equipo y el error se corrige más rápido.
+
+Versión 2.0.72
+
+• Gem of Striking (y las versiones Broken, Cracked, Chipped y Great) ahora también se puede forjar en pistolas y arcos, además de los guantes.
+
+Versión 2.0.71
+
+• Consejo nuevo de las gemas: pasa el ratón sobre una gema y mira el bono en el nivel actual, en el siguiente y en el máximo, cuántas necesitas combinar para subir, el nivel máximo y en qué equipos se puede forjar.
+
+Versión 2.0.70
+
+• Puestos: después de abrir el puesto de alguien, su placa recibe un sello verde con visto y se ve más apagada. Así los puestos que aún no miraste llaman la atención. La marca dura 24 horas, y si el vendedor cambia el nombre del puesto vuelve a aparecer como nuevo.
+
+Versión 2.0.69
+
+• Drops legendarios: en el Mob Info, los objetos con 0,01% de probabilidad brillan en dorado con "Legendary".
+• Cuando alguien consigue un drop legendario, todo el servidor se entera: franja dorada arriba de la pantalla, aviso en el chat y ¡fuegos artificiales sobre quien lo consiguió!
+
+Versión 2.0.68
+
+• Consejo nuevo del hada: pasa el ratón sobre la mascota y mira las barras de Stamina y Growth, cuánto dura la comida, cuándo está lista para subir de nivel y cuánto falta para la Fairy Coin, el Elven Signet y el Elven Royal Signet.
+• Avisa cuando el hada tiene hambre (no crece ni da monedas) y cuando no está en la 2ª casilla de la bolsa.
+
+Versión 2.0.67
+
+• Mapa del mundo (Alt+W): los teletransportadores (como Jovial de Argent) aparecen con el icono verde de teletransporte, el mismo del minimapa. El remolino morado queda solo para los portales.
+
+Versión 2.0.66
+
+• Corregido el error que cerraba el juego de repente (ventana "Online" con exception.txt) cuando una ventana se abría o cerraba mientras se dibujaba la pantalla.
+
+Versión 2.0.65
+
+• VIP Club: icono de corona en la esquina de la pantalla, bajo el Market. Los puntos VIP vienen de las donaciones, y el nivel vale para todos los personajes de la cuenta.
+• 7 niveles (Bronze, Silver, Gold, Emerald, Sapphire, Ruby y Legend) con bonos de EXP y drop y título VIP brillando sobre tu nombre.
+• Desde el VIP 1: banco desde cualquier lugar y teletransporte a Argent, Shaitan e Icicle. En el VIP 4 no pierdes EXP al morir, y en el VIP 5 todo el servidor ve cuando entras.
+
+Versión 2.0.64
+
+• Mapa del mundo (Alt+W) con los portales y el nombre de cada uno: "Portal to Abandoned Mine 2", "Portal to Silver Mine 2", "Portal to Lone Tower 1" y todos los demás.
+• Los portales de mazmorras con horario (Forsaken City, Demonic World, Dark Swamp, Gate to Hell) aparecen en dorado en el mapa.
+• Minimapa: los teletransportadores y los portales abiertos aparecen con el icono de portal.
+
+Versión 2.0.63
+
+• Tienda de los NPC nueva, con el mismo estilo del banco y del inventario.
+• Barra de búsqueda en la tienda: escribe el nombre y el objeto aparece al instante, buscando en todas las pestañas.
+• Pestañas All, Weapons, Armor y Others, con 56 casillas a la vista y el nombre del NPC arriba.
+• Los objetos que no puedes pagar quedan con un velo rojo.
+
+Versión 2.0.62
+
+• Barra de atajos: F1 a F12 ahora con la misma letra, más grande y fácil de leer.
+• Pantalla de elegir personaje: botones Enter, Create, Edit, Delete y Exit más grandes y visibles.
+• Login: la ventana "Please wait" aparece debajo de la caja de login, sin tapar los botones.
+
+Versión 2.0.61
+
+• Brillo de la forja aún más fuerte en las armas top: por encima de la suma 13 de los niveles de las gemas el brillo sigue creciendo hasta las 3 gemas nivel 9, pulsando más fuerte y más rápido y con el color más vivo.
+
+Versión 2.0.60
+
+• ¡Los arcos forjados ahora brillan! Todos los arcos ganan el brillo de la forja en el color de la gema, como las otras armas.
+
+Versión 2.0.59
+
+• Barra de atajos más grande: ahora son 12 casillas, de F1 a F12, para poner más skills y objetos.
+• Para cambiar la fila de la barra, usa Tab (o la flecha en la punta derecha de la barra).
+
+Versión 2.0.58
+
+• ¡Brillo de la forja con el color de la gema! Cada gema tiene su color: Rage rojo, Glowing cian, Wind verde, Shadow violeta y así. La gema de nivel más alto pinta la hoja y la segunda pinta las llamas y las chispas.
+• Las armas forjadas con gema de nivel 7 o más tienen el brillo pulsando, más fuerte cuanto mayor el nivel.
+• Las gemas de nivel bajo ahora se ven mucho mejor en el arma.
+
+Versión 2.0.57
+
+• Chat más fácil de leer: fondo más oscuro y el aviso de tormenta solo aparece cuando estás en el mar, en una sola línea.
+• Barra de atajos centrada abajo de la pantalla.
+• Consejos con atajo: pasa el ratón sobre los botones del menú y del minimapa para ver el nombre y la tecla (ej.: Inventory (Alt+E)).
+• Nombres con contorno: los nombres sobre jugadores, NPC y barcos son mucho más nítidos.
+• Zoom en el minimapa: botones + y - en la esquina del mapa.
+
+Versión 2.0.56
+
+• ¡Barra del personaje nueva! Retrato en un medallón dorado, nivel destacado y barras de HP, SP y EXP más grandes y fáciles de leer. La barra de la mascota ganó el mismo estilo.
+
+Versión 2.0.55
+
+• Crear personaje más bonito: el modelo aparece entero y sin fallas (antes, partes traseras del cuerpo pasaban por encima de las delanteras), el pelo quedó más cuidado y el personaje es más grande en el cuadro.
+
+Versión 2.0.54
+
+• ¡Noticias nuevas en el launcher! Cada versión con su título, los temas destacados y desplazamiento con la rueda del ratón.
+
+Versión 2.0.53
+
+• Apparel Fusion: la vista previa muestra la apparel con los atributos correctos del equipo Lv95 (defensa, bonos, nivel y eficacia), igual al objeto que sale de la fusión.
+
+Versión 2.0.52
+
+• ¡Foto del monstruo en el objetivo! El cuadro del objetivo muestra el monstruo de cuerpo entero y animado. La Base de Datos del sitio también ganó la foto de cada monstruo y jefe.
+
+Versión 2.0.51
+
+• ¡Inventario nuevo! Barra de casillas ocupadas, pestañas por tipo de objeto y el dibujo de la pieza en las casillas de equipo.
+• Skills nuevas: pestañas Battle, Life y Sail, nivel con marcas, costo de SP y sello MAX.
+• Amigos: cuántos están en línea en cada grupo y botón Block para bloquear jugadores.
+
+Versión 2.0.50
+
+• Clic derecho más rápido: vende y compra en la tienda del NPC, pone y quita objetos en el intercambio y coloca cada pieza en la casilla correcta de la forja.
+
+Versión 2.0.49
+
+• Apparel Fusion: los equipos Lv95 (Heaven Sword, Guard of Honor, Battle Blade y otros) ahora se pueden fusionar en una apparel.
+
+Versiones anteriores
+
+• Combine nuevo: gemas, Apparel Fusion y Apparel Upgrade con ventana propia, vista previa del resultado y escala de eficacia (100% a 110%).
+• Banco nuevo: las 48 casillas de una vez, barra de ocupación, pestañas para filtrar y clic derecho para guardar y sacar.
+• Enlace de objeto en el chat (Shift + clic derecho): muestra el objeto real, con refinado, gemas y bonos, verificado por el servidor.
+• Astillero: el barco volvió a aparecer, con flechas para girar y el costo destacado.
+• Arena: Attack Forbidden y Skill Forbidden ganaron icono propio.

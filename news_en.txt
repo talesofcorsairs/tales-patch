@@ -1,0 +1,236 @@
+Version 2.0.92
+
+• Launcher: news in 3 languages! Pick PT, EN or ES at the top of the launcher (the first time it follows your Windows language).
+• Launcher: Facebook, YouTube, Discord and Website moved to the top, with new gold medallions that are bigger and easier to see. The bottom bar now only shows the status and the version.
+
+Version 2.0.91
+
+• Launcher: the panel is now called Maps and Events and shows the World Boss (every day at 21:00, outskirts of Argent) and the Guild War (Wednesday and Sunday at 20:00), with a countdown to open. Sacred War and Mini Sacred War share one line (same schedule).
+
+Version 2.0.90
+
+• Discord: the Discord icon in the launcher now opens the server invite. Join to get event and patch alerts and talk with the community.
+• Website: Unique Coral Voucher for 400 credits in the Award Center, updated Guide shortcuts (Alt+J, Alt+R, Alt+C, F1-F12) and news from the latest versions.
+
+Version 2.0.89
+
+• World Boss: it is now the Mechanical Magic Robot, every day at 21:00 on the outskirts of Argent (alerts 15, 5 and 1 min before). Easier than the old bosses.
+• World Boss rewards: gold, an item and EXP (up to Lv 60: 15% of a level for helpers, 25% for top damage and 20% for the final blow; above Lv 60, 1%). Each Lv 45 boss piece of your class has a 1% chance.
+• The announcement shows the top 3 damage and the final blow. Whoever lands the final blow gets the achievement and the Colossus Breaker title.
+• Legendary drop: any gear with less than 1% chance is now announced to the server and shows in gold in Mob Info.
+• Mob Info: bigger window, with up to 12 items, longer names and the full name on mouse over.
+• The Guild War minimap shows Arena Island (it used to show PKmap).
+
+Version 2.0.88
+
+• VIP Club: new donation prices. Each package gives the same IMPs and VIP points; now R$ 1.40 or US$ 0.40 = 1 VIP point. The VIP window (Alt+V) shows the new value.
+
+Version 2.0.87
+
+• World Boss: every day at 15:00 and 21:00 a boss appears in Argent, Shaitan or Icicle (alerts 15, 5 and 1 min before). Rewards for helpers, bonus for top damage and for the final blow.
+• Guild War: Wednesday and Sunday, 20:00 to 20:40, on Arena Island. Enter through Pappa in Argent (Lv 40+). Rewards for the top 3 guilds, the MVP and everyone who stays until the end.
+• Newbies: starter kit, rewards at levels 10, 20, 30 and 40 and fairy tips up to Lv 30.
+• Captain's Journal: 4 new achievements and 3 titles (Leviathan Hunter, Guild Champion, Conqueror).
+• Discord alerts: World Boss, Guild War, legendary drops, Hexathlon, server and patches.
+• Updated tips screen and loading-screen shortcut panel (F1-F12, Timers, Market, VIP, Journal).
+• Fixes: the game no longer closes with two colored notices in a row; Pappa shows her options again.
+
+Version 2.0.86
+
+• Captain's Journal (Alt+J or the compass icon under the VIP): 28-day daily login reward, daily and weekly missions, achievements and ranking.
+• Achievements: 39 to unlock, with points, gold and 19 titles shown above your name.
+• Ranking in game and on the website: level, achievements, hunters, boss hunters, wealth and PvP.
+
+Version 2.0.85
+
+• Hell: Abyss Lords now drop the Death Soul (Lv75) armor chest of your class, with the same chance as the weapon (5%). Each chest gives the full set.
+
+Version 2.0.84
+
+• Launcher: renewed bottom bar, aligned with the wooden frame. Bigger social icons and centered status.
+
+Version 2.0.83
+
+• New Wing Chest: opens a random wing out of 10. Angel Fallen and Dragon Fallen only come from it (5% each) and alert the whole server.
+
+Version 2.0.82
+
+• New wings: Angel Fallen Wings and Dragon Fallen Wings, with an animated effect on your back (put them in the 1st inventory slot).
+• Engine fix: effects with their own animation now play correctly, without the wing flickering or bending.
+
+Version 2.0.81
+
+• Goldie the blacksmith (Argent): now does Combine and Extract Gem. The Combine Master left the city.
+• Extract Gem with a new window: shows the item's gems, which one comes out, how the socket ends up and the cost. Right-click in the inventory places the items.
+• Fairies Marriage with a new, detailed window: the fairy that is born, Junior chance, the baby's stats, skills, fruit materials and cost. The Pets NPC in Argent also marries fairies.
+• Angela Junior: marry an Angela for the chance (Angela + Angela = 100%). It gives stats x1.2, +3 Physical Resist and better drop than Mordo Junior.
+• Angela-Egg in the IMP Mall, for 35 IMPs.
+• Forge Materials Seller: Fusion Scroll 50,000 and Fusion Catalyst 100,000. Refining Gem, Great Fusion Catalyst and Broken/Cracked/Chipped gems now come only from drops.
+
+Version 2.0.80
+
+• VIP Club: the daily chest became a level reward. Each VIP level pays its reward once per account, and whoever went up several levels claims one per click, from lowest to highest (Alt+V, "Claim VIP N reward" button).
+• Much bigger rewards: from 100 thousand to 3.5 million gold, Auto Ration, Hi-Amplifiers from VIP 4, Refining Gem at VIP 2, 5 and 7, IMP Coin Bags at VIP 5, 6 and 7, your character's apparel chest at VIP 6 and 7, Stabilizer and Catalyst at VIP 6 and 7 and Lv5 Refining Gem Box at VIP 7.
+• Rewards go to the Temp Bag: the VIP 7 one needs 12 free slots.
+
+Version 2.0.79
+
+• Apparel chests in the website's Award Center: Lance, Carsise, Phyllis and Ami Apparel Chest. Double-click to get a random apparel set for that character (39 to 42 possible sets in each chest). You need bag space for every piece of the set.
+
+Version 2.0.78
+
+• Expert pet skills in the IMP Mall (Fairy > Skills tab): Expert Protection, Berserk, Magic, Recover and Meditation, the strongest level, for 20 IMPs. Standard ones now cost 12 IMPs.
+• A weaker skill book no longer downgrades the pet's skill: if the pet already has the same level or higher, the book is not used up.
+• IMP Mall: the Miscellaneous sub-tab became Utilities, and wings now appear in the Wings tab. Great Fairy Ration and Great Auto Ration were removed (same as the regular rations).
+
+Version 2.0.77
+
+• IMP coins: the new IMP Coins tab of the IMP Mall turns IMPs into IMP Coin (worth 1 IMP) and IMP Coin Bag (worth 10 IMPs). You can sell the coins in your stall or trade them with other players, and double-clicking them gives the IMPs back.
+• Special fruits in the IMP Mall (Fairy > Fruits tab): +2 to the pet's stat at any level up to Lv 62, always successful.
+• The Eggs tab of the IMP Mall now sells only the Egg of Mordo.
+
+Version 2.0.76
+
+• New launcher: news got bigger and easier to read, and the server status moved to the left panel, with a green light when it is online.
+• Download: the bottom bar got bigger and shows the percentage, the speed and how much was downloaded. The button fills with gold while updating.
+• Next maps: a light next to each map shows if it is open (green), opens in less than 10 minutes (orange) or is still far away (off).
+• Bigger launcher buttons and social icons, highlighted on mouse over.
+
+Version 2.0.75
+
+• Portals: the name above the portals (Forsaken City, Demonic World, Dark Swamp and others) got a new sign, dark blue with a gold frame and a spinning swirl.
+• Timers: the Mini Bosses tab now shows the mini bosses of the circles of Argent, Andes, Shaitan, Icicle and other places on the map, with the time until they come back.
+• Jovial, the Argent teleporter, now also goes to Abandon Mine Haven.
+• No-EXP Stone: now sold one at a time. Just 1 in your bag stops EXP gain.
+
+Version 2.0.74
+
+• Alt+V now opens and closes the VIP Club window. Before, it opened an old unused window with strange letters on the screen.
+
+Version 2.0.73
+
+• If the game closes with an error, it now saves a more complete report in the log folder (exception.txt and crash_*.dmp). Send these files to the team and the error gets fixed faster.
+
+Version 2.0.72
+
+• Gem of Striking (and the Broken, Cracked, Chipped and Great versions) can now also be forged on guns and bows, besides gloves.
+
+Version 2.0.71
+
+• New gem tooltip: hover over a gem to see the bonus at the current level, the next one and the maximum, how many you need to combine to level up, the maximum level and which gear it can be forged on.
+
+Version 2.0.70
+
+• Stalls: after you open someone's stall, its sign gets a green check seal and looks dimmer. That way the stalls you have not checked yet stand out. The mark lasts 24 hours, and if the seller renames the stall it shows as new again.
+
+Version 2.0.69
+
+• Legendary drops: in Mob Info, items with a 0.01% chance glow gold with "Legendary".
+• When someone gets a legendary drop, the whole server finds out: a gold banner at the top of the screen, a chat notice and fireworks on the lucky player!
+
+Version 2.0.68
+
+• New fairy tooltip: hover over the pet to see Stamina and Growth bars, how long the food lasts, when it is ready to level up and how long until the Fairy Coin, the Elven Signet and the Elven Royal Signet.
+• Warns when the fairy is hungry (it does not grow or give coins) and when it is not in the 2nd bag slot.
+
+Version 2.0.67
+
+• World Map (Alt+W): teleporters (like Jovial in Argent) show with the green teleport icon, the same as the minimap. The purple swirl is only for portals.
+
+Version 2.0.66
+
+• Fixed the error that closed the game suddenly ("Online" window with exception.txt) when a window opened or closed while the screen was being drawn.
+
+Version 2.0.65
+
+• VIP Club: crown icon in the corner of the screen, under the Market. VIP points come from donations, and the level counts for every character on the account.
+• 7 levels (Bronze, Silver, Gold, Emerald, Sapphire, Ruby and Legend) with EXP and drop bonuses and a glowing VIP title above your name.
+• From VIP 1: storage from anywhere and teleport to Argent, Shaitan and Icicle. At VIP 4 you do not lose EXP when you die, and at VIP 5 the whole server sees when you log in.
+
+Version 2.0.64
+
+• World Map (Alt+W) with the portals and the name of each one: "Portal to Abandoned Mine 2", "Portal to Silver Mine 2", "Portal to Lone Tower 1" and all the others.
+• Dungeon portals with scheduled times (Forsaken City, Demonic World, Dark Swamp, Gate to Hell) show in gold on the map.
+• Minimap: teleporters and open portals show with the portal icon.
+
+Version 2.0.63
+
+• New NPC shop, with the same look as the storage and the inventory.
+• Search bar in the shop: type the name and the item shows up right away, searching every tab.
+• All, Weapons, Armor and Others tabs, with 56 slots in view and the NPC's name at the top.
+• Items you do not have gold to buy get a red veil.
+
+Version 2.0.62
+
+• Shortcut bar: F1 to F12 now with the same font, bigger and easier to read.
+• Character select screen: bigger, clearer Enter, Create, Edit, Delete and Exit buttons.
+• Login: the "Please wait" window shows below the login box, without covering the buttons.
+
+Version 2.0.61
+
+• Even stronger forge glow on top weapons: above a gem level sum of 13 the glow keeps growing up to 3 level 9 gems, pulsing stronger and faster with a brighter color.
+
+Version 2.0.60
+
+• Forged bows now glow! Every bow gets the forge glow in the gem's color, like the other weapons.
+
+Version 2.0.59
+
+• Bigger shortcut bar: now 12 slots, from F1 to F12, for more skills and items.
+• To switch the bar row, use Tab (or the arrow at the right end of the bar).
+
+Version 2.0.58
+
+• Forge glow in the gem's color! Each gem has its color: Rage red, Glowing cyan, Wind green, Shadow violet and so on. The highest level gem paints the blade and the second paints the flames and sparks.
+• Weapons forged with a level 7+ gem have a pulsing glow, stronger the higher the level.
+• Low level gems now look much better on the weapon.
+
+Version 2.0.57
+
+• Easier to read chat: darker background, and the storm warning only shows when you are at sea, in a single line.
+• Shortcut bar centered at the bottom of the screen.
+• Tooltips with shortcuts: hover over the menu and minimap buttons to see the name and the key (e.g. Inventory (Alt+E)).
+• Outlined names: names above players, NPCs and ships are much sharper.
+• Minimap zoom: + and - buttons in the corner of the map.
+
+Version 2.0.56
+
+• New character bar! Portrait in a gold medallion, highlighted level and bigger, easier to read HP, SP and EXP bars. The pet bar got the same look.
+
+Version 2.0.55
+
+• Nicer character creation: the model shows whole and without glitches (before, back parts of the body went over the front ones), the hair looks better and the character is bigger in the frame.
+
+Version 2.0.54
+
+• New launcher news! Each version with its title, highlighted topics and mouse wheel scrolling.
+
+Version 2.0.53
+
+• Apparel Fusion: the preview shows the apparel with the right stats of the Lv95 gear (defense, bonus, level and effectiveness), just like the item the fusion gives.
+
+Version 2.0.52
+
+• Monster picture on the target! The target frame shows the whole monster, animated. The website Database also got a picture of each monster and boss.
+
+Version 2.0.51
+
+• New inventory! Used-slot bar, tabs by item type and the piece drawing in the equipment slots.
+• New skills window: Battle, Life and Sail tabs, level with marks, SP cost and a MAX seal.
+• Friends: how many are online in each group and a Block button to block players.
+
+Version 2.0.50
+
+• Faster right-click: sells and buys in the NPC shop, puts and removes items in trades and places each piece in the right forge slot.
+
+Version 2.0.49
+
+• Apparel Fusion: Lv95 gear (Heaven Sword, Guard of Honor, Battle Blade and others) can now be fused into an apparel.
+
+Previous versions
+
+• New Combine: gems, Apparel Fusion and Apparel Upgrade with their own window, result preview and effectiveness ladder (100% to 110%).
+• New storage: all 48 slots at once, usage bar, filter tabs and right-click to store and take.
+• Item link in chat (Shift + right-click): shows the real item, with refine, gems and bonuses, checked by the server.
+• Shipyard: the ship shows again, with arrows to rotate and the cost highlighted.
+• Arena: Attack Forbidden and Skill Forbidden got their own icons.
