@@ -463,3 +463,6 @@ texture/icon/n7303.png
 texture/icon/n7304.png
 texture/icon/n7305.png
 texture/icon/n7306.png
+texture/ui/corsairs/cronometros_chefes.png
+texture/ui/corsairs/cronometros_chefes.wsd
+texture/ui/corsairs/cronometros_chefes.txt
