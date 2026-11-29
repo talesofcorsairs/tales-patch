@@ -862,16 +862,17 @@ UI_LoadButtonImage(btnMonsterInfo, "texture/ui/corsairs/monstro.png", 67, 18, 24
 
 -- Monster Drop Information Tab
 -- Tales of Corsairs: janela nova da versao DX9 (frmMonsterInfo), copiada da interface da fonte.
-frmMonsterInfo = UI_CreateForm("frmMonsterInfo", FALSE, 202, 473, 0, 0, TRUE, TRUE)
-imgfrmMobDrops = UI_CreateCompent(frmMonsterInfo, IMAGE_TYPE, "imgfrmMobDrops", 202, 473, 0, 0)
-UI_LoadImage(imgfrmMobDrops, "texture/ui/corsairs/monstro.png", NORMAL, 202, 473, 0, 0)
+-- Tales of Corsairs (2.0.89): janela mais larga (nomes ate 20 letras) e com 12 linhas; arte em monstro_info.png
+frmMonsterInfo = UI_CreateForm("frmMonsterInfo", FALSE, 236, 555, 0, 0, TRUE, TRUE)
+imgfrmMobDrops = UI_CreateCompent(frmMonsterInfo, IMAGE_TYPE, "imgfrmMobDrops", 236, 555, 0, 0)
+UI_LoadImage(imgfrmMobDrops, "texture/ui/corsairs/monstro_info.png", NORMAL, 236, 555, 0, 0)
 
 -- Drop Data Columns
-imgfrmMobDrops = UI_CreateCompent(frmMonsterInfo, IMAGE_TYPE, "imgfrmMobDrops", 152, 402, 22, 54)
-UI_LoadImage(imgfrmMobDrops, "texture/ui/corsairs/monstro.png", NORMAL, 152, 402, 542, 11)
+imgfrmMobDrops = UI_CreateCompent(frmMonsterInfo, IMAGE_TYPE, "imgfrmMobDrops", 186, 480, 22, 54)
+UI_LoadImage(imgfrmMobDrops, "texture/ui/corsairs/monstro_info.png", NORMAL, 186, 480, 240, 0)
 
 -- Break Lines
-imgfrmMobInfoLines = UI_CreateCompent(frmMonsterInfo, IMAGE_TYPE, "imgfrmMobInfoLines", 173, 403, 16, 51)
+imgfrmMobInfoLines = UI_CreateCompent(frmMonsterInfo, IMAGE_TYPE, "imgfrmMobInfoLines", 173, 403, 33, 51)
 UI_LoadImage(imgfrmMobInfoLines, "texture/ui/corsairs/monstro.png", NORMAL, 173, 403, 326, 10)
 
 -- Show UI
@@ -883,7 +884,7 @@ UI_SetFormStyleEx(frmMonsterInfo, 9, 180, 59)
 UI_FormSetIsEscClose(frmMonsterInfo, TRUE)
 
 -- Close Button
-btnClose = UI_CreateCompent(frmMonsterInfo, BUTTON_TYPE, "btnClose", 14, 14, 185, 3)
+btnClose = UI_CreateCompent(frmMonsterInfo, BUTTON_TYPE, "btnClose", 14, 14, 219, 3)
 UI_LoadButtonImage(btnClose, "texture/ui/PublicC.tga", 14, 14, 116, 175, TRUE)
 UI_SetButtonModalResult(btnClose, BUTTON_CLOSE)
 
@@ -894,89 +895,89 @@ d3dMobRaro = UI_CreateCompent(frmMonsterInfo, UI3D_COMPENT_TYPE, "d3dMobRaro", 2
 table.insert(MobDropCtl, d3dMobRaro)
 for i = 0, 14 do
 	local fora = 0
-	if i >= 10 then fora = 5000 end
-	listMobDrops = UI_CreateCompent(frmMonsterInfo, COMMAND_ONE_TYPE, "listMobDrops"..i, 170, 37, 25, 56 + (i * 40) + fora)
+	if i >= 12 then fora = 5000 end
+	listMobDrops = UI_CreateCompent(frmMonsterInfo, COMMAND_ONE_TYPE, "listMobDrops"..i, 204, 37, 25, 56 + (i * 40) + fora)
 	table.insert(MobDropCtl, listMobDrops)
 	UI_SetIsDrag(listMobDrops, TRUE)
 
-	LabMobItems = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobItems"..i, 94, 12, 62, 59 + (i * 40) + fora)
+	LabMobItems = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobItems"..i, 128, 12, 62, 59 + (i * 40) + fora)
 	table.insert(MobDropCtl, LabMobItems)
 	UI_SetTextColor(LabMobItems, 4293976766)
 	UI_SetLabelExFont(LabMobItems, DEFAULT_FONT, TRUE, COLOR_BLACK)
 
-	LabMobRates = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobRates"..i, 94, 12, 62, 74 + (i * 40) + fora)
+	LabMobRates = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobRates"..i, 128, 12, 62, 74 + (i * 40) + fora)
 	table.insert(MobDropCtl, LabMobRates)
 	UI_SetTextColor(LabMobRates, 4288665738)
 	UI_SetLabelExFont(LabMobRates, DEFAULT_FONT, TRUE, COLOR_BLACK)
 	
-	checkDropFilter = UI_CreateCompent(frmMonsterInfo, CHECK_TYPE, "checkDropFilter"..i, 10, 10,  160, 68 + (i * 40) + fora)
+	checkDropFilter = UI_CreateCompent(frmMonsterInfo, CHECK_TYPE, "checkDropFilter"..i, 10, 10,  194, 68 + (i * 40) + fora)
 	table.insert(MobDropCtl, checkDropFilter)
 	UI_LoadImage(checkDropFilter, "texture/ui/corsairs/monstro.png", UNCHECKED, 10, 10, 412, 473)
 	UI_LoadImage(checkDropFilter, "texture/ui/corsairs/monstro.png", CHECKED, 10, 10, 393, 473)
 end
 
 -- Show Monster's Level
-LabMobLevel = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobLevel", 66, 14, 118, 82)
+LabMobLevel = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobLevel", 66, 14, 135, 82)
 UI_SetCaption(LabMobLevel, "0")
 UI_SetTextColor(LabMobLevel, 4294366590)
 UI_SetLabelExFont(LabMobLevel, DEFAULT_FONT, TRUE, COLOR_BLACK)
 
 -- Show Monster's Experience
-LabMobexp = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobexp", 66, 14, 118, 104)
+LabMobexp = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobexp", 66, 14, 135, 104)
 UI_SetCaption(LabMobexp, "0")
 UI_SetTextColor(LabMobexp, 4294366590)
 UI_SetLabelExFont(LabMobexp, DEFAULT_FONT, TRUE, COLOR_BLACK)
 
 -- Show Monster's HP
-LabMobHP = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobHP", 66, 14, 118, 126)
+LabMobHP = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobHP", 66, 14, 135, 126)
 UI_SetCaption(LabMobHP, "0")
 UI_SetTextColor(LabMobHP, 4294366590)
 UI_SetLabelExFont(LabMobHP, DEFAULT_FONT, TRUE, COLOR_BLACK)
 
 -- Show Monster's Damage
-LabMobAttack = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobAttack", 66, 14, 118, 332)
+LabMobAttack = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobAttack", 66, 14, 135, 332)
 UI_SetCaption(LabMobAttack, "0")
 UI_SetTextColor(LabMobAttack, 4294366590)
 UI_SetLabelExFont(LabMobAttack, DEFAULT_FONT, TRUE, COLOR_BLACK)
 
 -- Show Monster's Hit Rate
-LabMobHitRate = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobHitRate", 66, 14, 118, 174)
+LabMobHitRate = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobHitRate", 66, 14, 135, 174)
 UI_SetCaption(LabMobHitRate, "0")
 UI_SetTextColor(LabMobHitRate, 4294366590)
 UI_SetLabelExFont(LabMobHitRate, DEFAULT_FONT, TRUE, COLOR_BLACK)
 
 -- Show Monster's Dodge
-LabMobDodge = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobDodge", 66, 14, 118, 196) --258
+LabMobDodge = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobDodge", 66, 14, 135, 196) --258
 UI_SetCaption(LabMobDodge, "0")
 UI_SetTextColor(LabMobDodge, 4294366590)
 UI_SetLabelExFont(LabMobDodge, DEFAULT_FONT, TRUE, COLOR_BLACK)
 
 -- Show Monster's Defense
-LabMobDef = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobDef", 66, 14, 118, 218)
+LabMobDef = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobDef", 66, 14, 135, 218)
 UI_SetCaption(LabMobDef, "0")
 UI_SetTextColor(LabMobDef, 4294366590)
 UI_SetLabelExFont(LabMobDef, DEFAULT_FONT, TRUE, COLOR_BLACK)
 
 -- Show Monster's Physical Defense
-LabMobPR = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobPR", 66, 14, 118, 240)
+LabMobPR = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobPR", 66, 14, 135, 240)
 UI_SetCaption(LabMobPR, "0")
 UI_SetTextColor(LabMobPR, 4294366590)
 UI_SetLabelExFont(LabMobPR, DEFAULT_FONT, TRUE, COLOR_BLACK)
 
 -- Show Monster's Attack Speed
-LabMobAtSpeed = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobAtSpeed", 66, 14, 118, 310)
+LabMobAtSpeed = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobAtSpeed", 66, 14, 135, 310)
 UI_SetCaption(LabMobAtSpeed, "0")
 UI_SetTextColor(LabMobAtSpeed, 4294366590)
 UI_SetLabelExFont(LabMobAtSpeed, DEFAULT_FONT, TRUE, COLOR_BLACK)
 
 -- Show Monster's Movement Speed
-LabMobMSpeed = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobMSpeed", 66, 14, 118, 262)
+LabMobMSpeed = UI_CreateCompent(frmMonsterInfo, LABELEX_TYPE, "LabMobMSpeed", 66, 14, 135, 262)
 UI_SetCaption(LabMobMSpeed, "0")
 UI_SetTextColor(LabMobMSpeed, 4294366590)
 UI_SetLabelExFont(LabMobMSpeed, DEFAULT_FONT, TRUE, COLOR_BLACK)
 
 -- Form Tab
-pgeSkill = UI_CreateCompent(frmMonsterInfo, PAGE_TYPE, "pgeSkill", 172, 25, 0, 0)
+pgeSkill = UI_CreateCompent(frmMonsterInfo, PAGE_TYPE, "pgeSkill", 206, 25, 0, 0)
 UI_SetPageButton(pgeSkill, PAGE_BUTTON_CUSTOM, 48, 16)
 
 -- Drop Info Tab
@@ -984,7 +985,7 @@ DropsInfo = UI_CreatePageItem(pgeSkill)
 ttlDrop = UI_GetPageItemObj(DropsInfo, PAGE_ITEM_TITLE)
 UI_LoadImage(ttlDrop, "texture/ui/corsairs/monstro.png", PAGE_ITEM_TITLE_NORMAL, 67, 24, 246, 440)
 UI_LoadImage(ttlDrop, "texture/ui/corsairs/monstro.png", PAGE_ITEM_TITLE_ACTIVE, 67, 24, 311, 440)
-UI_SetPos(ttlDrop, 22, 28)
+UI_SetPos(ttlDrop, 39, 28)
 UI_SetSize(ttlDrop, 67, 24)
 
 -- Display Monster Drops
@@ -996,7 +997,7 @@ MobsInfo = UI_CreatePageItem(pgeSkill)
 ttlInfo = UI_GetPageItemObj(MobsInfo, PAGE_ITEM_TITLE)
 UI_LoadImage(ttlInfo, "texture/ui/corsairs/monstro.png", PAGE_ITEM_TITLE_NORMAL, 67, 24, 246, 464)
 UI_LoadImage(ttlInfo, "texture/ui/corsairs/monstro.png", PAGE_ITEM_TITLE_ACTIVE, 67, 24, 311, 464)
-UI_SetPos(ttlInfo, 104, 28)
+UI_SetPos(ttlInfo, 121, 28)
 UI_SetSize(ttlInfo, 67, 24)
 
 -- Display Monster Attributes
