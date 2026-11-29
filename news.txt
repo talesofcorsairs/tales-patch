@@ -1,3 +1,7 @@
+Versão 2.0.88
+
+• VIP Club: preços novos das doações. Cada pacote dá os mesmos IMPs e pontos VIP; agora R$ 1,40 ou US$ 0,40 = 1 ponto VIP. A janela do VIP (Alt+V) mostra o valor novo.
+
 Versão 2.0.87
 
 • World Boss: todo dia às 15:00 e 21:00 um chefe aparece em Argent, Shaitan ou Icicle (aviso 15, 5 e 1 min antes). Prêmio para quem ajudar, bônus para quem der mais dano e para o golpe final.
