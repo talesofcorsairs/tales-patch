@@ -1,3 +1,12 @@
+Version 2.0.93
+
+• Titles: every boss now gives its own title, and the stronger the boss, the fancier the title (Epic, Legendary, Mythic, Divine and Celestial, with glow, sparks and even rainbow). New achievements: Godslayer, Boss Collector and Bane of Legends.
+• Combat, Progress, Wealth and Dedication: every achievement now gives a simple title (no glow). Hover an achievement to see its rarity.
+• Daily login: rewards are now helpful consumables (rations, berries, potions, Return Ticket, Revival Clover, Amplifiers) bound to the character: they can't be traded, sold or dropped. Gold only on days 15 and 27; day 28 gives a Refining Gem.
+• VIP Club: more teleports per level (VIP 3: 4 places, VIP 4: 6, VIP 5: 8, VIP 6: 11, VIP 7: 14) and shorter wait on VIP 6 (4 min) and VIP 7 (2 min). The Teleport button opens the list of places.
+• World Map: scheduled portals (Forsaken City, Demonic World, Dark Swamp, Gate to Hell, Chaos Argent) only show while they are open, with the time left. The server warns 5 minutes and 1 minute before a portal closes.
+• New Temp Bag: 32 slots, usage at the bottom and a gold lock on items bound to the character.
+
 Version 2.0.92
 
 • Launcher: news in 3 languages! Pick PT, EN or ES at the top of the launcher (the first time it follows your Windows language).

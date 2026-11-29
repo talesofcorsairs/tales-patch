@@ -1,3 +1,12 @@
+Versão 2.0.93
+
+• Títulos: cada chefe do jogo agora dá um título próprio, e quanto mais forte o chefe, mais bonito o título (Épico, Lendário, Mítico, Divino e Celestial, com brilho, faíscas e até arco-íris). Novas conquistas: Godslayer, Boss Collector e Bane of Legends.
+• Combate, Progresso, Riqueza e Dedicação: todas as conquistas agora dão um título simples (sem brilho). Passe o mouse na conquista para ver a raridade.
+• Login diário: os prêmios agora são consumíveis que ajudam (rations, berries, poções, Return Ticket, Revival Clover, Amplifiers) e ficam presos ao personagem: não dá para trocar, vender ou jogar no chão. Ouro só nos dias 15 e 27; o dia 28 dá uma Refining Gem.
+• VIP Club: mais teleportes por nível (VIP 3: 4 lugares, VIP 4: 6, VIP 5: 8, VIP 6: 11, VIP 7: 14) e espera menor no VIP 6 (4 min) e VIP 7 (2 min). O botão Teleport abre a lista de lugares.
+• Mapa Mundi: os portais com horário (Forsaken City, Demonic World, Dark Swamp, Gate to Hell, Chaos Argent) só aparecem quando estão abertos e mostram quanto falta para fechar. O servidor avisa 5 minutos e 1 minuto antes de o portal fechar.
+• Temp Bag nova: 32 casas, ocupação na parte de baixo e um cadeado dourado nos itens presos ao personagem.
+
 Versão 2.0.92
 
 • Launcher: notícias em 3 idiomas! Escolha PT, EN ou ES no alto do launcher (na primeira vez ele segue o idioma do seu Windows).
