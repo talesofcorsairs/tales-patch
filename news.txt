@@ -1,3 +1,8 @@
+Versão 2.0.90
+
+• Discord: o ícone do Discord no launcher agora abre o convite do servidor. Entre para receber os avisos de eventos e patches e falar com a comunidade.
+• Site: Unique Coral Voucher a 400 créditos no Award Center, atalhos do Guia atualizados (Alt+J, Alt+R, Alt+C, F1-F12) e notícias das últimas versões.
+
 Versão 2.0.89
 
 • World Boss: agora é o Mechanical Magic Robot, todo dia às 21:00 nos arredores de Argent (aviso 15, 5 e 1 min antes). Mais fácil que os chefes antigos.
