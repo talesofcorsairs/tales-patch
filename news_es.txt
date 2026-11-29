@@ -1,3 +1,7 @@
+Versión 2.0.96
+
+• 58 apparel nuevos: BOPE, Soldier, Masked, Iron Man, Gladiator, Funny Bunny, Purple Kylin, Dark Kylin, Rockstar, Adventure, Wrestler y piezas de Lance (Eternal, Purse, Street, Custom Hat y Custom Hair). Todos se pueden fusionar con Apparel Fusion.
+
 Versión 2.0.95
 
 • Launcher: la barra de abajo quedó centrada, con el estado y la versión juntos en el medio entre adornos dorados.
