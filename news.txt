@@ -1,3 +1,8 @@
+Versão 2.0.92
+
+• Launcher: notícias em 3 idiomas! Escolha PT, EN ou ES no alto do launcher (na primeira vez ele segue o idioma do seu Windows).
+• Launcher: Facebook, YouTube, Discord e Site subiram para o alto, com medalhões dourados novos, maiores e mais fáceis de ver. A barra de baixo agora mostra só o status e a versão.
+
 Versão 2.0.91
 
 • Launcher: o painel agora se chama Mapas e Eventos e mostra o World Boss (todo dia às 21:00, arredores de Argent) e a Guerra de Guildas (quarta e domingo às 20:00), com a contagem para abrir. Sacred War e Mini Sacred War ficaram numa linha só (mesmo horário).
