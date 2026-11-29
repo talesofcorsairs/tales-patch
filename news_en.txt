@@ -1,3 +1,7 @@
+Version 2.0.95
+
+• Launcher: the bottom bar is now centered, with the status and the version together in the middle between gold ornaments.
+
 Version 2.0.94
 
 • Whole launcher in 3 languages: buttons, the maps and events panel, rates, download status and the Options window change along with the news when you pick PT, EN or ES at the top.

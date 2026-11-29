@@ -1,3 +1,7 @@
+Versão 2.0.95
+
+• Launcher: a barra de baixo ficou centralizada, com o status e a versão juntos no meio entre enfeites dourados.
+
 Versão 2.0.94
 
 • Launcher todo em 3 idiomas: botões, painel de mapas e eventos, taxas, status do download e a janela de Opções mudam junto com as notícias quando você escolhe PT, EN ou ES no alto.
