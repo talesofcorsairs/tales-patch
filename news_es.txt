@@ -1,3 +1,8 @@
+Versión 2.0.100
+
+• 46 apparel de arma: espadas, mandobles, hachas, bastones, dagas, arcos, armas de fuego y los primeros escudos con apparel (Dragon Weapons, Wolfen y otras). Salen en los cofres de apparel de cada personaje y funcionan en el Apparel Fusion con tu arma.
+• Legendary Wings: el ala más rara del juego. Solo sale de la Wing Chest, con un 0,01% de probabilidad, y todo el servidor se entera de quién la consiguió.
+
 Versión 2.0.99
 
 • Pantalla de carga: el cuadro de atajos ahora muestra los Timers (Alt+T).

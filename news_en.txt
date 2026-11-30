@@ -1,3 +1,8 @@
+Version 2.0.100
+
+• 46 weapon apparel: swords, greatswords, axes, staffs, daggers, bows, guns and the first shields with apparel (Dragon Weapons, Wolfen and more). They come from each character apparel chest and work in Apparel Fusion with your weapon.
+• Legendary Wings: the rarest wing in the game. It only comes from the Wing Chest, with a 0.01% chance, and the whole server is told who got it.
+
 Version 2.0.99
 
 • Loading screen: the shortcuts board now shows the Timers (Alt+T).
