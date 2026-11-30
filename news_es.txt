@@ -1,3 +1,9 @@
+Versión 2.0.101
+
+• 108 apparel nuevos en sets completos: Traditional, Teddy Bear, Kylin en 4 colores (Frozen, Shadow, Holy y Gold), Black Sheep, Polarbear, Raccoon, Hero, Galaxy, Gaia, Black Amazon, Moonlight, Cabaret, Lolita y muchos más. Salen en los cofres de apparel de cada personaje, que ahora solo tienen sets.
+• Cofres de armas por clase: Swordsman, Hunter, Herbalist y Explorer Weapon Chest, cada uno con los apparel de arma de su clase. En el Swordsman las espadas vienen en par, una para cada mano del Crusader.
+• Todos los cofres están en el IMP Mall (Lucky Chests) y en el Award Center del sitio.
+
 Versión 2.0.100
 
 • 46 apparel de arma: espadas, mandobles, hachas, bastones, dagas, arcos, armas de fuego y los primeros escudos con apparel (Dragon Weapons, Wolfen y otras). Salen en los cofres de apparel de cada personaje y funcionan en el Apparel Fusion con tu arma.

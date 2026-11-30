@@ -1,3 +1,9 @@
+Version 2.0.101
+
+• 108 new apparel in full sets: Traditional, Teddy Bear, Kylin in 4 colors (Frozen, Shadow, Holy and Gold), Black Sheep, Polarbear, Raccoon, Hero, Galaxy, Gaia, Black Amazon, Moonlight, Cabaret, Lolita and many more. They come from each character apparel chest, which now only has sets.
+• Weapon chests by class: Swordsman, Hunter, Herbalist and Explorer Weapon Chest, each with the weapon apparel of its class. In the Swordsman one swords come in pairs, one for each Crusader hand.
+• All chests are in the IMP Mall (Lucky Chests) and in the Award Center on the site.
+
 Version 2.0.100
 
 • 46 weapon apparel: swords, greatswords, axes, staffs, daggers, bows, guns and the first shields with apparel (Dragon Weapons, Wolfen and more). They come from each character apparel chest and work in Apparel Fusion with your weapon.
