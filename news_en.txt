@@ -1,3 +1,9 @@
+Version 2.0.102
+
+• Weapon chests split by class: Champion (greatswords), Crusader (swords in pairs and shields), Sharpshooter (bows and guns), Cleric (holy and nature staffs), Seal Master (dark and elemental staffs) and Voyager (daggers).
+• They now have ALL 101 weapon apparel of the game, old ones included. Each chest tooltip shows how many weapons it has and the chance of each (e.g. Voyager, 11 weapons, 9.09% each).
+• Old chests (Swordsman, Hunter, Herbalist or Explorer) still open, now with every weapon of the class.
+
 Version 2.0.101
 
 • 108 new apparel in full sets: Traditional, Teddy Bear, Kylin in 4 colors (Frozen, Shadow, Holy and Gold), Black Sheep, Polarbear, Raccoon, Hero, Galaxy, Gaia, Black Amazon, Moonlight, Cabaret, Lolita and many more. They come from each character apparel chest, which now only has sets.

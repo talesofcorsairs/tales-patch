@@ -1,3 +1,9 @@
+Versión 2.0.102
+
+• Cofres de armas separados por clase: Champion (mandobles), Crusader (espadas en par y escudos), Sharpshooter (arcos y armas de fuego), Cleric (bastones sagrados y de la naturaleza), Seal Master (bastones oscuros y elementales) y Voyager (dagas).
+• Ahora tienen TODOS los 101 apparel de arma del juego, incluso los antiguos. La descripción de cada cofre muestra cuántas armas tiene y la probabilidad de cada una (ej.: Voyager, 11 armas, 9,09% cada una).
+• Los cofres antiguos (Swordsman, Hunter, Herbalist o Explorer) todavía se pueden abrir, ahora con todas las armas de la clase.
+
 Versión 2.0.101
 
 • 108 apparel nuevos en sets completos: Traditional, Teddy Bear, Kylin en 4 colores (Frozen, Shadow, Holy y Gold), Black Sheep, Polarbear, Raccoon, Hero, Galaxy, Gaia, Black Amazon, Moonlight, Cabaret, Lolita y muchos más. Salen en los cofres de apparel de cada personaje, que ahora solo tienen sets.

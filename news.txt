@@ -1,3 +1,9 @@
+Versão 2.0.102
+
+• Baús de arma separados por classe: Champion (espadões), Crusader (espadas em par e escudos), Sharpshooter (arcos e armas de fogo), Cleric (cajados sagrados e da natureza), Seal Master (cajados sombrios e elementais) e Voyager (adagas).
+• Agora estão TODAS as 101 apparel de arma do jogo, inclusive as antigas. A dica de cada baú mostra quantas armas tem e a chance de cada uma (ex.: Voyager, 11 armas, 9,09% cada).
+• Quem já tinha um baú antigo (Swordsman, Hunter, Herbalist ou Explorer) ainda pode abrir, agora com todas as armas da classe.
+
 Versão 2.0.101
 
 • 108 apparel novos em sets completos: Traditional, Teddy Bear, Kylin em 4 cores (Frozen, Shadow, Holy e Gold), Black Sheep, Polarbear, Raccoon, Hero, Galaxy, Gaia, Black Amazon, Moonlight, Cabaret, Lolita e muitos outros. Saem nas caixas de apparel de cada personagem, que agora só têm sets.
