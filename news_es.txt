@@ -1,3 +1,7 @@
+Versión 2.0.105
+
+• Radar en el mar: con el barco, el Radar (Alt+R), el Mapa Mundi (Alt+W), el mapa grande y las coordenadas de las misiones ahora llevan el barco solo hasta el punto, esquivando las islas. Si el destino está en tierra, el barco se detiene en el agua más cercana.
+
 Versión 2.0.104
 
 • Crusader Weapon Chest: Falchion, Long Falchion, Katana, Tulwar, Crystal Falchion, Phantom Falchion y Nefarious Falchion solo servían para Carsise, que no puede ser Crusader. Ahora Lance también puede usarlas, con su propio modelo. Si ya sacaste alguna, ya puedes usarla.

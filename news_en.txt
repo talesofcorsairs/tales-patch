@@ -1,3 +1,7 @@
+Version 2.0.105
+
+• Radar at sea: on your ship, the Radar (Alt+R), the World Map (Alt+W), the big map and quest coordinates now sail the ship to the spot by itself, going around islands. If the destination is on land, the ship stops at the closest water.
+
 Version 2.0.104
 
 • Crusader Weapon Chest: Falchion, Long Falchion, Katana, Tulwar, Crystal Falchion, Phantom Falchion and Nefarious Falchion only worked on Carsise, who can't become a Crusader. Now Lance can use them too, with his own model. If you already got one, you can use it.
