@@ -821,3 +821,13 @@ texture/icon/n7314.png
 texture/icon/n7315.png
 texture/icon/n7316.png
 texture/icon/n7317.png
+model/item/01050001.lgo
+model/item/01050002.lgo
+model/item/01050003.lgo
+model/item/01050004.lgo
+model/item/01050005.lgo
+model/item/01050006.lgo
+model/item/01050007.lgo
+model/item/01020140.lgo
+model/item/01020142.lgo
+model/item/01020143.lgo
