@@ -1,3 +1,8 @@
+Version 2.0.104
+
+• Crusader Weapon Chest: Falchion, Long Falchion, Katana, Tulwar, Crystal Falchion, Phantom Falchion and Nefarious Falchion only worked on Carsise, who can't become a Crusader. Now Lance can use them too, with his own model. If you already got one, you can use it.
+• Champion Weapon Chest: Greatsword of Cadaver and August Greataxe 1 and 2 were invisible in Lance's hand. Now they show up.
+
 Version 2.0.103
 
 • Energy aura on weapons forged +14 or higher: the blade lights up, gets a halo and a wave of light runs from the hilt to the tip. The color goes from the second gem (at the hilt) to the main gem (at the tip), so every gem combination makes a different weapon. It starts subtle at +14 and reaches its peak at +22.

@@ -1,3 +1,8 @@
+Versión 2.0.104
+
+• Crusader Weapon Chest: Falchion, Long Falchion, Katana, Tulwar, Crystal Falchion, Phantom Falchion y Nefarious Falchion solo servían para Carsise, que no puede ser Crusader. Ahora Lance también puede usarlas, con su propio modelo. Si ya sacaste alguna, ya puedes usarla.
+• Champion Weapon Chest: Greatsword of Cadaver y August Greataxe 1 y 2 quedaban invisibles en la mano de Lance. Ahora se ven.
+
 Versión 2.0.103
 
 • Aura de energía en las armas forjadas +14 o más: la hoja se enciende, gana un halo y una onda de luz sube del mango hasta la punta. El color va de la segunda gema (en el mango) a la gema principal (en la punta), así que cada combinación de gemas da un arma distinta. Empieza suave en +14 y llega al máximo en +22.
