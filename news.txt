@@ -1,5 +1,7 @@
 Versão 2.0.105
 
+• Story Quest em dobro: todas as missões da história agora dão o dobro de experiência e de ouro, do começo até a Winter Island. Os itens das missões continuam iguais.
+
 • Radar no mar: com o navio, o Radar (Alt+R), o Mapa Mundi (Alt+W), o mapa grande e as coordenadas das missões agora levam o navio sozinho até o ponto, desviando das ilhas. Se o destino for em terra, o navio para na água mais próxima.
 
 Versão 2.0.104

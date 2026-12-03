@@ -1,5 +1,7 @@
 Version 2.0.105
 
+• Story Quest doubled: every story mission now gives double experience and gold, from the start to Winter Island. Items from the missions stay the same.
+
 • Radar at sea: on your ship, the Radar (Alt+R), the World Map (Alt+W), the big map and quest coordinates now sail the ship to the spot by itself, going around islands. If the destination is on land, the ship stops at the closest water.
 
 Version 2.0.104
