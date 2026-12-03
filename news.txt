@@ -1,3 +1,8 @@
+Versão 2.0.103
+
+• Aura de energia nas armas forjadas +14 ou mais: a lâmina acende, ganha um halo e uma onda de luz sobe do cabo até a ponta. A cor vai da segunda gema (no cabo) até a gema principal (na ponta), então cada combinação de gemas dá uma arma diferente. Começa discreta na +14 e chega ao máximo na +22.
+• 159 armas que não brilhavam com a forja agora brilham: as Wolfen, as armas Lv95 (Heaven Sword, Aegis Sword, Judgment Shot...), as August e as apparel de arma novas.
+
 Versão 2.0.102
 
 • Baús de arma separados por classe: Champion (espadões), Crusader (espadas em par e escudos), Sharpshooter (arcos e armas de fogo), Cleric (cajados sagrados e da natureza), Seal Master (cajados sombrios e elementais) e Voyager (adagas).

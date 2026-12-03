@@ -1,3 +1,8 @@
+Versión 2.0.103
+
+• Aura de energía en las armas forjadas +14 o más: la hoja se enciende, gana un halo y una onda de luz sube del mango hasta la punta. El color va de la segunda gema (en el mango) a la gema principal (en la punta), así que cada combinación de gemas da un arma distinta. Empieza suave en +14 y llega al máximo en +22.
+• 159 armas que no brillaban con la forja ahora brillan: las Wolfen, las armas Lv95 (Heaven Sword, Aegis Sword, Judgment Shot...), las August y los nuevos apparel de arma.
+
 Versión 2.0.102
 
 • Cofres de armas separados por clase: Champion (mandobles), Crusader (espadas en par y escudos), Sharpshooter (arcos y armas de fuego), Cleric (bastones sagrados y de la naturaleza), Seal Master (bastones oscuros y elementales) y Voyager (dagas).

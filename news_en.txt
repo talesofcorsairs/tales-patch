@@ -1,3 +1,8 @@
+Version 2.0.103
+
+• Energy aura on weapons forged +14 or higher: the blade lights up, gets a halo and a wave of light runs from the hilt to the tip. The color goes from the second gem (at the hilt) to the main gem (at the tip), so every gem combination makes a different weapon. It starts subtle at +14 and reaches its peak at +22.
+• 159 weapons that had no forge glow now shine: the Wolfen, the Lv95 weapons (Heaven Sword, Aegis Sword, Judgment Shot...), the August weapons and the new weapon apparel.
+
 Version 2.0.102
 
 • Weapon chests split by class: Champion (greatswords), Crusader (swords in pairs and shields), Sharpshooter (bows and guns), Cleric (holy and nature staffs), Seal Master (dark and elemental staffs) and Voyager (daggers).
