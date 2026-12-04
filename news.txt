@@ -1,3 +1,9 @@
+Versão 2.0.107
+
+• 279 apparel novas: cópias do visual de todas as roupas e armas Lv45, 55, 65, 75, 85 e 95 (Strong, Silver, Peacock, Bunny, Black Dragon, Kylin, Abaddon, Asura, Abyss, Hardin, Holy, Ice, Empathy, Justice, Sacrifice, Epic Prowess e muitas outras). Os equipamentos originais continuam iguais; as cópias têm "(Apparel)" no nome e servem na Apparel Fusion.
+
+• 6 baús novos, um por classe: Champion, Crusader, Sharpshooter, Cleric, Seal Master e Voyager Gear Apparel Chest. Cada um dá um set inteiro ou uma arma da classe, todos com a mesma chance (cerca de 3%). Espadas do Crusader saem em par. No IMP Mall, aba Lucky Chests, e no Award Center do site.
+
 Versão 2.0.106
 
 • Novo NPC em Argent City (2201, 2778): Reputation Exchange - Valeria. Clique nela para trocar a reputação que você junta por prêmios: Refining Gem Lv1, Blacksmith Pliers, Hi-Amplifier of Strive, Party EXP Fruit, Heaven's Berry, Charmed Berry, Fairy Ration e as frutas Lv1 de atributo do pet.

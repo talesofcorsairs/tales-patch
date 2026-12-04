@@ -1,3 +1,9 @@
+Version 2.0.107
+
+• 279 new apparel: look copies of every Lv45, 55, 65, 75, 85 and 95 outfit and weapon (Strong, Silver, Peacock, Bunny, Black Dragon, Kylin, Abaddon, Asura, Abyss, Hardin, Holy, Ice, Empathy, Justice, Sacrifice, Epic Prowess and many more). The original equipment is unchanged; the copies have "(Apparel)" in the name and work in Apparel Fusion.
+
+• 6 new chests, one per class: Champion, Crusader, Sharpshooter, Cleric, Seal Master and Voyager Gear Apparel Chest. Each one gives a full outfit or a weapon of the class, all with the same chance (about 3%). Crusader swords come in pairs. In the IMP Mall, Lucky Chests tab, and in the Award Center on the website.
+
 Version 2.0.106
 
 • New NPC in Argent City (2201, 2778): Reputation Exchange - Valeria. Click her to trade the reputation you collect for rewards: Refining Gem Lv1, Blacksmith Pliers, Hi-Amplifier of Strive, Party EXP Fruit, Heaven's Berry, Charmed Berry, Fairy Ration and the Lv1 pet stat fruits.
