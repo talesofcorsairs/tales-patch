@@ -839,3 +839,9 @@ texture/icon/n7320.png
 texture/icon/n7321.png
 texture/icon/n7322.png
 texture/icon/n7323.png
+texture/icon/n7324.png
+texture/icon/n7325.png
+texture/icon/n7326.png
+texture/icon/n7327.png
+texture/icon/n7328.png
+texture/icon/n7329.png
