@@ -1,3 +1,7 @@
+Version 2.0.108
+
+• Forge: the blacksmith window no longer closes after forging. The equipment stays in its slot with the new level; just add another gem and another Refining Gem and forge again.
+
 Version 2.0.107
 
 • 279 new apparel: look copies of every Lv45, 55, 65, 75, 85 and 95 outfit and weapon (Strong, Silver, Peacock, Bunny, Black Dragon, Kylin, Abaddon, Asura, Abyss, Hardin, Holy, Ice, Empathy, Justice, Sacrifice, Epic Prowess and many more). The original equipment is unchanged; the copies have "(Apparel)" in the name and work in Apparel Fusion.

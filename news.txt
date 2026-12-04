@@ -1,3 +1,7 @@
+Versão 2.0.108
+
+• Forja: a janela do ferreiro não fecha mais depois de forjar. O equipamento continua na casa dele já com o nível novo; é só colocar outra gema e outra Refining Gem e forjar de novo.
+
 Versão 2.0.107
 
 • 279 apparel novas: cópias do visual de todas as roupas e armas Lv45, 55, 65, 75, 85 e 95 (Strong, Silver, Peacock, Bunny, Black Dragon, Kylin, Abaddon, Asura, Abyss, Hardin, Holy, Ice, Empathy, Justice, Sacrifice, Epic Prowess e muitas outras). Os equipamentos originais continuam iguais; as cópias têm "(Apparel)" no nome e servem na Apparel Fusion.

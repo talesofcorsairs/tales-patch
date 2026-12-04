@@ -1,3 +1,7 @@
+Versión 2.0.108
+
+• Forja: la ventana del herrero ya no se cierra después de forjar. El equipo se queda en su casilla con el nivel nuevo; solo pon otra gema y otra Refining Gem y forja de nuevo.
+
 Versión 2.0.107
 
 • 279 apparel nuevas: copias del aspecto de todas las ropas y armas Lv45, 55, 65, 75, 85 y 95 (Strong, Silver, Peacock, Bunny, Black Dragon, Kylin, Abaddon, Asura, Abyss, Hardin, Holy, Ice, Empathy, Justice, Sacrifice, Epic Prowess y muchas más). Los equipos originales siguen iguales; las copias llevan "(Apparel)" en el nombre y sirven en la Apparel Fusion.
