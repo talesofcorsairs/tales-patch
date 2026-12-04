@@ -1,3 +1,11 @@
+Version 2.0.106
+
+• New NPC in Argent City (2201, 2778): Reputation Exchange - Valeria. Click her to trade the reputation you collect for rewards: Refining Gem Lv1, Blacksmith Pliers, Hi-Amplifier of Strive, Party EXP Fruit, Heaven's Berry, Charmed Berry, Fairy Ration and the Lv1 pet stat fruits.
+
+• Reputation Tickets of 5K, 10K, 20K, 50K, 100K and 500K: turn your reputation into tickets to trade with other players or sell in your stall. Double click a ticket to get the reputation back.
+
+• How to earn reputation: be a mentor to a disciple (you earn some every time they level up) or buy tickets from other players.
+
 Version 2.0.105
 
 • Story Quest doubled: every story mission now gives double experience and gold, from the start to Winter Island. Items from the missions stay the same.

@@ -1,3 +1,11 @@
+Versão 2.0.106
+
+• Novo NPC em Argent City (2201, 2778): Reputation Exchange - Valeria. Clique nela para trocar a reputação que você junta por prêmios: Refining Gem Lv1, Blacksmith Pliers, Hi-Amplifier of Strive, Party EXP Fruit, Heaven's Berry, Charmed Berry, Fairy Ration e as frutas Lv1 de atributo do pet.
+
+• Reputation Tickets de 5K, 10K, 20K, 50K, 100K e 500K: transforme sua reputação em tickets para trocar com outros jogadores ou vender na barraca. Clique duplo no ticket devolve a reputação.
+
+• Como ganhar reputação: seja mestre de um discípulo (ganha a cada nível que ele sobe) ou compre tickets de outros jogadores.
+
 Versão 2.0.105
 
 • Story Quest em dobro: todas as missões da história agora dão o dobro de experiência e de ouro, do começo até a Winter Island. Os itens das missões continuam iguais.
