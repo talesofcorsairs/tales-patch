@@ -1,3 +1,9 @@
+Versión 2.0.109
+
+• Las 279 apparel de los equipos Lv45-95 ahora están en los cofres que ya existían, cada una en su lugar. La ropa fue al Apparel Chest de cada personaje: Lance (104 sets), Carsise (74), Phyllis (100) y Ami (100). Las armas fueron al Weapon Chest de cada clase: Champion (36), Crusader (51, espadas en par), Sharpshooter (30), Cleric (24), Seal Master (24) y Voyager (24).
+
+• Los 6 Gear Apparel Chests de la 2.0.107 salieron del IMP Mall y del Award Center.
+
 Versión 2.0.108
 
 • Forja: la ventana del herrero ya no se cierra después de forjar. El equipo se queda en su casilla con el nivel nuevo; solo pon otra gema y otra Refining Gem y forja de nuevo.

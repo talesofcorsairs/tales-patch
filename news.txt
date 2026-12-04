@@ -1,3 +1,9 @@
+Versão 2.0.109
+
+• As 279 apparel dos equipamentos Lv45-95 agora estão nos baús que já existiam, cada uma no seu lugar. As roupas foram para o baú de apparel de cada personagem: Lance (104 sets), Carsise (74), Phyllis (100) e Ami (100). As armas foram para o baú de arma de cada classe: Champion (36), Crusader (51, espadas em par), Sharpshooter (30), Cleric (24), Seal Master (24) e Voyager (24).
+
+• Os 6 Gear Apparel Chests da 2.0.107 saíram do IMP Mall e do Award Center.
+
 Versão 2.0.108
 
 • Forja: a janela do ferreiro não fecha mais depois de forjar. O equipamento continua na casa dele já com o nível novo; é só colocar outra gema e outra Refining Gem e forjar de novo.

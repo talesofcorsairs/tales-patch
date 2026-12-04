@@ -1,3 +1,9 @@
+Version 2.0.109
+
+• The 279 apparel of the Lv45-95 equipment are now in the chests that already existed, each in its place. Outfits went to each character's Apparel Chest: Lance (104 sets), Carsise (74), Phyllis (100) and Ami (100). Weapons went to each class's Weapon Chest: Champion (36), Crusader (51, swords in pairs), Sharpshooter (30), Cleric (24), Seal Master (24) and Voyager (24).
+
+• The 6 Gear Apparel Chests from 2.0.107 were removed from the IMP Mall and the Award Center.
+
 Version 2.0.108
 
 • Forge: the blacksmith window no longer closes after forging. The equipment stays in its slot with the new level; just add another gem and another Refining Gem and forge again.
