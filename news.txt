@@ -1,3 +1,9 @@
+Versão 2.0.113
+
+• O brilho da forja agora cresce em degraus antes da +14: de +5 a +8 a arma ganha uma camada fraca do efeito do tipo dela (raios, brasas, fumaça, anéis, faíscas ou espiral) e de +9 a +13 ganha duas camadas e o detalhe da ponta (estrela da espada, clarão do cano, corda de luz do arco, esfera do cajado). A +14 continua sendo o grande salto, com a aura completa.
+
+• Desde a +5 a gema também solta partículas em volta da arma: brasas com Fiery, Rage e Heart of Black Dragon, faíscas elétricas com Glowing, Shining e Striking, vento com Wind, fumaça roxa com Shadow, Eye e Soul of Black Dragon e brilhinhos com as outras gemas.
+
 Versão 2.0.112
 
 • Arcos Wolfen (Amethyst, Azure Wing e Serpent) e o Bane Bow agora também mostram a corda de luz da forja +14, de ponta a ponta do arco.

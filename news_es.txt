@@ -1,3 +1,9 @@
+Versión 2.0.113
+
+• El brillo de la forja ahora crece por escalones antes del +14: del +5 al +8 el arma gana una capa suave del efecto de su tipo (rayos, brasas, humo, anillos, chispas o espiral), y del +9 al +13 gana dos capas y el detalle de la punta (estrella de la espada, destello del cañón, cuerda de luz del arco, esfera del bastón). El +14 sigue siendo el gran salto, con el aura completa.
+
+• Desde el +5 la gema también suelta partículas alrededor del arma: brasas con Fiery, Rage y Heart of Black Dragon, chispas eléctricas con Glowing, Shining y Striking, viento con Wind, humo morado con Shadow, Eye y Soul of Black Dragon, y destellos con las demás gemas.
+
 Versión 2.0.112
 
 • Los arcos Wolfen (Amethyst, Azure Wing y Serpent) y el Bane Bow ahora también muestran la cuerda de luz de la forja +14, de punta a punta del arco.

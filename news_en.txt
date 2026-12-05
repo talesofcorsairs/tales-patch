@@ -1,3 +1,9 @@
+Version 2.0.113
+
+• The forge glow now grows in steps before +14: from +5 to +8 the weapon gets a faint layer of its type's effect (lightning, embers, smoke, rings, sparks or spiral), and from +9 to +13 it gets two layers plus the tip detail (sword star, muzzle flash, bow string of light, staff orb). +14 is still the big jump, with the full aura.
+
+• From +5 on, the gem also gives off particles around the weapon: embers with Fiery, Rage and Heart of Black Dragon, electric sparks with Glowing, Shining and Striking, wind with Wind, purple smoke with Shadow, Eye and Soul of Black Dragon, and little sparkles with the other gems.
+
 Version 2.0.112
 
 • Wolfen bows (Amethyst, Azure Wing and Serpent) and the Bane Bow now also show the string of light at forge +14, from one tip of the bow to the other.
