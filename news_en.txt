@@ -1,3 +1,9 @@
+Version 2.0.110
+
+• New glow for each weapon type at forge +14 or higher, in the color of your gems: swords get electric lightning running along the blade and a star flashing at the tip; greatswords get flames rising to the tip; daggers get dark smoke with glowing edges; guns get energy rings running to the barrel and a flash at the muzzle; bows get sparks and a string of light; staffs get an energy spiral and a spinning orb on the head. The effect grows up to +22.
+
+• 85 weapons that did not glow with forging now glow: Wolfen and Lv95 staffs, the missing bows and the Lv45-95 weapon apparel.
+
 Version 2.0.109
 
 • The 279 apparel of the Lv45-95 equipment are now in the chests that already existed, each in its place. Outfits went to each character's Apparel Chest: Lance (104 sets), Carsise (74), Phyllis (100) and Ami (100). Weapons went to each class's Weapon Chest: Champion (36), Crusader (51, swords in pairs), Sharpshooter (30), Cleric (24), Seal Master (24) and Voyager (24).

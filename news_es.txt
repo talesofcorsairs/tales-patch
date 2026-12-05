@@ -1,3 +1,9 @@
+Versión 2.0.110
+
+• Brillo nuevo para cada tipo de arma con forja +14 o más, del color de tus gemas: la espada tiene rayos eléctricos corriendo por la hoja y una estrella que parpadea en la punta; el mandoble, llamas que suben hasta la punta; la daga, humo oscuro con bordes encendidos; el arma de fuego, anillos de energía que corren hasta el cañón y un destello en la boca; el arco, chispas y una cuerda de luz; el bastón, una espiral de energía y una esfera girando en la cabeza. El efecto crece hasta +22.
+
+• 85 armas que no brillaban con la forja ahora brillan: bastones Wolfen y Lv95, los arcos que faltaban y las apparel de arma Lv45-95.
+
 Versión 2.0.109
 
 • Las 279 apparel de los equipos Lv45-95 ahora están en los cofres que ya existían, cada una en su lugar. La ropa fue al Apparel Chest de cada personaje: Lance (104 sets), Carsise (74), Phyllis (100) y Ami (100). Las armas fueron al Weapon Chest de cada clase: Champion (36), Crusader (51, espadas en par), Sharpshooter (30), Cleric (24), Seal Master (24) y Voyager (24).
