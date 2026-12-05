@@ -1,6 +1,12 @@
+Version 2.0.112
+
+• Wolfen bows (Amethyst, Azure Wing and Serpent) and the Bane Bow now also show the string of light at forge +14, from one tip of the bow to the other.
+
+• Server messages that were still in Portuguese are now in English: automatic gem combining and the pet level cap warning.
+
 Version 2.0.111
 
-• 19 more weapons now glow with forging, with the new effect of their type: Short Metal Sword, Assassin Sword, the Crusader's Tulwar, the Magical, Arcane, Ceremonial, Wooden, Fine, Grained, Emerald Vine, August Staff 1 and Elegant Staff staffs, and the Delusion Sword, Drakan, Dance of Evanescence, Tribal Sword, Amber Sword, Roar of Evanescence and Roar of Turbulence apparel.
+• 19 more weapons now glow when forged, each with the new effect of its type. Swords: Short Metal Sword, Assassin Sword and the Crusader's Tulwar. Staffs: Magical Staff, Arcane Staff, Ceremonial Staff, Wooden Stave, Fine Stave, Grained Stave, Emerald Vine Wand, August Staff 1 and Elegant Staff. Weapon apparel: Delusion Sword, Drakan, Dance of Evanescence, Tribal Sword, Amber Sword, Roar of Evanescence and Roar of Turbulence.
 
 • The staff orb is smaller and no longer hides the weapon.
 

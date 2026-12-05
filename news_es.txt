@@ -1,3 +1,9 @@
+Versión 2.0.112
+
+• Los arcos Wolfen (Amethyst, Azure Wing y Serpent) y el Bane Bow ahora también muestran la cuerda de luz de la forja +14, de punta a punta del arco.
+
+• Los avisos del servidor que aún estaban en portugués ahora están en inglés: combinación automática de gemas y mascota en el nivel máximo.
+
 Versión 2.0.111
 
 • 19 armas más ahora brillan con la forja, con el efecto nuevo de su tipo: Short Metal Sword, Assassin Sword, la Tulwar del Crusader, los bastones Magical, Arcane, Ceremonial, Wooden, Fine, Grained, Emerald Vine, August Staff 1 y Elegant Staff, y las apparel Delusion Sword, Drakan, Dance of Evanescence, Tribal Sword, Amber Sword, Roar of Evanescence y Roar of Turbulence.

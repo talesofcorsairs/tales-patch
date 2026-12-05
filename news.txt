@@ -1,3 +1,9 @@
+Versão 2.0.112
+
+• Arcos Wolfen (Amethyst, Azure Wing e Serpent) e o Bane Bow agora também mostram a corda de luz da forja +14, de ponta a ponta do arco.
+
+• Os avisos do servidor que ainda estavam em português agora estão em inglês: combinação automática de gemas e pet no nível limite.
+
 Versão 2.0.111
 
 • Mais 19 armas passaram a brilhar com a forja, com o efeito novo do tipo delas: Short Metal Sword, Assassin Sword, Tulwar do Crusader, os cajados Magical, Arcane, Ceremonial, Wooden, Fine, Grained, Emerald Vine, August Staff 1 e Elegant Staff, e as apparel Delusion Sword, Drakan, Dance of Evanescence, Tribal Sword, Amber Sword, Roar of Evanescence e Roar of Turbulence.
