@@ -1,3 +1,9 @@
+Versão 2.0.111
+
+• Mais 19 armas passaram a brilhar com a forja, com o efeito novo do tipo delas: Short Metal Sword, Assassin Sword, Tulwar do Crusader, os cajados Magical, Arcane, Ceremonial, Wooden, Fine, Grained, Emerald Vine, August Staff 1 e Elegant Staff, e as apparel Delusion Sword, Drakan, Dance of Evanescence, Tribal Sword, Amber Sword, Roar of Evanescence e Roar of Turbulence.
+
+• A esfera dos cajados ficou menor e não esconde mais a arma.
+
 Versão 2.0.110
 
 • Brilho novo por tipo de arma na forja +14 ou mais, na cor das suas gemas: espada com raios elétricos correndo pela lâmina e uma estrela que pisca na ponta; espadão com labaredas subindo até a ponta; adaga com fumaça escura e bordas acesas; arma de fogo com anéis de energia correndo até o cano e um clarão na boca; arco com faíscas e uma corda de luz; cajado com espiral de energia e uma esfera girando na cabeça. O efeito cresce até a +22.

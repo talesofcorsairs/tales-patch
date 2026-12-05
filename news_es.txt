@@ -1,3 +1,9 @@
+Versión 2.0.111
+
+• 19 armas más ahora brillan con la forja, con el efecto nuevo de su tipo: Short Metal Sword, Assassin Sword, la Tulwar del Crusader, los bastones Magical, Arcane, Ceremonial, Wooden, Fine, Grained, Emerald Vine, August Staff 1 y Elegant Staff, y las apparel Delusion Sword, Drakan, Dance of Evanescence, Tribal Sword, Amber Sword, Roar of Evanescence y Roar of Turbulence.
+
+• La esfera de los bastones es más pequeña y ya no tapa el arma.
+
 Versión 2.0.110
 
 • Brillo nuevo para cada tipo de arma con forja +14 o más, del color de tus gemas: la espada tiene rayos eléctricos corriendo por la hoja y una estrella que parpadea en la punta; el mandoble, llamas que suben hasta la punta; la daga, humo oscuro con bordes encendidos; el arma de fuego, anillos de energía que corren hasta el cañón y un destello en la boca; el arco, chispas y una cuerda de luz; el bastón, una espiral de energía y una esfera girando en la cabeza. El efecto crece hasta +22.
