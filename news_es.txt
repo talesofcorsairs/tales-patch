@@ -1,3 +1,11 @@
+Versión 2.0.128
+
+• Brillo de la forja sin cruces: ningún arma parpadea más en forma de cruz o estrella. Se quitaron las chispas eléctricas y los destellos en cruz de las gemas, y los rayos cruzados de los destellos de armas de fuego, arcos y báculos.
+
+• Brillo sin fallas: el aura ahora sigue toda la hoja, del mango a la punta, y las dos armas de quien usa una en cada mano brillan igual. Las armas anchas, como libros y pistolas, ya no muestran el brillo a pedazos.
+
+• Aurora Blade y Divinity Blade con un brillo de forja más grande y más fuerte en el juego.
+
 Versión 2.0.127
 
 • Launcher más rápido: cada actualización descarga solo los archivos que cambiaron, en lugar de todo el juego otra vez. Esta actualización todavía descarga todo por última vez.

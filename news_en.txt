@@ -1,3 +1,11 @@
+Version 2.0.128
+
+• Forge glow without crosses: no weapon flashes in a cross or star shape anymore. The gems' electric sparks and cross sparkles are gone, and so are the crossed rays of the flares on guns, bows and staffs.
+
+• Glow without gaps: the aura now follows the whole blade, from hilt to tip, and both weapons of dual-wielders glow the same. Wide weapons, such as books and pistols, no longer show the glow in patches.
+
+• Aurora Blade and Divinity Blade have a bigger, stronger forge glow in game.
+
 Version 2.0.127
 
 • Faster launcher: each update now downloads only the files that changed, instead of the whole game again. This update still downloads everything one last time.
