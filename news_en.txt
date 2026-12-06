@@ -1,3 +1,9 @@
+Version 2.0.123
+
+• New character selection screen: a card shows level, class, title, guild, map, VIP and last played. The selected character gets a ring and a column of light and holds the weapon with its forge glow. At the top of the screen, the next event with a countdown. New ENTER WORLD button and Delete set apart in red. Arrow keys switch characters, Enter plays and the mouse wheel turns your character. The card and the weapon glow show up after you log in once with each character.
+
+• On the login screen, the wrong password message now shows up below the login box instead of covering the fields.
+
 Version 2.0.122
 
 • Gems and Monster Info: Forsaken City (monsters up to Lv 45) now drops only the 5 Cracked Gems and Dark Swamp (up to Lv 55) only the 5 Chipped Gems, at 1% each. Other gems no longer drop in these maps: Cracked in Dark Swamp, and Fiery, Furious, Shining, Glowing, Shadow, Spirit, Explosive and Lustrious Gems in Forsaken City (they still drop elsewhere). Refining Gems are now 1% in both maps. These gems and Refining Gems are now legendary drops: they glow gold in Monster Info and the whole server is told when someone gets one. The Monster Info window is taller and shows every drop of the monster.

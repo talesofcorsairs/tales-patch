@@ -1,3 +1,9 @@
+Versão 2.0.123
+
+• Tela de escolha de personagem nova: um cartão mostra nível, classe, título, guilda, mapa, VIP e último acesso. O personagem escolhido ganha anel e coluna de luz e aparece com a arma na mão e o brilho da forja. No alto da tela, o próximo evento com contagem regressiva. Botão ENTER WORLD novo e o Delete separado, em vermelho. As setas trocam de personagem, Enter entra e a roda do mouse gira o personagem. O cartão e o brilho da arma aparecem depois que você entra uma vez com cada personagem.
+
+• Na tela de login, o aviso de senha errada agora aparece embaixo da caixa de login, sem cobrir os campos.
+
 Versão 2.0.122
 
 • Gemas e Monster Info: Forsaken City (monstros até Lv 45) agora solta só as 5 Cracked Gems e Dark Swamp (até Lv 55) só as 5 Chipped Gems, com 1% de chance cada. As outras gemas saíram desses mapas: Cracked em Dark Swamp e Fiery, Furious, Shining, Glowing, Shadow, Spirit, Explosive e Lustrious Gem em Forsaken City (continuam caindo em outros lugares). A Refining Gem passou para 1% nos dois mapas. Essas gemas e a Refining agora são drop lendário: brilham em dourado no Monster Info e o servidor todo é avisado quando alguém pega uma. A janela Monster Info ficou mais alta e mostra todos os drops do monstro.
