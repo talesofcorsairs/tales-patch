@@ -1,3 +1,7 @@
+Version 2.0.114
+
+• The World Boss (Mechanical Magic Robot, every day at 21:00 near Argent) now shows its real HP and attack in Monster Info: 1,000,000 HP and 400 attack. The window used to show the old 600,000 HP.
+
 Version 2.0.113
 
 • The forge glow now grows in steps before +14: from +5 to +8 the weapon gets a faint layer of its type's effect (lightning, embers, smoke, rings, sparks or spiral), and from +9 to +13 it gets two layers plus the tip detail (sword star, muzzle flash, bow string of light, staff orb). +14 is still the big jump, with the full aura.

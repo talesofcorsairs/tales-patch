@@ -1,3 +1,7 @@
+Versão 2.0.114
+
+• O World Boss (Mechanical Magic Robot, todo dia às 21:00 perto de Argent) agora mostra no Monster Info a vida e o ataque de verdade: 1.000.000 de HP e ataque 400. Antes a janela ainda mostrava os 600.000 de HP antigos.
+
 Versão 2.0.113
 
 • O brilho da forja agora cresce em degraus antes da +14: de +5 a +8 a arma ganha uma camada fraca do efeito do tipo dela (raios, brasas, fumaça, anéis, faíscas ou espiral) e de +9 a +13 ganha duas camadas e o detalhe da ponta (estrela da espada, clarão do cano, corda de luz do arco, esfera do cajado). A +14 continua sendo o grande salto, com a aura completa.
