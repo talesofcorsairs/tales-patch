@@ -844,3 +844,4 @@ scripts/lua/forms/preperty.clu
 scripts/lua/forms/preperty.bin
 texture/ui/ods/PublicD2.tga
 texture/ui/ods/PublicD2.wsd
+scripts/table/eventos_semana.txt

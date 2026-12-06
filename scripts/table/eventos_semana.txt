@@ -1,0 +1,9 @@
+# Tales of Corsairs: eventos mostrados no alto da tela de escolha de personagem (hora do servidor, UTC-3)
+# dia (0 domingo ... 6 sabado, -1 todo dia) <TAB> hh:mm <TAB> minutos <TAB> nome <TAB> local
+# Copiado do servidor: boss_mundial.lua (BM_HORARIOS), guerra_guildas.lua (GG_HORARIOS), hexatlon.lua (HEXA_HORARIOS)
+-1	12:00	60	World Boss	Argent City
+-1	21:00	60	World Boss	Argent City
+3	20:00	40	Guild War	Arena Island (Lv 40+)
+0	20:00	40	Guild War	Arena Island (Lv 40+)
+6	09:00	180	Hexathlon	up to Lv 75
+6	21:00	180	Hexathlon	up to Lv 75
