@@ -1,3 +1,7 @@
+Versión 2.0.137
+
+• Nuevo icono del oro en el inventario: una pila de monedas de oro, alineada, con la cantidad un poco más separada.
+
 Versión 2.0.136
 
 • Los mandobles (Champion) forjados recuperan la hoja de luz larga, sin las bolitas de las gemas.

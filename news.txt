@@ -1,3 +1,7 @@
+Versão 2.0.137
+
+• Ícone novo do ouro no inventário: uma pilha de moedas de ouro, alinhada, com o valor mais afastado.
+
 Versão 2.0.136
 
 • Espadões (Champion) forjados com a lâmina de luz comprida de volta, sem as bolinhas das gemas.
