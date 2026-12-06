@@ -1,3 +1,7 @@
+Versão 2.0.132
+
+• Forja: quando termina, agora mostra se deu certo ou errado. Aparece "Forging succeeded!" (ou "Forging failed.") no meio da tela e no chat, e a janela da forja continua aberta com o resultado escrito em verde ou vermelho (ex.: "SUCCESS! The item is now +7."), pronta para forjar de novo. O Combine (gemas, fusão e upgrade de apparel, fadas) também avisa sucesso ou falha.
+
 Versão 2.0.131
 
 • Tela de escolha de personagem: o duplo clique no personagem não entra mais no jogo, porque às vezes deixava o personagem bugado ao chegar no mapa. Para entrar, use o botão de entrar ou a tecla Enter.

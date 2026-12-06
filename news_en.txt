@@ -1,3 +1,7 @@
+Version 2.0.132
+
+• Forge: when it finishes, it now shows whether it worked. "Forging succeeded!" (or "Forging failed.") appears in the middle of the screen and in the chat, and the forge window stays open with the result written in green or red (e.g. "SUCCESS! The item is now +7."), ready to forge again. Combine (gems, apparel fusion and upgrade, fairies) also tells you if it succeeded or failed.
+
 Version 2.0.131
 
 • Character select screen: double-clicking a character no longer enters the game, because it sometimes left the character bugged on arrival in the map. To enter, use the enter button or the Enter key.
