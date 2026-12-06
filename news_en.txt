@@ -1,3 +1,8 @@
+Version 2.0.126
+
+• Character select screen: only the selected character holds the weapon; the others put it away.
+• The forge glow of weapons now shows right away on the character select screen, without having to play with the character first.
+
 Version 2.0.125
 
 • Forged weapons no longer have the white stars flashing around them: swords, greatswords, daggers, staffs, guns and bows. Flames, lightning, sparks, the gem color and the +14 aura stay the same.

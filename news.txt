@@ -1,3 +1,8 @@
+Versão 2.0.126
+
+• Tela de escolha de personagem: só o personagem selecionado fica com a arma na mão; os outros guardam a arma.
+• O brilho da forja das armas aparece logo na tela de escolha, sem precisar entrar no jogo antes com o personagem.
+
 Versão 2.0.125
 
 • Armas forjadas sem as estrelas brancas piscando em volta: espadas, espadões, adagas, cajados, armas de fogo e arcos. Chamas, raios, faíscas, a cor da gema e a aura da +14 continuam iguais.

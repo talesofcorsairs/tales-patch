@@ -1,3 +1,8 @@
+Versión 2.0.126
+
+• Pantalla de selección de personaje: solo el personaje seleccionado tiene el arma en la mano; los demás la guardan.
+• El brillo de forja de las armas aparece en la pantalla de selección desde el principio, sin tener que jugar antes con el personaje.
+
 Versión 2.0.125
 
 • Armas forjadas sin las estrellas blancas parpadeando alrededor: espadas, mandobles, dagas, bastones, armas de fuego y arcos. Las llamas, rayos, chispas, el color de la gema y el aura del +14 siguen igual.
