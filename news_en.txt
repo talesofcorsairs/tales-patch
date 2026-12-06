@@ -1,3 +1,7 @@
+Version 2.0.138
+
+• IMP MALL Fitting Room fixed: characters with forged weapons are no longer covered by a white smear.
+
 Version 2.0.137
 
 • New gold icon in the inventory: a stack of gold coins, aligned, with the amount a bit further away.

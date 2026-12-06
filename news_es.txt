@@ -1,3 +1,7 @@
+Versión 2.0.138
+
+• Probador del IMP MALL corregido: el personaje con arma forjada ya no queda cubierto por una mancha blanca.
+
 Versión 2.0.137
 
 • Nuevo icono del oro en el inventario: una pila de monedas de oro, alineada, con la cantidad un poco más separada.
