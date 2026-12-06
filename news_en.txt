@@ -1,3 +1,7 @@
+Version 2.0.118
+
+• Game options and 60 FPS: at 60 FPS, a normal click made the character keep walking after the mouse and not attack; now clicks work the same at 30 and 60 FPS, and holding the button still makes the character follow the mouse. Switching between 30 and 60 FPS takes effect right away. Game Settings options (Alt + O) are saved as soon as you click Confirm, and the Movement option stays the way you choose.
+
 Version 2.0.117
 
 • Top 3 titles: 1st, 2nd and 3rd place in every Captain's Journal ranking (Level, Achievements, Hunters, Boss Hunters, Wealth and PvP) get an exclusive gold, silver or bronze title with medals and glow. 1st place also gets a crown. The title is yours while you hold the place; the new "Top 3" tab in the achievements (Alt + J) shows your place.

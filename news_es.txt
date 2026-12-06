@@ -1,3 +1,7 @@
+Versión 2.0.118
+
+• Opciones del juego y 60 FPS: a 60 FPS, un clic normal hacía que el personaje siguiera caminando detrás del ratón y no atacara; ahora el clic funciona igual a 30 y a 60 FPS, y mantener el botón sigue haciendo que el personaje siga al ratón. El cambio entre 30 y 60 FPS se aplica al instante. Las opciones de Game Settings (Alt + O) se guardan al hacer clic en Confirm, y la opción Movement queda como la elijas.
+
 Versión 2.0.117
 
 • Títulos del Top 3: el 1.º, el 2.º y el 3.º lugar de cada ranking del Captain's Journal (Level, Achievements, Hunters, Boss Hunters, Wealth y PvP) ganan un título exclusivo de oro, plata o bronce, con medallas y brillo. El 1.º lugar además lleva una corona. El título es tuyo mientras mantengas el lugar; la nueva pestaña "Top 3" en los logros (Alt + J) muestra tu posición.
