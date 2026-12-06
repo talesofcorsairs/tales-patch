@@ -1,3 +1,7 @@
+Versão 2.0.120
+
+• Gemas: os monstros de Forsaken City agora soltam as 5 Cracked Gems (Wind, Striking, Colossus, Rage e Soul) com 1% de chance cada, e os de Dark Swamp soltam as 5 Chipped Gems com 1% cada. As Broken Gems saíram de Forsaken City. Gemas, Refining Gem e moedas no chão agora pegam com um clique perto delas, sem precisar de Shift.
+
 Versão 2.0.119
 
 • Janela do personagem (Alt + A): o título que você equipa no Captain's Journal agora aparece na linha Title, na cor da raridade. Linhas novas: Move Spd (velocidade de movimento) e VIP (seu nível VIP na cor dele). Base Exp e Base Drop já mostram o total com o bônus do VIP, e passar o mouse explica a conta. A reputação aparece com separador (1,720,000) e quem não tem guilda vê "None".

@@ -1,3 +1,7 @@
+Version 2.0.120
+
+• Gems: Forsaken City monsters now drop all 5 Cracked Gems (Wind, Striking, Colossus, Rage and Soul) at 1% each, and Dark Swamp monsters drop all 5 Chipped Gems at 1% each. Broken Gems no longer drop in Forsaken City. Gems, Refining Gems and coins on the ground can now be picked up by clicking near them, no Shift needed.
+
 Version 2.0.119
 
 • Character window (Alt + A): the title you equip in the Captain's Journal now shows on the Title line, in its rarity color. New lines: Move Spd (movement speed) and VIP (your VIP rank in its color). Base Exp and Base Drop now show the total with your VIP bonus, and hovering over them explains the math. Reputation is shown with separators (1,720,000) and players without a guild see "None".
