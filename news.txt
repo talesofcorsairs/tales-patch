@@ -1,3 +1,7 @@
+Versão 2.0.134
+
+• Tela de escolha de personagem com o visual antigo de volta (barra Enter, Create, Edit, Delete e Exit). Continuam as armas com brilho na mão do personagem escolhido, trocar de personagem pelas setas, Enter para entrar e a roda do mouse para girar.
+
 Versão 2.0.133
 
 • Brilho preso no mapa corrigido: grama, postes e barracas não ficam mais com brilhos de armas que já saíram da tela (piorava quanto mais tempo jogando).
