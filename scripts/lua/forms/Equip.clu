@@ -67,7 +67,7 @@ id = UI_GetScrollObj( scrollid, SCROLL_DOWN )
 UI_LoadButtonImage( id, "texture/ui/ods/PublicC.tga", 11, 9, 166, 0, TRUE )
 UI_SetSize( id, 11, 9 )
 -- rodape: ouro, cadeado e lixeira
-labItemgoldnumber = UI_CreateCompent( frmInv, LABELEX_TYPE, "labItemgoldnumber", 112, 12, 40, 545 )
+labItemgoldnumber = UI_CreateCompent( frmInv, LABELEX_TYPE, "labItemgoldnumber", 108, 12, 45, 545 )
 UI_SetTextColor( labItemgoldnumber, 4293976766 )
 UI_SetLabelExFont( labItemgoldnumber, DEFAULT_FONT, TRUE, COLOR_BLACK )
 btnLock = UI_CreateCompent( frmInv, BUTTON_TYPE, "btnLock", 14, 18, 166, 542 )
