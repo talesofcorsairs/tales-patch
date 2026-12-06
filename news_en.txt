@@ -1,3 +1,11 @@
+Version 2.0.124
+
+• Game texts without Chinese or "????": about 800 NPC and quest lines had broken pieces. Place links now show the right NPC name and the lost bits were removed.
+
+• English descriptions for the Demon (white and black), Witch, QiQii Hat and FeiFei Hat apparel.
+
+• The invalid guild name message and some server error messages now show up in English.
+
 Version 2.0.123
 
 • New character selection screen: a card shows level, class, title, guild, map, VIP and last played. The selected character gets a ring and a column of light and holds the weapon with its forge glow. At the top of the screen, the next event with a countdown. New ENTER WORLD button and Delete set apart in red. Arrow keys switch characters, Enter plays and the mouse wheel turns your character. The card and the weapon glow show up after you log in once with each character.

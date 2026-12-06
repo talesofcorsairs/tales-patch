@@ -1,3 +1,11 @@
+Versão 2.0.124
+
+• Textos do jogo sem chinês e sem "????": cerca de 800 falas de NPCs e de missões tinham pedaços quebrados. Os links de lugar agora mostram o nome do NPC certo e os trechos perdidos saíram.
+
+• Descrições em inglês nos apparel Demon (branco e preto), Witch, QiQii Hat e FeiFei Hat.
+
+• O aviso de nome de guilda inválido e alguns avisos de erro do servidor agora aparecem em inglês.
+
 Versão 2.0.123
 
 • Tela de escolha de personagem nova: um cartão mostra nível, classe, título, guilda, mapa, VIP e último acesso. O personagem escolhido ganha anel e coluna de luz e aparece com a arma na mão e o brilho da forja. No alto da tela, o próximo evento com contagem regressiva. Botão ENTER WORLD novo e o Delete separado, em vermelho. As setas trocam de personagem, Enter entra e a roda do mouse gira o personagem. O cartão e o brilho da arma aparecem depois que você entra uma vez com cada personagem.
