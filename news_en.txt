@@ -1,3 +1,7 @@
+Version 2.0.125
+
+• Forged weapons no longer have the white stars flashing around them: swords, greatswords, daggers, staffs, guns and bows. Flames, lightning, sparks, the gem color and the +14 aura stay the same.
+
 Version 2.0.124
 
 • Game texts without Chinese or "????": about 800 NPC and quest lines had broken pieces. Place links now show the right NPC name and the lost bits were removed.

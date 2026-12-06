@@ -1,3 +1,7 @@
+Versión 2.0.125
+
+• Armas forjadas sin las estrellas blancas parpadeando alrededor: espadas, mandobles, dagas, bastones, armas de fuego y arcos. Las llamas, rayos, chispas, el color de la gema y el aura del +14 siguen igual.
+
 Versión 2.0.124
 
 • Textos del juego sin chino ni "????": cerca de 800 diálogos de NPC y de misiones tenían partes rotas. Los enlaces de lugar ahora muestran el nombre correcto del NPC y se quitaron los trozos perdidos.
