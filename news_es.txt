@@ -1,3 +1,7 @@
+Versión 2.0.121
+
+• World Boss también al mediodía: el Mechanical Magic Robot ahora aparece dos veces al día en las afueras de Argent, a las 12:00 y a las 21:00, para que quien solo juega de día también participe. Su ataque subió a 500. Avisos para todo el servidor 60, 30, 15, 5 y 1 minuto antes (en Discord a los 60 y 15), y mientras esté vivo un recordatorio cada 10 minutos muestra dónde está y cuánto tiempo queda. El panel Mapas y Eventos del launcher ya muestra los dos horarios.
+
 Versión 2.0.120
 
 • Gemas: los monstruos de Forsaken City ahora sueltan las 5 Cracked Gems (Wind, Striking, Colossus, Rage y Soul) con 1% cada una, y los de Dark Swamp sueltan las 5 Chipped Gems con 1% cada una. Las Broken Gems ya no caen en Forsaken City. Las gemas, Refining Gems y monedas en el suelo ahora se recogen con un clic cerca de ellas, sin usar Shift.
