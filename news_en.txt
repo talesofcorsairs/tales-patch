@@ -1,3 +1,7 @@
+Version 2.0.122
+
+• Gems and Monster Info: Forsaken City (monsters up to Lv 45) now drops only the 5 Cracked Gems and Dark Swamp (up to Lv 55) only the 5 Chipped Gems, at 1% each. Other gems no longer drop in these maps: Cracked in Dark Swamp, and Fiery, Furious, Shining, Glowing, Shadow, Spirit, Explosive and Lustrious Gems in Forsaken City (they still drop elsewhere). Refining Gems are now 1% in both maps. These gems and Refining Gems are now legendary drops: they glow gold in Monster Info and the whole server is told when someone gets one. The Monster Info window is taller and shows every drop of the monster.
+
 Version 2.0.121
 
 • World Boss at noon too: the Mechanical Magic Robot now shows up twice a day on the outskirts of Argent, at 12:00 and 21:00, so players who can only play during the day can join too. Its attack is now 500. Server-wide alerts 60, 30, 15, 5 and 1 minute before (on Discord at 60 and 15), and while it is alive a reminder every 10 minutes shows where it is and how much time is left. The launcher's Maps and Events panel already shows both times.

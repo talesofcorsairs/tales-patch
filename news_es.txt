@@ -1,3 +1,7 @@
+Versión 2.0.122
+
+• Gemas y Monster Info: Forsaken City (monstruos hasta Lv 45) ahora suelta solo las 5 Cracked Gems y Dark Swamp (hasta Lv 55) solo las 5 Chipped Gems, con 1% cada una. Las demás gemas ya no caen en estos mapas: Cracked en Dark Swamp y Fiery, Furious, Shining, Glowing, Shadow, Spirit, Explosive y Lustrious Gem en Forsaken City (siguen cayendo en otros lugares). La Refining Gem pasó a 1% en los dos mapas. Estas gemas y la Refining ahora son drop legendario: brillan en dorado en el Monster Info y todo el servidor recibe el aviso cuando alguien consigue una. La ventana Monster Info es más alta y muestra todos los drops del monstruo.
+
 Versión 2.0.121
 
 • World Boss también al mediodía: el Mechanical Magic Robot ahora aparece dos veces al día en las afueras de Argent, a las 12:00 y a las 21:00, para que quien solo juega de día también participe. Su ataque subió a 500. Avisos para todo el servidor 60, 30, 15, 5 y 1 minuto antes (en Discord a los 60 y 15), y mientras esté vivo un recordatorio cada 10 minutos muestra dónde está y cuánto tiempo queda. El panel Mapas y Eventos del launcher ya muestra los dos horarios.
