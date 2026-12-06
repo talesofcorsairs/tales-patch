@@ -862,14 +862,14 @@ UI_LoadButtonImage(btnMonsterInfo, "texture/ui/corsairs/monstro.png", 67, 18, 24
 
 -- Monster Drop Information Tab
 -- Tales of Corsairs: janela nova da versao DX9 (frmMonsterInfo), copiada da interface da fonte.
--- Tales of Corsairs (2.0.89): janela mais larga (nomes ate 20 letras) e com 12 linhas; arte em monstro_info.png
-frmMonsterInfo = UI_CreateForm("frmMonsterInfo", FALSE, 236, 555, 0, 0, TRUE, TRUE)
-imgfrmMobDrops = UI_CreateCompent(frmMonsterInfo, IMAGE_TYPE, "imgfrmMobDrops", 236, 555, 0, 0)
-UI_LoadImage(imgfrmMobDrops, "texture/ui/corsairs/monstro_info.png", NORMAL, 236, 555, 0, 0)
+-- Tales of Corsairs (2.0.89): janela mais larga (nomes ate 20 letras) e com 15 linhas (2.0.122); arte em monstro_info.png
+frmMonsterInfo = UI_CreateForm("frmMonsterInfo", FALSE, 236, 675, 0, 0, TRUE, TRUE)
+imgfrmMobDrops = UI_CreateCompent(frmMonsterInfo, IMAGE_TYPE, "imgfrmMobDrops", 236, 675, 0, 0)
+UI_LoadImage(imgfrmMobDrops, "texture/ui/corsairs/monstro_info.png", NORMAL, 236, 675, 0, 0)
 
 -- Drop Data Columns
-imgfrmMobDrops = UI_CreateCompent(frmMonsterInfo, IMAGE_TYPE, "imgfrmMobDrops", 186, 480, 22, 54)
-UI_LoadImage(imgfrmMobDrops, "texture/ui/corsairs/monstro_info.png", NORMAL, 186, 480, 240, 0)
+imgfrmMobDrops = UI_CreateCompent(frmMonsterInfo, IMAGE_TYPE, "imgfrmMobDrops", 186, 600, 22, 54)
+UI_LoadImage(imgfrmMobDrops, "texture/ui/corsairs/monstro_info.png", NORMAL, 186, 600, 240, 0)
 
 -- Break Lines
 imgfrmMobInfoLines = UI_CreateCompent(frmMonsterInfo, IMAGE_TYPE, "imgfrmMobInfoLines", 173, 403, 33, 51)
@@ -895,7 +895,7 @@ d3dMobRaro = UI_CreateCompent(frmMonsterInfo, UI3D_COMPENT_TYPE, "d3dMobRaro", 2
 table.insert(MobDropCtl, d3dMobRaro)
 for i = 0, 14 do
 	local fora = 0
-	if i >= 12 then fora = 5000 end
+	if i >= 15 then fora = 5000 end
 	listMobDrops = UI_CreateCompent(frmMonsterInfo, COMMAND_ONE_TYPE, "listMobDrops"..i, 204, 37, 25, 56 + (i * 40) + fora)
 	table.insert(MobDropCtl, listMobDrops)
 	UI_SetIsDrag(listMobDrops, TRUE)
