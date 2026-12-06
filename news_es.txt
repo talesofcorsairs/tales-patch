@@ -1,3 +1,7 @@
+Versión 2.0.130
+
+• La Temp Bag (Alt+D) ahora se puede arrastrar por la pantalla como las demás ventanas y se queda donde la sueltes. Antes siempre volvía al centro de la pantalla.
+
 Versión 2.0.129
 
 • Los libros vuelven a brillar fuerte: Beef Tendon Bidirectional Tome, Deluxe Binding Encyclopaedia y Book of Salvation recuperan el destello blanco de la forja, ahora con chispas pequeñas. Las demás armas siguen sin estrellas ni cruces.

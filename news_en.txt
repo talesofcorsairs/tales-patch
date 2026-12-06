@@ -1,3 +1,7 @@
+Version 2.0.130
+
+• Temp Bag (Alt+D) can now be dragged around the screen like the other windows and stays where you drop it. Before, it always jumped back to the middle of the screen.
+
 Version 2.0.129
 
 • Books glow strong again: Beef Tendon Bidirectional Tome, Deluxe Binding Encyclopaedia and Book of Salvation have their white forge flare back, now with small sparks. Other weapons stay without stars and crosses.

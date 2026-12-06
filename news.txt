@@ -1,3 +1,7 @@
+Versão 2.0.130
+
+• Temp Bag (Alt+D) agora pode ser arrastada pela tela como as outras janelas e fica onde você soltar. Antes ela voltava sempre para o meio da tela.
+
 Versão 2.0.129
 
 • Livros com o brilho forte de volta: Beef Tendon Bidirectional Tome, Deluxe Binding Encyclopaedia e Book of Salvation voltaram a ter o clarão branco da forja, agora com faíscas pequenas. As outras armas continuam sem estrelas e sem cruzes.
