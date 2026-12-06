@@ -1,3 +1,8 @@
+Versión 2.0.133
+
+• Brillo pegado en el mapa corregido: el pasto, los postes y los puestos ya no se quedan con brillos de armas que ya salieron de la pantalla (empeoraba cuanto más tiempo jugabas).
+• Espadas y mandobles (Champion, Crusader) vuelven a tener el brillo original de la forja, bien visible, como los libros.
+
 Versión 2.0.132
 
 • Forja: al terminar, ahora muestra si salió bien o mal. Aparece "Forging succeeded!" (o "Forging failed.") en el centro de la pantalla y en el chat, y la ventana de la forja sigue abierta con el resultado escrito en verde o rojo (ej.: "SUCCESS! The item is now +7."), lista para forjar de nuevo. El Combine (gemas, fusión y mejora de apparel, hadas) también avisa si salió bien o mal.

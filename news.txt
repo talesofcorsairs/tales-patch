@@ -1,3 +1,8 @@
+Versão 2.0.133
+
+• Brilho preso no mapa corrigido: grama, postes e barracas não ficam mais com brilhos de armas que já saíram da tela (piorava quanto mais tempo jogando).
+• Espadas e espadões (Champion, Crusader) voltam a ter o brilho original da forja, bem visível, como os livros.
+
 Versão 2.0.132
 
 • Forja: quando termina, agora mostra se deu certo ou errado. Aparece "Forging succeeded!" (ou "Forging failed.") no meio da tela e no chat, e a janela da forja continua aberta com o resultado escrito em verde ou vermelho (ex.: "SUCCESS! The item is now +7."), pronta para forjar de novo. O Combine (gemas, fusão e upgrade de apparel, fadas) também avisa sucesso ou falha.
