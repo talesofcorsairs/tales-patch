@@ -1,3 +1,7 @@
+Version 2.0.135
+
+• Forged bows get the new glow back: gem color, aura at +14, light string and sparks, like the swords.
+
 Version 2.0.134
 
 • Character selection screen back to the old look (Enter, Create, Edit, Delete and Exit bar). Still there: glowing weapons in the chosen character's hands, arrow keys to switch characters, Enter to play and the mouse wheel to turn.

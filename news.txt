@@ -1,3 +1,7 @@
+Versão 2.0.135
+
+• Arcos forjados com o brilho novo de volta: cor da gema, aura na +14, corda de luz e faíscas, como nas espadas.
+
 Versão 2.0.134
 
 • Tela de escolha de personagem com o visual antigo de volta (barra Enter, Create, Edit, Delete e Exit). Continuam as armas com brilho na mão do personagem escolhido, trocar de personagem pelas setas, Enter para entrar e a roda do mouse para girar.

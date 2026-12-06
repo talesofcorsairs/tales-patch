@@ -1,3 +1,7 @@
+Versión 2.0.135
+
+• Los arcos forjados recuperan el brillo nuevo: color de la gema, aura en +14, cuerda de luz y chispas, como las espadas.
+
 Versión 2.0.134
 
 • Pantalla de selección de personaje con el aspecto antiguo de vuelta (barra Enter, Create, Edit, Delete y Exit). Siguen las armas con brillo en las manos del personaje elegido, cambiar de personaje con las flechas, Enter para entrar y la rueda del mouse para girar.
