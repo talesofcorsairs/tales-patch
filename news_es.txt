@@ -1,3 +1,7 @@
+Versión 2.0.136
+
+• Los mandobles (Champion) forjados recuperan la hoja de luz larga, sin las bolitas de las gemas.
+
 Versión 2.0.135
 
 • Los arcos forjados recuperan el brillo nuevo: color de la gema, aura en +14, cuerda de luz y chispas, como las espadas.
