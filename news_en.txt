@@ -1,3 +1,7 @@
+Version 2.0.116
+
+• VIP Club: level rewards no longer give gold and VIP 7 no longer includes the Lv5 Refining Gem Box, so VIP does not turn into pay to win. The other items, the EXP and drop bonus and the services stay the same.
+
 Version 2.0.115
 
 • Forged swords look cleaner: the star flashing at the tip and the cross-shaped sparkles around the blade are gone. The forge lightning and the other gem particles stay.

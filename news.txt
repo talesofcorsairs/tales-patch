@@ -1,3 +1,7 @@
+Versão 2.0.116
+
+• VIP Club: os prêmios de nível não dão mais ouro e o VIP 7 não traz mais a Lv5 Refining Gem Box, para o VIP não virar vantagem paga demais. Os outros itens, o bônus de EXP e drop e os serviços continuam iguais.
+
 Versão 2.0.115
 
 • As espadas forjadas ficaram mais limpas: saíram a estrela que piscava na ponta e os brilhinhos em cruz em volta da lâmina. Os raios da forja e as outras partículas das gemas continuam.
