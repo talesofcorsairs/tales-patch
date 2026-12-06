@@ -1,3 +1,7 @@
+Version 2.0.131
+
+• Character select screen: double-clicking a character no longer enters the game, because it sometimes left the character bugged on arrival in the map. To enter, use the enter button or the Enter key.
+
 Version 2.0.130
 
 • Temp Bag (Alt+D) can now be dragged around the screen like the other windows and stays where you drop it. Before, it always jumped back to the middle of the screen.

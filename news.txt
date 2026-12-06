@@ -1,3 +1,7 @@
+Versão 2.0.131
+
+• Tela de escolha de personagem: o duplo clique no personagem não entra mais no jogo, porque às vezes deixava o personagem bugado ao chegar no mapa. Para entrar, use o botão de entrar ou a tecla Enter.
+
 Versão 2.0.130
 
 • Temp Bag (Alt+D) agora pode ser arrastada pela tela como as outras janelas e fica onde você soltar. Antes ela voltava sempre para o meio da tela.

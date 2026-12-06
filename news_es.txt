@@ -1,3 +1,7 @@
+Versión 2.0.131
+
+• Pantalla de selección de personaje: el doble clic en el personaje ya no entra al juego, porque a veces dejaba el personaje con fallos al llegar al mapa. Para entrar, usa el botón de entrar o la tecla Enter.
+
 Versión 2.0.130
 
 • La Temp Bag (Alt+D) ahora se puede arrastrar por la pantalla como las demás ventanas y se queda donde la sueltes. Antes siempre volvía al centro de la pantalla.
