@@ -1,3 +1,7 @@
+Versão 2.0.127
+
+• Launcher mais rápido: a cada atualização ele baixa só os arquivos que mudaram, em vez de baixar o jogo todo de novo. Nesta atualização ainda baixa tudo uma última vez.
+
 Versão 2.0.126
 
 • Tela de escolha de personagem: só o personagem selecionado fica com a arma na mão; os outros guardam a arma.

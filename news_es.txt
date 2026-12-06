@@ -1,3 +1,7 @@
+Versión 2.0.127
+
+• Launcher más rápido: cada actualización descarga solo los archivos que cambiaron, en lugar de todo el juego otra vez. Esta actualización todavía descarga todo por última vez.
+
 Versión 2.0.126
 
 • Pantalla de selección de personaje: solo el personaje seleccionado tiene el arma en la mano; los demás la guardan.

@@ -1,3 +1,7 @@
+Version 2.0.127
+
+• Faster launcher: each update now downloads only the files that changed, instead of the whole game again. This update still downloads everything one last time.
+
 Version 2.0.126
 
 • Character select screen: only the selected character holds the weapon; the others put it away.
