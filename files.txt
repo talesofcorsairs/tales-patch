@@ -840,3 +840,7 @@ texture/icon/n7321.png
 texture/icon/n7322.png
 texture/icon/n7323.png
 model/item/02050004.lgo
+scripts/lua/forms/preperty.clu
+scripts/lua/forms/preperty.bin
+texture/ui/ods/PublicD2.tga
+texture/ui/ods/PublicD2.wsd

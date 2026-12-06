@@ -236,3 +236,21 @@ labRateFairy = UI_CreateCompent( frmState, LABELEX_TYPE, "labRateFairy", 30, 10,
 UI_SetCaption( labRateFairy, "4x" )
 UI_SetTextColor( labRateFairy, COLOR_CHA_GOLD )
 UI_SetLabelExFont( labRateFairy, DEFAULT_FONT, TRUE, COLOR_BLACK )
+-- Tales of Corsairs: Move Spd ao lado de Phys Resist e VIP ao lado de Base Fairy (nomes no PublicD2.tga, ferramentas\skin_status.py)
+labMspeedShow  = UI_CreateCompent( frmState, LABELEX_TYPE, "labMspeedShow", 40, 10, 180, 294 )
+UI_SetCaption( labMspeedShow, "0" )
+UI_SetTextColor( labMspeedShow, COLOR_CHA_VALUE )
+UI_SetLabelExFont( labMspeedShow, DEFAULT_FONT, TRUE, COLOR_BLACK )
+
+labVipShow  = UI_CreateCompent( frmState, LABELEX_TYPE, "labVipShow", 80, 10, 150, 400 )
+UI_SetCaption( labVipShow, "" )
+UI_SetTextColor( labVipShow, COLOR_CHA_VALUE )
+UI_SetLabelExFont( labVipShow, DEFAULT_FONT, TRUE, COLOR_BLACK )
+
+
+-- Tales of Corsairs: controle novo da versao DX9 (labTitle), copiado da interface da fonte.
+labTitle = UI_CreateCompent( frmState, LABELEX_TYPE, "labTitle", 400, 150, 10, 3 )
+UI_SetCaption( labTitle, "Character")
+UI_SetTextColor( labTitle, COLOR_BLACK )
+UI_SetLabelExFont( labTitle, DEFAULT_FONT, TRUE, COLOR_WHITE )
+UI_SetIsShow( labTitle, FALSE )
