@@ -1,3 +1,9 @@
+Version 2.0.129
+
+• Books glow strong again: Beef Tendon Bidirectional Tome, Deluxe Binding Encyclopaedia and Book of Salvation have their white forge flare back, now with small sparks. Other weapons stay without stars and crosses.
+
+• Fix: the game could close by itself when hovering over a target after changing map or character.
+
 Version 2.0.128
 
 • Forge glow without crosses: no weapon flashes in a cross or star shape anymore. The gems' electric sparks and cross sparkles are gone, and so are the crossed rays of the flares on guns, bows and staffs.

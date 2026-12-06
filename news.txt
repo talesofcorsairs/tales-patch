@@ -1,3 +1,9 @@
+Versão 2.0.129
+
+• Livros com o brilho forte de volta: Beef Tendon Bidirectional Tome, Deluxe Binding Encyclopaedia e Book of Salvation voltaram a ter o clarão branco da forja, agora com faíscas pequenas. As outras armas continuam sem estrelas e sem cruzes.
+
+• Correção: o jogo podia fechar sozinho ao passar o mouse sobre um alvo depois de trocar de mapa ou de personagem.
+
 Versão 2.0.128
 
 • Brilho da forja sem cruzes: nenhuma arma pisca mais em forma de cruz ou estrela. Saíram as faíscas elétricas e os brilhinhos em cruz das gemas e os raios cruzados dos clarões de armas de fogo, arcos e cajados.

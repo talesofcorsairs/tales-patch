@@ -1,3 +1,9 @@
+Versión 2.0.129
+
+• Los libros vuelven a brillar fuerte: Beef Tendon Bidirectional Tome, Deluxe Binding Encyclopaedia y Book of Salvation recuperan el destello blanco de la forja, ahora con chispas pequeñas. Las demás armas siguen sin estrellas ni cruces.
+
+• Corrección: el juego podía cerrarse solo al pasar el ratón sobre un objetivo después de cambiar de mapa o de personaje.
+
 Versión 2.0.128
 
 • Brillo de la forja sin cruces: ningún arma parpadea más en forma de cruz o estrella. Se quitaron las chispas eléctricas y los destellos en cruz de las gemas, y los rayos cruzados de los destellos de armas de fuego, arcos y báculos.
