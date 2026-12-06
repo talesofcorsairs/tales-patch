@@ -1,3 +1,11 @@
+Version 2.0.117
+
+• Top 3 titles: 1st, 2nd and 3rd place in every Captain's Journal ranking (Level, Achievements, Hunters, Boss Hunters, Wealth and PvP) get an exclusive gold, silver or bronze title with medals and glow. 1st place also gets a crown. The title is yours while you hold the place; the new "Top 3" tab in the achievements (Alt + J) shows your place.
+
+• The First Duel achievement now gives the Challenger title.
+
+• Daily login: day 9 a Party EXP Fruit, day 20 ten Fruity Mix, day 22 ten Magical Potion and day 25 two Party EXP Fruits, all bound to the character.
+
 Version 2.0.116
 
 • VIP Club: level rewards no longer give gold and VIP 7 no longer includes the Lv5 Refining Gem Box, so VIP does not turn into pay to win. The other items, the EXP and drop bonus and the services stay the same.

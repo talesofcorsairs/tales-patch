@@ -1,3 +1,11 @@
+Versión 2.0.117
+
+• Títulos del Top 3: el 1.º, el 2.º y el 3.º lugar de cada ranking del Captain's Journal (Level, Achievements, Hunters, Boss Hunters, Wealth y PvP) ganan un título exclusivo de oro, plata o bronce, con medallas y brillo. El 1.º lugar además lleva una corona. El título es tuyo mientras mantengas el lugar; la nueva pestaña "Top 3" en los logros (Alt + J) muestra tu posición.
+
+• El logro First Duel ahora da el título Challenger.
+
+• Conexión diaria: día 9 una Party EXP Fruit, día 20 diez Fruity Mix, día 22 diez Magical Potion y día 25 dos Party EXP Fruit, todos ligados al personaje.
+
 Versión 2.0.116
 
 • VIP Club: los premios de nivel ya no dan oro y el VIP 7 ya no trae la Lv5 Refining Gem Box, para que el VIP no se vuelva pay to win. Los demás objetos, el bono de EXP y drop y los servicios siguen iguales.
