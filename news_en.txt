@@ -1,3 +1,7 @@
+Version 2.0.115
+
+• Forged swords look cleaner: the star flashing at the tip and the cross-shaped sparkles around the blade are gone. The forge lightning and the other gem particles stay.
+
 Version 2.0.114
 
 • The World Boss (Mechanical Magic Robot, every day at 21:00 near Argent) now shows its real HP and attack in Monster Info: 1,000,000 HP and 400 attack. The window used to show the old 600,000 HP.

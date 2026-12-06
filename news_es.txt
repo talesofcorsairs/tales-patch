@@ -1,3 +1,7 @@
+Versión 2.0.115
+
+• Las espadas forjadas se ven más limpias: se quitaron la estrella que parpadeaba en la punta y los destellos en cruz alrededor de la hoja. Los rayos de la forja y las demás partículas de las gemas se mantienen.
+
 Versión 2.0.114
 
 • El World Boss (Mechanical Magic Robot, todos los días a las 21:00 cerca de Argent) ahora muestra en Monster Info su vida y ataque reales: 1.000.000 de HP y ataque 400. Antes la ventana mostraba los 600.000 de HP antiguos.
