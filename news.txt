@@ -1,3 +1,7 @@
+Versão 2.0.119
+
+• Janela do personagem (Alt + A): o título que você equipa no Captain's Journal agora aparece na linha Title, na cor da raridade. Linhas novas: Move Spd (velocidade de movimento) e VIP (seu nível VIP na cor dele). Base Exp e Base Drop já mostram o total com o bônus do VIP, e passar o mouse explica a conta. A reputação aparece com separador (1,720,000) e quem não tem guilda vê "None".
+
 Versão 2.0.118
 
 • Opções do jogo e 60 FPS: em 60 FPS, um clique normal fazia o personagem sair andando atrás do mouse e não atacar; agora o clique funciona igual em 30 e em 60 FPS, e segurar o botão continua fazendo o personagem seguir o mouse. A troca entre 30 e 60 FPS vale na hora. As opções do Game Settings (Alt + O) ficam salvas assim que você clica em Confirm, e a opção Movement fica como você escolher.

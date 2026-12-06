@@ -1,3 +1,7 @@
+Versión 2.0.119
+
+• Ventana del personaje (Alt + A): el título que equipas en el Captain's Journal ahora aparece en la línea Title, con el color de su rareza. Líneas nuevas: Move Spd (velocidad de movimiento) y VIP (tu nivel VIP con su color). Base Exp y Base Drop ya muestran el total con tu bono VIP, y al pasar el ratón se explica el cálculo. La reputación aparece con separadores (1,720,000) y quien no tiene gremio ve "None".
+
 Versión 2.0.118
 
 • Opciones del juego y 60 FPS: a 60 FPS, un clic normal hacía que el personaje siguiera caminando detrás del ratón y no atacara; ahora el clic funciona igual a 30 y a 60 FPS, y mantener el botón sigue haciendo que el personaje siga al ratón. El cambio entre 30 y 60 FPS se aplica al instante. Las opciones de Game Settings (Alt + O) se guardan al hacer clic en Confirm, y la opción Movement queda como la elijas.

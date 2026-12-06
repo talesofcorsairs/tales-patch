@@ -1,3 +1,7 @@
+Version 2.0.119
+
+• Character window (Alt + A): the title you equip in the Captain's Journal now shows on the Title line, in its rarity color. New lines: Move Spd (movement speed) and VIP (your VIP rank in its color). Base Exp and Base Drop now show the total with your VIP bonus, and hovering over them explains the math. Reputation is shown with separators (1,720,000) and players without a guild see "None".
+
 Version 2.0.118
 
 • Game options and 60 FPS: at 60 FPS, a normal click made the character keep walking after the mouse and not attack; now clicks work the same at 30 and 60 FPS, and holding the button still makes the character follow the mouse. Switching between 30 and 60 FPS takes effect right away. Game Settings options (Alt + O) are saved as soon as you click Confirm, and the Movement option stays the way you choose.
