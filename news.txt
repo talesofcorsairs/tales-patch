@@ -1,3 +1,7 @@
+Versão 2.0.140
+
+• Dicas mais claras no King of the Ring Emblem, Saint of the Ring Emblem e Chaos Chest: de onde vêm (Chaos Argent, a cada 6 h: 01:00, 07:00, 13:00 e 19:00), onde trocar (Chaos Administrator em Icicle ou Shaitan) e o que o Chaos Chest dá.
+
 Versão 2.0.139
 
 • Chances novas na forja: até Lv 3 100%, Lv 4 95%, Lv 5 80%, Lv 6 70%, Lv 7 60%, Lv 8 50% e Lv 9 40%. Se falhar, o equipamento não se perde.
