@@ -1,3 +1,10 @@
+Version 2.0.139
+
+• New forging chances: up to Lv 3 100%, Lv 4 95%, Lv 5 80%, Lv 6 70%, Lv 7 60%, Lv 8 50% and Lv 9 40%. If it fails, the equipment is not lost.
+• New gem combining chances: up to Lv 5 100%, Lv 6 80%, Lv 7 70%, Lv 8 60% and Lv 9 50%.
+• Blue Forging Fruit and Red Combining Fruit now work: +10% chance for 1 minute. Eat it before talking to the NPC; the window shows the chance with the bonus.
+• Apparel Fusion: right-clicking the equipment sends it straight to the Equipment slot, even before the apparel.
+
 Version 2.0.138
 
 • IMP MALL Fitting Room fixed: characters with forged weapons are no longer covered by a white smear.

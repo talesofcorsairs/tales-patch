@@ -1,3 +1,10 @@
+Versão 2.0.139
+
+• Chances novas na forja: até Lv 3 100%, Lv 4 95%, Lv 5 80%, Lv 6 70%, Lv 7 60%, Lv 8 50% e Lv 9 40%. Se falhar, o equipamento não se perde.
+• Chances novas para combinar gemas: até Lv 5 100%, Lv 6 80%, Lv 7 70%, Lv 8 60% e Lv 9 50%.
+• Blue Forging Fruit e Red Combining Fruit agora funcionam: +10% de chance por 1 minuto. Coma antes de falar com o NPC; a janela mostra a chance com o bônus.
+• Apparel Fusion: o botão direito no equipamento leva ele direto para a casa Equipment, mesmo antes do apparel.
+
 Versão 2.0.138
 
 • Provador do IMP MALL corrigido: o personagem com arma forjada não fica mais coberto por uma mancha branca.
