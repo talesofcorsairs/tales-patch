@@ -1,3 +1,7 @@
+Versión 2.0.142
+
+• Pantalla de carga: el cuadro de atajos ahora muestra Alt+N (What's New) y la segunda barra de atajos (teclas 1 a 0).
+
 Versión 2.0.141
 
 • Segunda barra de atajos: una barra nueva encima de F1-F12. Arrastra habilidades e ítems y úsalos con las teclas 1 a 0, - e = (o Shift+F1 a F12). Ctrl+T activa/desactiva las teclas de número.

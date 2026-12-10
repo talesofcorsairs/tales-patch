@@ -1,3 +1,7 @@
+Versão 2.0.142
+
+• Tela de carregamento: o quadro de atalhos agora mostra o Alt+N (What's New) e a segunda barra de atalhos (teclas 1 a 0).
+
 Versão 2.0.141
 
 • Segunda barra de atalhos: uma barra nova em cima da F1-F12. Arraste skills e itens para ela e use com as teclas 1 a 0, - e = (ou Shift+F1 a F12). Ctrl+T liga/desliga as teclas de número.

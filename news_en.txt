@@ -1,3 +1,7 @@
+Version 2.0.142
+
+• Loading screen: the shortcuts board now shows Alt+N (What's New) and the second shortcut bar (keys 1 to 0).
+
 Version 2.0.141
 
 • Second shortcut bar: a new bar above F1-F12. Drag skills and items onto it and use them with the keys 1 to 0, - and = (or Shift+F1 to F12). Ctrl+T turns the number keys on/off.
