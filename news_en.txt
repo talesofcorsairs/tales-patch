@@ -1,3 +1,13 @@
+Version 2.0.141
+
+• Second shortcut bar: a new bar above F1-F12. Drag skills and items onto it and use them with the keys 1 to 0, - and = (or Shift+F1 to F12). Ctrl+T turns the number keys on/off.
+• What's New window (Alt+N): the news of every version inside the game, in English, Spanish or Portuguese. It opens by itself when a new version comes out, and from the scroll icon next to the minimap.
+• Market revamped: categories with icons (weapons, equipment, apparel, gems, consumables, fairies and more), class and level filters, and sorting by clicking the header.
+• Market price: every item shows the average of its latest sales and whether the price is cheaper or more expensive than that.
+• Market favorites: star an item and get a chat message when it is listed or gets cheaper.
+• Try button in the Market: try weapons and clothes on your character before walking to the stall.
+• World Boss (Mechanical Magic Robot): dodge lowered to 150, easier to hit.
+
 Version 2.0.140
 
 • Clearer tooltips on King of the Ring Emblem, Saint of the Ring Emblem and Chaos Chest: where they come from (Chaos Argent, every 6 h: 01:00, 07:00, 13:00 and 19:00), where to trade them (Chaos Administrator in Icicle or Shaitan) and what the Chaos Chest gives.

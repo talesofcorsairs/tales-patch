@@ -1,3 +1,13 @@
+Versão 2.0.141
+
+• Segunda barra de atalhos: uma barra nova em cima da F1-F12. Arraste skills e itens para ela e use com as teclas 1 a 0, - e = (ou Shift+F1 a F12). Ctrl+T liga/desliga as teclas de número.
+• Janela What's New (Alt+N): as novidades de cada versão dentro do jogo, em inglês, espanhol ou português. Abre sozinha quando sai uma versão nova e pelo ícone do pergaminho ao lado do minimapa.
+• Market renovado: categorias com ícone (armas, equipamentos, apparel, gemas, consumíveis, fadas e mais), filtros de classe e de nível e ordem clicando no cabeçalho.
+• Preço médio de mercado: cada item mostra a média das últimas vendas e se o preço está mais barato ou mais caro que ela.
+• Favoritos no Market: marque a estrela de um item e receba um aviso no chat quando ele aparecer à venda ou ficar mais barato.
+• Botão Try no Market: prove armas e roupas no seu personagem antes de ir até a barraca.
+• World Boss (Mechanical Magic Robot): esquiva reduzida para 150, fica mais fácil acertar.
+
 Versão 2.0.140
 
 • Dicas mais claras no King of the Ring Emblem, Saint of the Ring Emblem e Chaos Chest: de onde vêm (Chaos Argent, a cada 6 h: 01:00, 07:00, 13:00 e 19:00), onde trocar (Chaos Administrator em Icicle ou Shaitan) e o que o Chaos Chest dá.
