@@ -1,3 +1,8 @@
+Version 2.0.143
+
+• Fairies Marriage is clearer: with the window empty, a table shows the 7 Demonic Fruits, the 10 + 10 materials of each and how many you have (green = ready, red = missing). The fruit in your bag is shown in gold.
+• With a fruit placed, the missing material shows in red with how many you still need, and the Marry button unlocks by itself as soon as the materials reach your bag.
+
 Version 2.0.142
 
 • Loading screen: the shortcuts board now shows Alt+N (What's New) and the second shortcut bar (keys 1 to 0).

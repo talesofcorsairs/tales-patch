@@ -1,3 +1,8 @@
+Versión 2.0.143
+
+• Fairies Marriage más clara: con la ventana vacía, una tabla muestra las 7 Demonic Fruits, los 10 + 10 materiales de cada una y cuántos tienes (verde = listo, rojo = falta). La fruta que está en tu mochila aparece en dorado.
+• Con la fruta colocada, el material que falta aparece en rojo con cuánto falta, y el botón Marry se activa solo en cuanto los materiales llegan a tu mochila.
+
 Versión 2.0.142
 
 • Pantalla de carga: el cuadro de atajos ahora muestra Alt+N (What's New) y la segunda barra de atajos (teclas 1 a 0).
