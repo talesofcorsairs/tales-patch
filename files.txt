@@ -1312,3 +1312,7 @@ effect/ksyg01.par
 effect/ksyg02.par
 effect/ksyg03.par
 effect/ksyg04.par
+texture/ui/corsairs/novidades.png
+texture/ui/corsairs/novidades.wsd
+texture/ui/ods/frmfast12n.png
+texture/ui/ods/frmfast12n.wsd
