@@ -1,3 +1,9 @@
+Versión 2.0.147
+
+• Las dos barras de atajos (1 a = y F1 a F12) ahora forman un solo marco, sin el borde entre ellas.
+• El ícono del oro en el inventario quedó centrado en su caja.
+• World Boss: la evasión del Mechanical Magic Robot bajó de 150 a 120, así que tus golpes aciertan más.
+
 Versión 2.0.146
 
 • Banco de la cuenta: ahora el banco es uno solo para tus 3 personajes. Lo que un personaje guarda, los demás de la misma cuenta lo ven y pueden sacarlo. Los bancos que cada personaje ya tenía se juntaron automáticamente, sin perder ningún objeto.

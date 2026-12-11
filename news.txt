@@ -1,3 +1,9 @@
+Versão 2.0.147
+
+• As duas barras de atalho (1 a = e F1 a F12) agora formam um quadro só, sem a borda separando uma da outra.
+• O ícone do ouro no inventário ficou centralizado na caixa.
+• World Boss: a esquiva do Mechanical Magic Robot caiu de 150 para 120, então os golpes acertam mais.
+
 Versão 2.0.146
 
 • Banco da conta: agora o banco é um só para os seus 3 personagens. O que um personagem guarda, os outros da mesma conta veem e podem tirar. Os bancos que cada personagem já tinha foram juntados automaticamente, sem perder nenhum item.

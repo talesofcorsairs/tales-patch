@@ -1,3 +1,9 @@
+Version 2.0.147
+
+• The two skill bars (1 to = and F1 to F12) are now a single frame, with no border between them.
+• The gold icon in the inventory is now centered in its box.
+• World Boss: the Mechanical Magic Robot's dodge went down from 150 to 120, so your hits land more often.
+
 Version 2.0.146
 
 • Account bank: your bank is now shared by your 3 characters. Whatever one character stores, the others on the same account can see and take out. The banks each character already had were merged automatically, without losing any item.
