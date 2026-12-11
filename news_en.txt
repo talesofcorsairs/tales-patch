@@ -1,3 +1,9 @@
+Version 2.0.146
+
+• Account bank: your bank is now shared by your 3 characters. Whatever one character stores, the others on the same account can see and take out. The banks each character already had were merged automatically, without losing any item.
+• The bank grew to 144 slots (3 × 48), with a scroll bar.
+• Bank search: type part of an item name (or its number) and the bank lights up what matches, dims the rest and scrolls to the first match. The X button clears the search. Right-click a match to take it out.
+
 Version 2.0.145
 
 • New IMP Mall prices: Fairy, Leveling, Forging, Apparels, Miscellaneous and the Special passes now cost twice as much. Fairy Ration goes to 10 IMPs and every Lucky Chest is now 60 IMPs.

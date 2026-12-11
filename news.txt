@@ -1,3 +1,9 @@
+Versão 2.0.146
+
+• Banco da conta: agora o banco é um só para os seus 3 personagens. O que um personagem guarda, os outros da mesma conta veem e podem tirar. Os bancos que cada personagem já tinha foram juntados automaticamente, sem perder nenhum item.
+• O banco cresceu para 144 casas (3 × 48), com barra de rolagem.
+• Pesquisa no banco: digite parte do nome do item (ou o número dele) e o banco acende o que bate, apaga o resto e rola até o primeiro achado. O botão X limpa a pesquisa. Clique com o botão direito no achado para tirar.
+
 Versão 2.0.145
 
 • IMP Mall com preços novos: Fairy, Leveling, Forging, Apparels, Miscellaneous e os passes Special custam o dobro. O Fairy Ration passa a 10 IMPs e todas as Lucky Chests ficam a 60 IMPs.
