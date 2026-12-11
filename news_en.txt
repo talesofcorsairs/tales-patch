@@ -1,3 +1,8 @@
+Version 2.0.145
+
+• New IMP Mall prices: Fairy, Leveling, Forging, Apparels, Miscellaneous and the Special passes now cost twice as much. Fairy Ration goes to 10 IMPs and every Lucky Chest is now 60 IMPs.
+• Fitting Room: the weapon no longer cuts through the character. The model stands in a combat pose and the sword shows in front of or behind the body, as it should.
+
 Version 2.0.144
 
 • The What's New icon (Alt+N), on the right below the minimap, now has the same size and golden ring as the other icons in that column.

@@ -1,3 +1,8 @@
+Versão 2.0.145
+
+• IMP Mall com preços novos: Fairy, Leveling, Forging, Apparels, Miscellaneous e os passes Special custam o dobro. O Fairy Ration passa a 10 IMPs e todas as Lucky Chests ficam a 60 IMPs.
+• Fitting Room: a arma não atravessa mais o personagem. O boneco fica em pose de combate e a espada aparece na frente ou atrás do corpo, como deve ser.
+
 Versão 2.0.144
 
 • O ícone do What's New (Alt+N), à direita embaixo do minimapa, agora tem o mesmo tamanho e o mesmo aro dourado dos outros ícones da coluna.
