@@ -1,3 +1,7 @@
+Versión 2.0.144
+
+• El icono de What's New (Alt+N), a la derecha debajo del minimapa, ahora tiene el mismo tamaño y el mismo aro dorado que los demás iconos de la columna.
+
 Versión 2.0.143
 
 • Fairies Marriage más clara: con la ventana vacía, una tabla muestra las 7 Demonic Fruits, los 10 + 10 materiales de cada una y cuántos tienes (verde = listo, rojo = falta). La fruta que está en tu mochila aparece en dorado.

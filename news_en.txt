@@ -1,3 +1,7 @@
+Version 2.0.144
+
+• The What's New icon (Alt+N), on the right below the minimap, now has the same size and golden ring as the other icons in that column.
+
 Version 2.0.143
 
 • Fairies Marriage is clearer: with the window empty, a table shows the 7 Demonic Fruits, the 10 + 10 materials of each and how many you have (green = ready, red = missing). The fruit in your bag is shown in gold.
