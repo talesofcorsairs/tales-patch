@@ -1,3 +1,12 @@
+Versión 2.0.149
+
+• Mejores premios de los jefes diarios del Demonic World: Fury Kara y Morpheus Abyss Demon sueltan los cofres de equipo divino con 10% cada uno (antes 1%), y además Refining Gem (20%), Angelic Dice (10%), Fairy Box (50%) y Beautiful Chest (50%).
+• Firm Guard y Vicious Relic Protector: cofre de equipo con 5% (antes 1%), más Refining Gem (10%) y Fairy Box (30%).
+• Jefes del Winter Island (Stone Dragon Lord, Evil Snow Leopard e Icy Soul Lord) ahora sueltan Mystic Chest (30%), Fairy Box (20%) y Refining Gem (3%); el Battle Shield del Icy Soul Lord subió a 0,3%.
+• Abyss Supreme Kara, en el último piso del Abaddon, ahora está a la altura: 12 millones de HP.
+• Los monstruos que aparecían fuera de lugar en Ascaron, Winter Island, Deep Blue, Guerra de Gremios y Demonic World volvieron a sus zonas.
+• El Mob Info muestra los nuevos drops.
+
 Versión 2.0.148
 
 • Abaddon (Hell) ahora abre viernes, sábado y domingo, en los 5 pisos.

@@ -1,3 +1,12 @@
+Version 2.0.149
+
+• Better rewards from the Demonic World daily bosses: Fury Kara and Morpheus Abyss Demon drop the divine equipment chests at 10% each (was 1%), plus Refining Gem (20%), Angelic Dice (10%), Fairy Box (50%) and Beautiful Chest (50%).
+• Firm Guard and Vicious Relic Protector: equipment chest at 5% (was 1%), plus Refining Gem (10%) and Fairy Box (30%).
+• Winter Island bosses (Stone Dragon Lord, Evil Snow Leopard and Icy Soul Lord) now drop Mystic Chest (30%), Fairy Box (20%) and Refining Gem (3%); Icy Soul Lord's Battle Shield went up to 0.3%.
+• Abyss Supreme Kara, on the last floor of Abaddon, now lives up to its name: 12 million HP.
+• Monsters that spawned out of place in Ascaron, Winter Island, Deep Blue, Guild War and Demonic World are back in their areas.
+• Mob Info shows the new drops.
+
 Version 2.0.148
 
 • Abaddon (Hell) now opens on Friday, Saturday and Sunday, on all 5 floors.
