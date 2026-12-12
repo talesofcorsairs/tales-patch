@@ -1,3 +1,8 @@
+Versão 2.0.150
+
+• Timers (Alt+T): clicar numa linha dentro de uma dungeon agora leva o personagem pelo caminho certo. Ele dá a volta na água de Drown e passa sozinho pelos portais entre as salas do Purgatory e do Hades até chegar ao portal ou ao chefe.
+• Vale para as dungeons e mapas pequenos; um clique no chão cancela a caminhada.
+
 Versão 2.0.149
 
 • Chefes diários do Demonic World com prêmios melhores: Fury Kara e Morpheus Abyss Demon dão as caixas de equipamento divino com 10% cada (antes 1%), e agora também Refining Gem (20%), Angelic Dice (10%), Fairy Box (50%) e Beautiful Chest (50%).

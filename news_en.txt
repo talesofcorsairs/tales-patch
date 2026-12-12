@@ -1,3 +1,8 @@
+Version 2.0.150
+
+• Timers (Alt+T): clicking a row inside a dungeon now walks your character the right way. It goes around the water in Drown and uses the portals between the rooms of Purgatory and Hades on its own until it reaches the portal or the boss.
+• Works in dungeons and small maps; clicking the ground cancels the walk.
+
 Version 2.0.149
 
 • Better rewards from the Demonic World daily bosses: Fury Kara and Morpheus Abyss Demon drop the divine equipment chests at 10% each (was 1%), plus Refining Gem (20%), Angelic Dice (10%), Fairy Box (50%) and Beautiful Chest (50%).

@@ -1,3 +1,8 @@
+Versión 2.0.150
+
+• Timers (Alt+T): hacer clic en una fila dentro de una mazmorra ahora lleva al personaje por el camino correcto. Rodea el agua de Drown y usa solo los portales entre las salas de Purgatory y Hades hasta llegar al portal o al jefe.
+• Funciona en mazmorras y mapas pequeños; un clic en el suelo cancela la caminata.
+
 Versión 2.0.149
 
 • Mejores premios de los jefes diarios del Demonic World: Fury Kara y Morpheus Abyss Demon sueltan los cofres de equipo divino con 10% cada uno (antes 1%), y además Refining Gem (20%), Angelic Dice (10%), Fairy Box (50%) y Beautiful Chest (50%).
