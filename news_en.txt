@@ -1,3 +1,7 @@
+Version 2.0.151
+
+• Timers (Alt+T): walking to the Pumpkin Knight in Silver Mine 3 no longer stops halfway; your character now gets right next to it.
+
 Version 2.0.150
 
 • Timers (Alt+T): clicking a row inside a dungeon now walks your character the right way. It goes around the water in Drown and uses the portals between the rooms of Purgatory and Hades on its own until it reaches the portal or the boss.
