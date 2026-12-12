@@ -1,3 +1,10 @@
+Version 2.0.148
+
+• Abaddon (Hell) now opens on Friday, Saturday and Sunday, on all 5 floors.
+• The way to Abaddon Eternal is back: Abyss Lord Hardin appears in Gate of Despair, and defeating him unlocks the 14:30 portal.
+• Hell floors no longer collapse before the portal to the next floor opens: if the bosses fall early, the floor holds until the portal time.
+• Launcher: the Maps and Events panel now shows Abaddon on Sunday too.
+
 Version 2.0.147
 
 • The two skill bars (1 to = and F1 to F12) are now a single frame, with no border between them.

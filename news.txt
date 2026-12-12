@@ -1,3 +1,10 @@
+Versão 2.0.148
+
+• Abaddon (Hell) agora abre sexta, sábado e domingo, nos 5 andares.
+• O caminho até Abaddon Eternal voltou: o Abyss Lord Hardin aparece em Gate of Despair, e derrotá-lo libera o portal das 14:30.
+• Os andares do Hell não desabam mais antes de o portal do andar seguinte abrir: se os chefes caírem cedo, o andar segura até a hora do portal.
+• Launcher: o painel de Mapas e Eventos mostra o Abaddon também no domingo.
+
 Versão 2.0.147
 
 • As duas barras de atalho (1 a = e F1 a F12) agora formam um quadro só, sem a borda separando uma da outra.
