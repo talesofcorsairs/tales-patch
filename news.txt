@@ -1,3 +1,7 @@
+Versão 2.0.153
+
+• Timers (Alt+T): a pé, clicar num chefe que fica no meio da água (como o Abyss Beast - Kuroo, em Drown) agora avisa que é preciso um navio e diz onde pegar (no Drown, com o Drown wanderer do cais), em vez de andar até a margem.
+
 Versão 2.0.152
 
 • Timers (Alt+T): no navio, clicar numa linha agora leva o navio sozinho até lá, como o Radar. Em Drown, por exemplo, ele atravessa a água até o Abyss Beast - Kuroo. Se o alvo estiver em terra, o navio para na água mais perto.

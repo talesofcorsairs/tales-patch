@@ -1,3 +1,7 @@
+Version 2.0.153
+
+• Timers (Alt+T): on foot, clicking a boss that sits in the middle of the water (like Abyss Beast - Kuroo in Drown) now tells you that you need a ship and where to get one (in Drown, from the Drown wanderer at the dock), instead of walking to the shore.
+
 Version 2.0.152
 
 • Timers (Alt+T): on a ship, clicking a row now sails your ship there on its own, like the Radar. In Drown, for example, it crosses the water to Abyss Beast - Kuroo. If the target is on land, the ship stops at the nearest water.

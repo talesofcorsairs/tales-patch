@@ -1,3 +1,7 @@
+Versión 2.0.153
+
+• Timers (Alt+T): a pie, hacer clic en un jefe que está en medio del agua (como Abyss Beast - Kuroo, en Drown) ahora avisa que se necesita un barco y dónde conseguirlo (en Drown, con el Drown wanderer del muelle), en lugar de caminar hasta la orilla.
+
 Versión 2.0.152
 
 • Timers (Alt+T): en barco, hacer clic en una fila ahora lleva el barco solo hasta allí, como el Radar. En Drown, por ejemplo, cruza el agua hasta Abyss Beast - Kuroo. Si el objetivo está en tierra, el barco se detiene en el agua más cercana.
