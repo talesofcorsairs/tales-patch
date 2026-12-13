@@ -1,3 +1,8 @@
+Version 2.0.158
+
+• New rates: solo EXP 2x and party bonus 2x. In a party, each extra member adds +50% EXP (it was +100%). Drop 1x, fairy growth 4x and ship EXP 2x stay the same.
+• The character window (Alt+A), the launcher, the website and the in-game help already show the new rates.
+
 Version 2.0.157
 
 • Voyage (Alt+J): the season pass is now only the Captain's Pass (60 IMPs). The free track is gone, since the Journal's daily login already gives a reward every day. Your voyage points count even without the pass: buy it later and claim everything up to your level right away.

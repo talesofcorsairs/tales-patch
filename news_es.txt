@@ -1,3 +1,8 @@
+Versión 2.0.158
+
+• Rates nuevas: EXP solo 2x y bono de grupo 2x. En grupo, cada miembro extra suma +50% de EXP (antes +100%). Drop 1x, crecimiento del hada 4x y EXP de barco 2x siguen iguales.
+• La ventana del personaje (Alt+A), el launcher, el sitio y la ayuda del juego ya muestran las rates nuevas.
+
 Versión 2.0.157
 
 • Voyage (Alt+J): ahora el pase es solo el Captain's Pass (60 IMPs). La ruta gratis se quitó, porque el login diario del Journal ya da premio todos los días. Tus puntos de viaje cuentan incluso sin el pase: si lo compras después, recibes al instante todo hasta tu nivel.
