@@ -1,3 +1,14 @@
+Versão 2.0.155
+
+• Voyage, o passe da temporada: aba nova no Captain's Journal (Alt+J), para personagens a partir do nível 10. Cada temporada dura um mês e tem 30 níveis de 600 pontos. Os pontos vêm do que você já faz: login do dia (50), cada missão diária (100) e semanal (400), cada caçada pega (150), World Boss ou Guerra de Guildas (100) e cada tarefa do Hexathlon (40).
+• Trilha grátis com ouro e consumíveis presos ao personagem. O Captain's Pass (60 IMPs, por personagem) libera a trilha roxa: Apparel Chest no nível 10, Wing Chest no 20, Weapon Chest da sua classe no 25 e, no 30, mais um Apparel Chest do seu personagem (set aleatório), o título lendário Tidecaller (só desta temporada, não volta depois) e 10 IMPs de volta. Comprar tarde libera na hora tudo até o seu nível.
+• Nos últimos 7 dias da temporada dá para comprar níveis por 5 IMPs cada. Prêmio não pego some quando a temporada acaba. A Temporada 1 começa em 1º de janeiro.
+• Caçadas semanais: aba nova Bounties no Captain's Journal (Alt+J). Toda segunda cada personagem (Lv 10+) recebe 6 contratos pelo nível: 2 de caça, 1 chefe procurado, 1 dungeon, 1 de coleta e o contrato quente (+50%), que é o monstro menos caçado do servidor na semana anterior.
+• Cada contrato paga reputação (troque com a Valeria, em Argent) e ouro. Os 6 pegos abrem o Bounty Chest: 50k de ouro, frutas de EXP e de drop, Amplifier of Strive e 15% de chance de Refining Gem (uma vez por semana por conta, itens presos).
+• O botão Go anda até o alvo (ou marca a bússola, se for em outro mapa) e o alvo aparece no Mapa Mundi (Alt+W). O grupo por perto também conta.
+• Wardrobe: aba nova no Captain's Journal (Alt+J), o álbum de apparel da conta. Com todas as peças de um set na mochila ou vestidas, clique nele para registrar; o item não some. São 478 figurinhas (sets dos 4 personagens, apparel de arma e asas). Marcos: 10 (Fashionista, +1% EXP), 25 (Trendsetter, +1% drop), 50 (Style Icon, +1% EXP), 100 (Fashion Legend, +1% drop) e o álbum inteiro (Living Wardrobe, +1% EXP). O bônus vale para todos os personagens da conta, soma com o VIP e aparece no Alt+A.
+• Garantia dos baús de apparel, de arma e da Wing Chest: depois de 10 baús seguidos sem nada novo para o Wardrobe (12 na Wing Chest), o próximo traz algo que falta no seu álbum. O contador aparece no Wardrobe.
+
 Versão 2.0.154
 
 • Mob Info do World Boss (Mechanical Magic Robot): as 12 peças de chefe Lv 45 voltaram a aparecer na aba Drops (1% cada, em dourado). O prêmio nunca mudou, só a lista tinha sumido da janela.

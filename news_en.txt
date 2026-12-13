@@ -1,3 +1,14 @@
+Version 2.0.155
+
+• Voyage, the season pass: new tab in the Captain's Journal (Alt+J), for characters from level 10. Each season lasts one month and has 30 levels of 600 points. You earn points with what you already do: daily login (50), each daily quest (100) and weekly quest (400), each bounty claimed (150), World Boss or Guild War (100) and each Hexathlon task (40).
+• Free track with gold and consumables bound to the character. The Captain's Pass (60 IMPs, per character) unlocks the purple track: an Apparel Chest at level 10, a Wing Chest at 20, your class Weapon Chest at 25 and, at 30, another Apparel Chest for your character (random set), the legendary title Tidecaller (this season only, it never comes back) and 10 IMPs back. Buying late unlocks everything up to your level right away.
+• In the last 7 days of the season you can buy levels for 5 IMPs each. Unclaimed rewards are lost when the season ends. Season 1 starts on January 1.
+• Weekly bounties: new Bounties tab in the Captain's Journal (Alt+J). Every Monday each character (Lv 10+) gets 6 contracts for their level: 2 hunts, 1 wanted boss, 1 dungeon, 1 gathering and the hot contract (+50%), which is the monster the server hunted the least last week.
+• Each contract pays reputation (trade it with Valeria in Argent) and gold. Claiming all 6 opens the Bounty Chest: 50k gold, EXP and drop fruits, an Amplifier of Strive and a 15% chance of a Refining Gem (once a week per account, bound items).
+• The Go button walks you to the target (or marks your compass if it is on another map) and the target shows on the World Map (Alt+W). Your party nearby counts too.
+• Wardrobe: new tab in the Captain's Journal (Alt+J), your account's apparel album. With every piece of a set in your inventory or equipped, click it to register; the item is kept. There are 478 entries (sets for the 4 characters, weapon apparel and wings). Milestones: 10 (Fashionista, +1% EXP), 25 (Trendsetter, +1% drop), 50 (Style Icon, +1% EXP), 100 (Fashion Legend, +1% drop) and the whole album (Living Wardrobe, +1% EXP). The bonus counts for every character of the account, adds up with VIP and shows in Alt+A.
+• Guarantee on apparel, weapon and Wing Chests: after 10 chests in a row with nothing new for your Wardrobe (12 for the Wing Chest), the next one brings something your album is missing. The counter shows in the Wardrobe.
+
 Version 2.0.154
 
 • World Boss Mob Info (Mechanical Magic Robot): the 12 Lv 45 boss pieces show up again in the Drops tab (1% each, in gold). The reward never changed; only the list had disappeared from the window.
