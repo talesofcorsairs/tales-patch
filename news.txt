@@ -1,3 +1,7 @@
+Versão 2.0.154
+
+• Mob Info do World Boss (Mechanical Magic Robot): as 12 peças de chefe Lv 45 voltaram a aparecer na aba Drops (1% cada, em dourado). O prêmio nunca mudou, só a lista tinha sumido da janela.
+
 Versão 2.0.153
 
 • Timers (Alt+T): a pé, clicar num chefe que fica no meio da água (como o Abyss Beast - Kuroo, em Drown) agora avisa que é preciso um navio e diz onde pegar (no Drown, com o Drown wanderer do cais), em vez de andar até a margem.

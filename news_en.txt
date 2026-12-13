@@ -1,3 +1,7 @@
+Version 2.0.154
+
+• World Boss Mob Info (Mechanical Magic Robot): the 12 Lv 45 boss pieces show up again in the Drops tab (1% each, in gold). The reward never changed; only the list had disappeared from the window.
+
 Version 2.0.153
 
 • Timers (Alt+T): on foot, clicking a boss that sits in the middle of the water (like Abyss Beast - Kuroo in Drown) now tells you that you need a ship and where to get one (in Drown, from the Drown wanderer at the dock), instead of walking to the shore.
