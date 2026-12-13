@@ -1,3 +1,7 @@
+Version 2.0.152
+
+• Timers (Alt+T): on a ship, clicking a row now sails your ship there on its own, like the Radar. In Drown, for example, it crosses the water to Abyss Beast - Kuroo. If the target is on land, the ship stops at the nearest water.
+
 Version 2.0.151
 
 • Timers (Alt+T): walking to the Pumpkin Knight in Silver Mine 3 no longer stops halfway; your character now gets right next to it.

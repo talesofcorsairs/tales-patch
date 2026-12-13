@@ -1,3 +1,7 @@
+Versão 2.0.152
+
+• Timers (Alt+T): no navio, clicar numa linha agora leva o navio sozinho até lá, como o Radar. Em Drown, por exemplo, ele atravessa a água até o Abyss Beast - Kuroo. Se o alvo estiver em terra, o navio para na água mais perto.
+
 Versão 2.0.151
 
 • Timers (Alt+T): a caminhada até o Pumpkin Knight, na Silver Mine 3, não para mais no meio do caminho; o personagem chega pertinho dele.

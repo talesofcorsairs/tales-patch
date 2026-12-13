@@ -1,3 +1,7 @@
+Versión 2.0.152
+
+• Timers (Alt+T): en barco, hacer clic en una fila ahora lleva el barco solo hasta allí, como el Radar. En Drown, por ejemplo, cruza el agua hasta Abyss Beast - Kuroo. Si el objetivo está en tierra, el barco se detiene en el agua más cercana.
+
 Versión 2.0.151
 
 • Timers (Alt+T): la caminata hasta el Pumpkin Knight, en Silver Mine 3, ya no se detiene a mitad de camino; el personaje llega justo a su lado.
