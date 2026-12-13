@@ -1,3 +1,9 @@
+Versão 2.0.157
+
+• Voyage (Alt+J): agora o passe é só o Captain's Pass (60 IMPs). A trilha grátis saiu, porque o login diário do Journal já dá prêmio todo dia. Seus pontos de viagem contam mesmo sem o passe: comprando depois, você pega na hora tudo até o seu nível.
+• Prêmios do passe refeitos com menos frutas de EXP e de drop: frutas do pet, Blue Forging Fruit, Red Combining Fruit, Equipment Stabilizer e Catalyst, Blacksmith Pliers, Unique Coral Voucher, 3 Refining Gem e ouro, além dos Apparel Chests, da Wing Chest e do Weapon Chest da classe.
+• As abas Lv 1-10, Lv 11-20 e Lv 21-30 da Voyage agora trocam de página ao clicar.
+
 Versão 2.0.156
 
 • Janela do personagem (Alt+A): Base Exp e Base Drop agora somam também as frutas e amplificadores ativos, como Heaven's Berry, Amplifier of Strive, Party EXP Fruit (do líder do grupo por perto) e Charmed Berry, junto com o VIP e o Wardrobe. Com algum ativo o número fica amarelo, e a dica mostra a conta inteira.

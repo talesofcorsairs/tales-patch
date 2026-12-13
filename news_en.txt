@@ -1,3 +1,9 @@
+Version 2.0.157
+
+• Voyage (Alt+J): the season pass is now only the Captain's Pass (60 IMPs). The free track is gone, since the Journal's daily login already gives a reward every day. Your voyage points count even without the pass: buy it later and claim everything up to your level right away.
+• Pass rewards remade with fewer EXP and drop fruits: pet fruits, Blue Forging Fruit, Red Combining Fruit, Equipment Stabilizer and Catalyst, Blacksmith Pliers, Unique Coral Voucher, 3 Refining Gems and gold, plus the Apparel Chests, the Wing Chest and your class Weapon Chest.
+• The Voyage tabs Lv 1-10, Lv 11-20 and Lv 21-30 now change the page when clicked.
+
 Version 2.0.156
 
 • Character window (Alt+A): Base Exp and Base Drop now also add the active fruits and amplifiers, such as Heaven's Berry, Amplifier of Strive, Party EXP Fruit (from the party leader nearby) and Charmed Berry, together with VIP and the Wardrobe. With one active the number turns yellow, and the tooltip shows the full math.
