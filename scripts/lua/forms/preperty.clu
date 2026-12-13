@@ -223,7 +223,7 @@ UI_SetLabelExFont( labTitleShow, DEFAULT_FONT, TRUE, COLOR_BLACK )
 
 --Rates do servidor: texto fixo, o Game.exe nao atualiza estes campos
 labRateExp = UI_CreateCompent( frmState, LABELEX_TYPE, "labRateExp", 30, 10, 68, 384 )
-UI_SetCaption( labRateExp, "3.0x" )
+UI_SetCaption( labRateExp, "2.0x" )
 UI_SetTextColor( labRateExp, COLOR_CHA_GOLD )
 UI_SetLabelExFont( labRateExp, DEFAULT_FONT, TRUE, COLOR_BLACK )
 
