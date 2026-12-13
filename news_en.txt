@@ -1,3 +1,7 @@
+Version 2.0.156
+
+• Character window (Alt+A): Base Exp and Base Drop now also add the active fruits and amplifiers, such as Heaven's Berry, Amplifier of Strive, Party EXP Fruit (from the party leader nearby) and Charmed Berry, together with VIP and the Wardrobe. With one active the number turns yellow, and the tooltip shows the full math.
+
 Version 2.0.155
 
 • Voyage, the season pass: new tab in the Captain's Journal (Alt+J), for characters from level 10. Each season lasts one month and has 30 levels of 600 points. You earn points with what you already do: daily login (50), each daily quest (100) and weekly quest (400), each bounty claimed (150), World Boss or Guild War (100) and each Hexathlon task (40).

@@ -1,3 +1,7 @@
+Versão 2.0.156
+
+• Janela do personagem (Alt+A): Base Exp e Base Drop agora somam também as frutas e amplificadores ativos, como Heaven's Berry, Amplifier of Strive, Party EXP Fruit (do líder do grupo por perto) e Charmed Berry, junto com o VIP e o Wardrobe. Com algum ativo o número fica amarelo, e a dica mostra a conta inteira.
+
 Versão 2.0.155
 
 • Voyage, o passe da temporada: aba nova no Captain's Journal (Alt+J), para personagens a partir do nível 10. Cada temporada dura um mês e tem 30 níveis de 600 pontos. Os pontos vêm do que você já faz: login do dia (50), cada missão diária (100) e semanal (400), cada caçada pega (150), World Boss ou Guerra de Guildas (100) e cada tarefa do Hexathlon (40).
