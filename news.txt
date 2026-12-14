@@ -2,6 +2,8 @@ Versão 2.0.158
 
 • Rates novas: EXP solo 2x e bônus de grupo 2x. Em grupo, cada membro a mais soma +50% de EXP (antes +100%). Drop 1x, crescimento da fada 4x e EXP de navio 2x continuam iguais.
 • A janela do personagem (Alt+A), o launcher, o site e a ajuda do jogo já mostram as rates novas.
+• VIP Club com metade do bônus: EXP de +3% a +15%, drop de +3% a +13% e desconto no IMP Mall de 2% a 10%.
+• Missões semanais do Captain's Journal (Alt+J) pagam metade do ouro e dos itens; o bônus semanal agora é 15k de ouro.
 
 Versão 2.0.157
 

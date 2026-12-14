@@ -2,6 +2,8 @@ Version 2.0.158
 
 • New rates: solo EXP 2x and party bonus 2x. In a party, each extra member adds +50% EXP (it was +100%). Drop 1x, fairy growth 4x and ship EXP 2x stay the same.
 • The character window (Alt+A), the launcher, the website and the in-game help already show the new rates.
+• VIP Club bonuses cut in half: EXP +3% to +15%, drop +3% to +13% and IMP Mall discount from 2% to 10%.
+• Captain's Journal (Alt+J) weekly quests pay half the gold and items; the weekly bonus is now 15k gold.
 
 Version 2.0.157
 
