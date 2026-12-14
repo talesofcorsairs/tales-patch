@@ -1,3 +1,11 @@
+Versión 2.0.159
+
+• Cacerías semanales (Alt+J, Bounties) con premio menor que sube poco a poco con el nivel: cerca de 1.200 de reputación en el Lv 45 (1.600 en el Lv 100) y de 5k a 16k de oro. El contrato caliente ahora paga el doble (HOT x2).
+• Bounty Chest: 1 Heaven's Berry y 1 Charmed Berry (eran 2 de cada).
+• Login diario, día 15: 2 Fruit of Growth (eran 5).
+• Voyage: sin Heaven's Berry, Charmed Berry, amplificadores ni Party EXP Fruit. En su lugar: Fruity Mix (HP), Magical Potion (SP), pociones de PK (Battle, Harden y Blessed Potion) y tickets a Lone Tower 4 y Winter Island.
+• Bono de IMPs de las donaciones a la mitad.
+
 Versión 2.0.158
 
 • Rates nuevas: EXP solo 2x y bono de grupo 2x. En grupo, cada miembro extra suma +50% de EXP (antes +100%). Drop 1x, crecimiento del hada 4x y EXP de barco 2x siguen iguales.

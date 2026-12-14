@@ -1,3 +1,11 @@
+Version 2.0.159
+
+• Weekly bounties (Alt+J, Bounties) pay less and grow slowly with level: about 1,200 reputation at Lv 45 (1,600 at Lv 100) and 5k to 16k gold. The hot contract now pays double (HOT x2).
+• Bounty Chest: 1 Heaven's Berry and 1 Charmed Berry (it was 2 of each).
+• Daily login, day 15: 2 Fruit of Growth (it was 5).
+• Voyage: no more Heaven's Berry, Charmed Berry, amplifiers or Party EXP Fruit. Instead: Fruity Mix (HP), Magical Potion (SP), PK potions (Battle, Harden and Blessed Potion) and tickets to Lone Tower 4 and Winter Island.
+• Donation IMP bonuses cut in half.
+
 Version 2.0.158
 
 • New rates: solo EXP 2x and party bonus 2x. In a party, each extra member adds +50% EXP (it was +100%). Drop 1x, fairy growth 4x and ship EXP 2x stay the same.
