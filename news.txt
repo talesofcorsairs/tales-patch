@@ -5,6 +5,8 @@ Versão 2.0.159
 • Login diário, dia 15: 2 Fruit of Growth (eram 5).
 • Voyage: sem Heaven's Berry, Charmed Berry, amplificadores e Party EXP Fruit. No lugar: Fruity Mix (HP), Magical Potion (SP), poções de PK (Battle, Harden e Blessed Potion) e tickets para Lone Tower 4 e Winter Island.
 • Bônus de IMPs das doações pela metade.
+• Bônus de IMPs das doações pela metade.
+• VIP Club mais difícil de subir: agora são 50, 90, 160, 320, 550, 900 e 1600 pontos para os níveis 1 a 7.
 
 Versão 2.0.158
 

@@ -5,6 +5,7 @@ Version 2.0.159
 • Daily login, day 15: 2 Fruit of Growth (it was 5).
 • Voyage: no more Heaven's Berry, Charmed Berry, amplifiers or Party EXP Fruit. Instead: Fruity Mix (HP), Magical Potion (SP), PK potions (Battle, Harden and Blessed Potion) and tickets to Lone Tower 4 and Winter Island.
 • Donation IMP bonuses cut in half.
+• VIP Club levels take more points now: 50, 90, 160, 320, 550, 900 and 1600 points for levels 1 to 7.
 
 Version 2.0.158
 
