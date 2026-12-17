@@ -1323,3 +1323,11 @@ scripts/table/ajuda_es.txt
 scripts/table/ajuda_pt.txt
 texture/ui/corsairs/ajuda.png
 texture/ui/corsairs/ajuda.wsd
+texture/ui/corsairs/cidade_natal0.png
+texture/ui/corsairs/cidade_natal0.wsd
+texture/ui/corsairs/cidade_natal1.png
+texture/ui/corsairs/cidade_natal1.wsd
+texture/ui/corsairs/cidade_natal2.png
+texture/ui/corsairs/cidade_natal2.wsd
+texture/ui/corsairs/cidade_natal3.png
+texture/ui/corsairs/cidade_natal3.wsd

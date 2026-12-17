@@ -158,68 +158,34 @@ UI_LoadButtonImage( btnNo, "texture/ui/corsairs/btnCriarVoltar.tga", 72, 24, 0, 
 -- 定义选择城市表单
 -----------------------------------------------------------------------
 -- 创建选择城市表单
-frmCity = UI_CreateForm( "frmCity", FALSE, 461, 385, 173, 112, TRUE, FALSE )
+-- Tales of Corsairs: janela nova da cidade natal (skin_cidade_natal.py gera cidade_natal0..3.png).
+-- imgCity<k>0 = janela inteira do estado k (0 nenhuma, 1 Argent, 2 Shaitan, 3 Icicle); o Game.exe exige
+-- 4 imagens por estado, as outras 3 sao 1x1 transparentes. imgCity1..3 = areas do mouse em cima de cada regiao.
+frmCity = UI_CreateForm( "frmCity", FALSE, 501, 536, 433, 116, TRUE, FALSE )
 UI_ShowForm( frmCity, TRUE )
 UI_AddFormToTemplete( frmCity, FORM_CREATE_CHA )
 UI_AddFormToTemplete( frmCity, 1 )
 UI_FormSetIsEscClose( frmCity, FALSE )
---UI_FormSetHotKey( frmCity, ALT_KEY, HOTKEY_V )
 
+for k = 0, 3 do
+	local arq = "texture/ui/corsairs/cidade_natal" .. k .. ".png"
+	local img = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity" .. k .. "0", 501, 536, 0, 0 )
+	UI_LoadImage( img, arq, NORMAL, 501, 536, 0, 0 )
+	for j = 1, 3 do
+		local vazio = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity" .. k .. j, 1, 1, 0, 0 )
+		UI_LoadImage( vazio, arq, NORMAL, 1, 1, 0, 0 )
+	end
+	if k < 3 then
+		-- areas do mouse: 1 Argent, 2 Shaitan, 3 Icicle (a primeira que bater vale)
+		local area = { { 26, 126, 231, 170 }, { 137, 266, 333, 130 }, { 26, 50, 444, 76 } }
+		local a = area[k + 1]
+		UI_CreateCompent( frmCity, BUTTON_TYPE, "imgCity" .. ( k + 1 ), a[3], a[4], a[1], a[2] )
+	end
+end
 
--- 加载背景图片
-imgCity00 = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity00", 256, 256, 0, 0 )
-UI_LoadImage( imgCity00, "texture/ui/s1.tga", NORMAL, 256, 256, 0, 0 )
-imgCity01 = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity01", 203, 256, 256, 0 )
-UI_LoadImage( imgCity01, "texture/ui/s2.tga", NORMAL, 203, 256, 0, 0 )
-imgCity02 = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity02", 256, 129, 0, 256 )
-UI_LoadImage( imgCity02, "texture/ui/s3.tga", NORMAL, 256, 129, 0, 0 )
-imgCity03 = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity03", 203, 129, 256, 256 )
-UI_LoadImage( imgCity03, "texture/ui/s4.tga", NORMAL, 203, 129, 0, 0 )
-
---白银城
-imgCity1 = UI_CreateCompent( frmCity, BUTTON_TYPE, "imgCity1", 157, 198, 8, 157 )
-
-imgCity10 = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity10", 256, 256, 0, 0 )
-UI_LoadImage( imgCity10, "texture/ui/s5.tga", NORMAL, 256, 256, 0, 0 )
-imgCity11 = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity11", 203, 256, 256, 0 )
-UI_LoadImage( imgCity11, "texture/ui/s6.tga", NORMAL, 203, 256, 0, 0 )
-imgCity12 = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity12", 256, 129, 0, 256 )
-UI_LoadImage( imgCity12, "texture/ui/s7.tga", NORMAL, 256, 129, 0, 0 )
-imgCity13 = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity13", 203, 129, 256, 256 )
-UI_LoadImage( imgCity13, "texture/ui/s8.tga", NORMAL, 203, 129, 0, 0 )
-
---沙岚城
-imgCity2 = UI_CreateCompent( frmCity, BUTTON_TYPE, "imgCity2", 226, 152, 218, 244 )
-
-imgCity20= UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity20", 256, 256, 0, 0 )
-UI_LoadImage( imgCity20, "texture/ui/s9.tga", NORMAL, 256, 256, 0, 0 )
-imgCity21 = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity21", 203, 256, 256, 0 )
-UI_LoadImage( imgCity21, "texture/ui/s10.tga", NORMAL, 203, 256, 0, 0 )
-imgCity22 = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity22", 256, 129, 0, 256 )
-UI_LoadImage( imgCity22, "texture/ui/s11.tga", NORMAL, 256, 129, 0, 0 )
-imgCity23 = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity23", 203, 129, 256, 256 )
-UI_LoadImage( imgCity23, "texture/ui/s12.tga", NORMAL, 203, 129, 0, 0 )
-
---冰狼堡
-imgCity3 = UI_CreateCompent( frmCity, BUTTON_TYPE, "imgCity3", 391, 92, 52, 61 )
-
-imgCity30 = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity30", 256, 256, 0, 0 )
-UI_LoadImage( imgCity30, "texture/ui/s13.tga", NORMAL, 256, 256, 0, 0 )
-imgCity31 = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity31", 203, 256, 256, 0 )
-UI_LoadImage( imgCity31, "texture/ui/s14.tga", NORMAL, 203, 256, 0, 0 )
-imgCity32 = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity32", 256, 129, 0, 256 )
-UI_LoadImage( imgCity32, "texture/ui/s15.tga", NORMAL, 256, 129, 0, 0 )
-imgCity33 = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgCity33", 203, 129, 256, 256 )
-UI_LoadImage( imgCity33, "texture/ui/s16.tga", NORMAL, 203, 129, 0, 0 )
-
-
--- 加载推出按钮图片
-imgQuit = UI_CreateCompent( frmCity, IMAGE_TYPE, "imgQuit", 98, 36, 180, 390 )
-UI_LoadImage( imgQuit, "texture/ui/corsairs/criar_fundo.png", NORMAL, 98, 36, 0, 400 )
-
---定义退出按钮
-btnNo = UI_CreateCompent( frmCity, BUTTON_TYPE, "btnNo", 46, 22, 206, 397 )
-UI_LoadButtonImage( btnNo, "texture/ui/select4.tga", 46, 22, 0, 203, TRUE )
+-- voltar para a criacao do personagem
+btnNo = UI_CreateCompent( frmCity, BUTTON_TYPE, "btnNo", 100, 30, 200, 497 )
+UI_LoadButtonImage( btnNo, "texture/ui/corsairs/btnApresVoltar.tga", 100, 30, 0, 0, FALSE )
 
 
 
