@@ -1318,3 +1318,8 @@ texture/ui/ods/frmfast12n.png
 texture/ui/ods/frmfast12n.wsd
 scripts/table/rotas.bin
 scripts/txt/HelpInfo.tx
+scripts/table/ajuda_en.txt
+scripts/table/ajuda_es.txt
+scripts/table/ajuda_pt.txt
+texture/ui/corsairs/ajuda.png
+texture/ui/corsairs/ajuda.wsd

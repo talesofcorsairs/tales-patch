@@ -1,0 +1,248 @@
+# Tales of Corsairs - Help window (Alt+H), English. Read by the Game.exe (Ajuda.cpp).
+# ASCII only (the game font has no accents).
+# @Section            starts a section of the list
+# =id|Title|form|key  starts a topic: "form" is the window the Open button shows (optional), "key" its shortcut
+# * text              bullet          ! text   tip box          plain text   paragraph
+# {text}              highlighted in gold (keys, NPCs, places)
+
+@Getting Started
+=welcome|Welcome aboard||
+Welcome to {Tales of Corsairs}! This window explains how everything works on this server. Pick a topic on the left or type a word in the search box.
+* Always open the game through the {launcher}: it downloads the newest version before playing.
+* Rates: {EXP 2x}, and every extra party member adds {+50% EXP}.
+* Times in the game are Brasilia time (UTC-3), the same clock shown under the minimap.
+* Questions? Ask in the {#help} channel on our Discord, in English, Spanish or Portuguese.
+! Press {Alt+H} at any time to open this window again.
+
+=roadmap|Your road map|frmJornada|Alt+J
+What to do at each level:
+* {Lv 1-9}: first quest, town NPC quests ({Alt+Q}) and the starter kit in the Temp Bag.
+* {Lv 9-10}: first class with {Jenna} in Argent (2216, 2783), 500 gold.
+* {Lv 10-29}: Journal dailies, Bounties, Story Quest (double EXP and gold), Mini Bosses.
+* {Lv 30-49}: Forsaken City, Dark Swamp, World Boss, Guild War, Hexathlon. Second class at {Lv 40}.
+* {Lv 50-74}: Demonic World, forging, gems, Wardrobe.
+* {Lv 75+}: Abaddon, weekly ranking, Voyage season. Level cap is {100}.
+! Level rewards at Lv 10, 20, 30 and 40 arrive in the Temp Bag (Alt+D).
+
+=controls|Controls||
+* {Left click}: walk, attack and talk to NPCs.
+* {Right click} on an item: use it. {Shift + right click}: show the item in the chat.
+* {Ctrl+A}: pick up everything that dropped near you.
+* {Insert}: sit down to recover HP and SP faster.
+* {Mouse wheel}: zoom the camera. Hold the right button to turn it.
+* {Enter}: write in the chat. {Esc}: close the last window.
+
+=keys|Shortcut keys||
+* {Alt+E}: inventory and equipment
+* {Alt+S}: skills
+* {Alt+A}: character stats
+* {Alt+Q}: quests
+* {Alt+W}: World Map
+* {Alt+R}: Radar
+* {Alt+C}: guild
+* {Alt+F}: friends
+* {Alt+D}: Temp Bag (rewards)
+* {Alt+V}: VIP Club
+* {Alt+J}: Captain's Journal
+* {Alt+T}: Timers
+* {Alt+N}: What's New
+* {Alt+O}: options
+* {Alt+H}: this help window
+* {F1-F12}: shortcut bar. {1-0, - and =} (or Shift+F1-F12): second bar.
+* {Tab}: switch the row of the shortcut bar. {Ctrl+T}: show or hide the second bar.
+
+=tempbag|Temp Bag and rewards|frmTempBag|Alt+D
+Almost every reward goes to the {Temp Bag}: starter kit, level rewards, Journal, Bounties, Voyage and items bought on the site.
+* Open it with {Alt+D} and drag the items to your inventory.
+* It has {32 slots}. When it is full, new rewards wait: empty it and claim again.
+* The starter kit arrives about 15 seconds after your first login.
+! Reward items are bound to the character: they can't be traded or sold.
+
+=classes|Races and classes||
+The race is chosen when you create the character and decides your classes. First class at {Lv 9} (500 gold), second at {Lv 40} (1,000 gold), both with {Jenna} in Argent.
+* {Lance}: Swordsman > Crusader, Hunter > Sharpshooter, Explorer > Voyager.
+* {Carsise}: Swordsman > Champion.
+* {Phyllis}: Swordsman, Hunter, Explorer, Herbalist > Cleric or Seal Master.
+* {Ami}: Explorer > Voyager, Herbalist > Cleric or Seal Master.
+! You can have 3 characters per account.
+
+=skills|Skills and stats|frmSkill|Alt+S
+* From {Lv 10} every level gives 1 skill point. Skill books are sold by the town {Grocers}; learn them in {Alt+S}.
+* Drag skills to the shortcut bar and use them with {F1-F12}.
+* Spend attribute points in {Alt+A}: damage for fighters, {Spirit} for healers and casters.
+* {Alt+A} also shows your real EXP and drop rates, with VIP and Wardrobe bonuses.
+
+@Getting Around
+=worldmap|World Map|frmBigmap|Alt+W
+The {World Map} shows towns, bosses, resources, portals and teleporters. Click a place to set a pin.
+* Dungeon portals and their opening times are marked on it.
+* Bounty targets also show up on the map.
+! A {Return Ticket} takes you back to town.
+
+=radar|Radar and auto-walk|frmSearch|Alt+R
+Type coordinates in the {Radar} and your character walks there alone, on land or by ship.
+* Coordinates in quests are links: click them to go there.
+* The {Go} buttons of Timers and Bounties use the same route.
+
+=timers|Timers|frmCronometros|Alt+T
+The hourglass under the minimap shows how long until each {dungeon}, {boss} and {event}, with photos of the bosses.
+* The {Go} button takes you to the portal or boss, even across the sea.
+* Mini Bosses show where they are and when they come back.
+! The launcher also shows the time of the next events.
+
+=teleport|Teleporters||
+* {Jovial} (Argent Teleporter, 2187, 2776): teleport to other places.
+* {Silvius} (Island Teleporter, 2248, 2853): teleport to the islands.
+* VIP Club members can also teleport to towns from the VIP window.
+
+@Daily Play
+=journal|Captain's Journal|frmJornada|Alt+J
+Your daily logbook. Tabs: login rewards, quests, achievements, rankings, Bounties, Wardrobe and Voyage.
+* {Login}: a reward every day, 28 days in a row.
+* {Quests}: daily and weekly tasks (hunting, bosses, gathering, Hexathlon) for gold, EXP berries and fruits.
+* {Achievements}: earn titles to show above your name. Defeating bosses gives titles of their own.
+* {Rankings}: level, bosses, PvP and more.
+
+=bounties|Bounties||
+Every {Monday} each character (Lv 10+) gets {6 contracts}: hunts, a wanted boss, a dungeon, a gathering and a {HOT} contract that pays double.
+* Rewards: {reputation} and gold. Finish all 6 for the {Bounty Chest} (once per account each week).
+* The {Go} button takes you to the target, and it shows on the World Map.
+! Spend the reputation with {Valeria} in Argent.
+
+=voyage|Voyage season pass||
+A new {season} starts on the 1st of every month, with {30 levels}.
+* Earn points by playing: login, dailies, weeklies, Bounties, World Boss, Guild War and Hexathlon.
+* The {Captain's Pass} (60 IMPs) unlocks the rewards. Level 30 gives an Apparel Chest of your character and the {Tidecaller} title.
+* Rewards not claimed before the season ends are lost.
+
+=wardrobe|Wardrobe||
+The {Wardrobe} is the apparel album of your account (Journal tab).
+* Register a set by having all its pieces in your bag or equipped. Each set counts once for the whole account.
+* Milestones give titles and permanent {+EXP} and {+drop} bonuses, shown in {Alt+A}.
+
+=ranking|Weekly ranking||
+Every week the top 3 of each category get {300, 200 or 100 credits} and a title for 7 days.
+* The ranking resets on Monday at 00:00. See it on the site and in the Journal.
+
+=vote|Votes, credits and Award Center||
+* Vote on the site every day: up to {30 credits} a day.
+* Spend credits in the site's {Award Center}. Items arrive through the Storage Box to your Temp Bag (log out first).
+! Credits and IMPs are different currencies: one does not turn into the other.
+
+@Dungeons and Events
+=dungeons|Dungeon portals|frmCronometros|Alt+T
+Portals open every {3 hours} (00:00, 03:00, 06:00...) and stay open for 1 hour. A notice shows at the top of the screen 5 minutes before.
+* {Forsaken City} (Lv 30-45): portal in Argent. Needs an {Ancient Generator} (Little Daniel, Argent 2193, 2730: 10 Robot Core + 5,000 gold). Cracked Gems drop there.
+* {Dark Swamp} (Lv 40-55): portal in Shaitan. Chipped Gems drop there.
+* {Demonic World} (Lv 50+): portal in Argent. Strong bosses and the best drops.
+
+=hell|Abaddon (Gate to Hell)||
+* Portal in {Icicle} on {Friday, Saturday and Sunday at 11:00}.
+* The next floors open at 11:30, 12:00, 14:00 and 14:30.
+* Best from {Lv 70}, in a party. The Abyss Lords drop Death Soul chests.
+
+=worldboss|World Boss||
+* Every day at {12:00} and {21:00}, outside {Argent}.
+* Everyone who helps gets a reward; the top 3 in damage get more.
+* It also gives Voyage points and Journal progress.
+
+=minibosses|Mini Bosses||
+Mini Bosses respawn every {30 minutes} and drop good items and gems. Timers shows where each one is and when it comes back.
+
+=guildwar|Guild War||
+* {Wednesday} and {Sunday} at {20:00} on Arena Island (Lv 40+).
+* Enter through {Pappa} in Argent (2222, 2768).
+
+=hexathlon|Hexathlon||
+* {Saturday} from 9:00 to 12:00 and from 21:00 to 24:00, up to {Lv 75}.
+* Enter through {Pappa} in Argent. Lots of EXP, and it counts for Journal quests.
+
+=pvp|Chaos Argent and Sacred War||
+* {Chaos Argent}: 01:00, 07:00, 13:00 and 19:00. Lv 20+, solo, no party. Needs the {Medal of Valor} (Arena Administrator, Argent 2210, 2893, 50,000 gold).
+* {Sacred War}: every 4 hours, from 03:00.
+
+@Items and Gear
+=forge|Forging||
+Forge weapons and gear with the {Blacksmith}. In Argent it is {Goldie} (2193, 2706).
+* Chance: Lv 4 {95%}, Lv 5 {80%}, Lv 6 {70%}, Lv 7 {60%}, Lv 8 {50%}, Lv 9 {40%}.
+* A {Blue Forging Fruit} adds +10% for 1 minute.
+* The forge window stays open after forging and shows SUCCESS or FAILED.
+! Each weapon type has its own glow, which grows up to the +14 aura.
+
+=gems|Gems, Combine and Extract||
+* Gems drop from Mini Bosses and dungeons: {Cracked} in Forsaken City, {Chipped} in Dark Swamp.
+* Combine gems with {Goldie} (Combine). A {Red Combining Fruit} adds +10% for 1 minute.
+* {Extract Gem} takes a gem out of an item.
+* The tooltip of a gem shows its bonus per level and where it can be forged.
+
+=apparel|Apparel and Fusion||
+Apparel are cosmetic outfits from the IMP Mall and the Apparel Chests.
+* {Apparel Fusion} (100%) puts the look of the apparel on your gear and keeps its stats.
+* Register sets in the {Wardrobe} for account bonuses.
+
+=mobinfo|Mob Info and drops||
+* Check a monster's {Mob Info}: what it drops and the chance of each item.
+* {Legendary} drops glow gold, and the whole server is told when someone gets one.
+* Click near an item on the ground to pick it up, or use {Ctrl+A}.
+
+=bank|Account bank||
+* One bank of {144 slots} shared by your 3 characters, with a search box.
+* Store on one character and take it on another. Talk to any town Storage NPC.
+
+=stall|Stall and Market||
+* Open a {stall} to sell items. It keeps selling while you are offline.
+* The {Market} lists every stall with categories, favorites, average price and a fitting room.
+
+=mall|IMP Mall||
+* The in-game shop for {IMPs}: apparel, wings, fairies, fruits and the Captain's Pass.
+* Try clothes in the {fitting room} before buying.
+* IMPs come from donations and some Journal and Voyage rewards.
+
+=reputation|Reputation (Valeria)||
+Trade your Bounty reputation with {Valeria} in Argent (2201, 2778): Refining Gem, Blacksmith Pliers, fruits, fairy food and more.
+
+@Fairies and Ships
+=fairy|Fairy (pet)||
+* Your fairy gives attributes and grows with you, up to {Lv 62}.
+* The first one comes from an {Egg of Mordo} (Award Center or IMP Mall).
+* Feed it {Fairy Ration}, or keep {Auto Ration} in the 3rd inventory slot.
+* The fairy tooltip shows its bars, times and rewards.
+
+=marriage|Fairy marriage||
+Talk to {Pets} in Argent (2211, 2781). Two fairies and {10 + 10} of the materials of the fruit make a new fairy. The window shows what is missing.
+
+=ship|Ships and sailing||
+* Buy and upgrade ships at the {Shipyard}. Ships go up to {Lv 100}.
+* Use the Radar to sail on autopilot.
+
+@Account and Safety
+=vip|VIP Club|frmVip|Alt+V
+The {VIP Club} has 7 levels, earned with donations. Bonuses: EXP and drop, IMP Mall discount, title, VIP bank and teleport, and a reward for each new level.
+* Open {Alt+V} to see the bonuses of each level.
+! Nothing in the VIP Club is required to play.
+
+=currencies|Currencies||
+* {Gold}: monsters, quests, Bounties, stalls. NPC shops, classes, forging.
+* {Credits}: votes and weekly ranking. Award Center on the site.
+* {IMPs}: donations. IMP Mall.
+* {Reputation}: Bounties. Valeria in Argent.
+
+=safety|Account safety||
+* The team will {never} ask for your password. Never give it to anyone.
+* Use the {second password} to protect the IMP Mall and your items.
+* Ignore messages that promise free IMPs or items.
+! For account, donation or reports, open a ticket in {#tickets} on Discord.
+
+=npcs|Who's who in Argent|frmSearch|Alt+R
+* {Jenna} (2216, 2783): first and second class.
+* {Pappa} (2222, 2768): Hexathlon and Guild War.
+* {Valeria} (2201, 2778): reputation exchange.
+* {Goldie} (2193, 2706): forge, Combine, Extract Gem.
+* {Little Daniel} (2193, 2730): Ancient Generator.
+* {Gina} (2244, 2770): heals HP and SP for free.
+* {Jovial} (2187, 2776) and {Silvius} (2248, 2853): teleporters.
+* {Pets} (2211, 2781): fairy marriage.
+* {Arena Administrator} (2210, 2893): Medal of Valor.
+
+=news|What's New|frmNovidades|Alt+N
+The {What's New} window shows the notes of every update. It opens by itself when a new version arrives.

@@ -1,0 +1,244 @@
+# Tales of Corsairs - Janela de ajuda (Alt+H), portugues. Lida pelo Game.exe (Ajuda.cpp).
+# So ASCII (a fonte do jogo nao tem acentos). Formato igual ao do ajuda_en.txt.
+
+@Comecando
+=welcome|Bem-vindo a bordo||
+Bem-vindo ao {Tales of Corsairs}! Esta janela explica como tudo funciona neste servidor. Escolha um assunto a esquerda ou digite uma palavra na pesquisa.
+* Abra o jogo sempre pelo {launcher}: ele baixa a versao mais nova antes de jogar.
+* Rates: {EXP 2x}, e cada membro a mais no grupo soma {+50% de EXP}.
+* Os horarios do jogo sao de Brasilia (UTC-3), o mesmo relogio que aparece embaixo do minimapa.
+* Duvidas? Pergunte no canal {#help} do nosso Discord, em ingles, espanhol ou portugues.
+! Aperte {Alt+H} quando quiser para abrir esta janela de novo.
+
+=roadmap|Seu roteiro|frmJornada|Alt+J
+O que fazer em cada nivel:
+* {Lv 1-9}: primeira missao, missoes dos NPCs da cidade ({Alt+Q}) e o kit inicial na Temp Bag.
+* {Lv 9-10}: primeira classe com a {Jenna} em Argent (2216, 2783), 500 de ouro.
+* {Lv 10-29}: diarias do Journal, Bounties, Story Quest (EXP e ouro em dobro), Mini Bosses.
+* {Lv 30-49}: Forsaken City, Dark Swamp, World Boss, Guerra de Guildas, Hexathlon. Segunda classe no {Lv 40}.
+* {Lv 50-74}: Demonic World, forja, gemas, Wardrobe.
+* {Lv 75+}: Abaddon, ranking semanal, temporada da Voyage. O nivel maximo e {100}.
+! Os premios dos Lv 10, 20, 30 e 40 chegam na Temp Bag (Alt+D).
+
+=controls|Controles||
+* {Clique esquerdo}: andar, atacar e falar com os NPCs.
+* {Clique direito} num item: usar. {Shift + clique direito}: mostrar o item no chat.
+* {Ctrl+A}: pegar tudo o que caiu perto.
+* {Insert}: sentar para recuperar HP e SP mais rapido.
+* {Rodinha do mouse}: zoom da camera. Segure o botao direito para girar.
+* {Enter}: escrever no chat. {Esc}: fechar a ultima janela.
+
+=keys|Teclas de atalho||
+* {Alt+E}: inventario e equipamento
+* {Alt+S}: habilidades
+* {Alt+A}: atributos do personagem
+* {Alt+Q}: missoes
+* {Alt+W}: Mapa Mundi
+* {Alt+R}: Radar
+* {Alt+C}: guilda
+* {Alt+F}: amigos
+* {Alt+D}: Temp Bag (premios)
+* {Alt+V}: VIP Club
+* {Alt+J}: Captain's Journal
+* {Alt+T}: Timers
+* {Alt+N}: Novidades (What's New)
+* {Alt+O}: opcoes
+* {Alt+H}: esta janela de ajuda
+* {F1-F12}: barra de atalhos. {1-0, - e =} (ou Shift+F1-F12): segunda barra.
+* {Tab}: troca a fileira da barra de atalhos. {Ctrl+T}: mostra ou esconde a segunda barra.
+
+=tempbag|Temp Bag e premios|frmTempBag|Alt+D
+Quase todo premio vai para a {Temp Bag}: kit inicial, premios de nivel, Journal, Bounties, Voyage e itens comprados no site.
+* Abra com {Alt+D} e arraste os itens para o inventario.
+* Ela tem {32 casas}. Se estiver cheia, os premios novos esperam: esvazie e pegue de novo.
+* O kit chega uns 15 segundos depois do seu primeiro login.
+! Os itens de premio ficam presos ao personagem: nao podem ser trocados nem vendidos.
+
+=classes|Racas e classes||
+A raca e escolhida ao criar o personagem e decide suas classes. Primeira classe no {Lv 9} (500 de ouro), segunda no {Lv 40} (1.000 de ouro), as duas com a {Jenna} em Argent.
+* {Lance}: Swordsman > Crusader, Hunter > Sharpshooter, Explorer > Voyager.
+* {Carsise}: Swordsman > Champion.
+* {Phyllis}: Swordsman, Hunter, Explorer, Herbalist > Cleric ou Seal Master.
+* {Ami}: Explorer > Voyager, Herbalist > Cleric ou Seal Master.
+! Voce pode ter 3 personagens por conta.
+
+=skills|Habilidades e atributos|frmSkill|Alt+S
+* A partir do {Lv 10} cada nivel da 1 ponto de habilidade. Os livros sao vendidos pelos {Grocers} das cidades; aprenda em {Alt+S}.
+* Arraste as habilidades para a barra de atalhos e use com {F1-F12}.
+* Distribua os pontos de atributo em {Alt+A}: dano para quem bate, {Spirit} para quem cura e usa magia.
+* O {Alt+A} tambem mostra suas rates reais de EXP e drop, com os bonus do VIP e do Wardrobe.
+
+@Andando pelo mundo
+=worldmap|Mapa Mundi|frmBigmap|Alt+W
+O {Mapa Mundi} mostra cidades, chefes, recursos, portais e teleportadores. Clique num lugar para marcar um alfinete.
+* Os portais das dungeons e os horarios deles estao marcados.
+* Os alvos das Bounties tambem aparecem no mapa.
+! Um {Return Ticket} leva voce de volta para a cidade.
+
+=radar|Radar e caminho automatico|frmSearch|Alt+R
+Digite as coordenadas no {Radar} e o personagem vai sozinho, por terra ou de navio.
+* As coordenadas das missoes sao links: clique para ir.
+* Os botoes {Go} do Timers e das Bounties usam a mesma rota.
+
+=timers|Timers|frmCronometros|Alt+T
+A ampulheta embaixo do minimapa mostra quanto falta para cada {dungeon}, {chefe} e {evento}, com fotos dos chefes.
+* O botao {Go} leva voce ate o portal ou o chefe, ate atravessando o mar.
+* Os Mini Bosses mostram onde estao e quando voltam.
+! O launcher tambem mostra a hora dos proximos eventos.
+
+=teleport|Teleportadores||
+* {Jovial} (Argent Teleporter, 2187, 2776): teleporte para outros lugares.
+* {Silvius} (Island Teleporter, 2248, 2853): teleporte para as ilhas.
+* Quem e do VIP Club tambem pode ir para as cidades pela janela do VIP.
+
+@Dia a dia
+=journal|Captain's Journal|frmJornada|Alt+J
+Seu diario de bordo. Abas: premios de login, missoes, conquistas, rankings, Bounties, Wardrobe e Voyage.
+* {Login}: um premio por dia, 28 dias seguidos.
+* {Missoes}: tarefas diarias e semanais (caca, chefes, coleta, Hexathlon) por ouro, frutinhas de EXP e frutas.
+* {Conquistas}: ganhe titulos para mostrar acima do nome. Derrotar chefes da titulos proprios.
+* {Rankings}: nivel, chefes, PvP e mais.
+
+=bounties|Bounties (cacadas)||
+Toda {segunda-feira} cada personagem (Lv 10+) recebe {6 contratos}: cacadas, um chefe procurado, uma dungeon, uma coleta e um contrato {HOT} que paga o dobro.
+* Premios: {reputacao} e ouro. Termine os 6 para o {Bounty Chest} (uma vez por conta por semana).
+* O botao {Go} leva ate o alvo, que tambem aparece no Mapa Mundi.
+! Gaste a reputacao com a {Valeria} em Argent.
+
+=voyage|Passe da temporada Voyage||
+Todo dia 1 comeca uma nova {temporada}, com {30 niveis}.
+* Ganhe pontos jogando: login, diarias, semanais, Bounties, World Boss, Guerra de Guildas e Hexathlon.
+* O {Captain's Pass} (60 IMPs) libera os premios. O nivel 30 da um Apparel Chest do seu personagem e o titulo {Tidecaller}.
+* Premio nao pego ate o fim da temporada e perdido.
+
+=wardrobe|Wardrobe||
+O {Wardrobe} e o album de apparel da sua conta (aba do Journal).
+* Registre um set tendo todas as pecas na mochila ou vestidas. Cada set conta uma vez para a conta inteira.
+* Os marcos dao titulos e bonus permanentes de {+EXP} e {+drop}, que aparecem no {Alt+A}.
+
+=ranking|Ranking semanal||
+Toda semana o top 3 de cada categoria ganha {300, 200 ou 100 creditos} e um titulo por 7 dias.
+* O ranking zera na segunda as 00:00. Veja no site e no Journal.
+
+=vote|Votos, creditos e Award Center||
+* Vote no site todo dia: ate {30 creditos} por dia.
+* Gaste os creditos no {Award Center} do site. Os itens chegam pela Storage Box na sua Temp Bag (saia do jogo antes).
+! Creditos e IMPs sao moedas diferentes: uma nao vira a outra.
+
+@Dungeons e eventos
+=dungeons|Portais das dungeons|frmCronometros|Alt+T
+Os portais abrem a cada {3 horas} (00:00, 03:00, 06:00...) e ficam abertos 1 hora. Um aviso aparece no alto da tela 5 minutos antes.
+* {Forsaken City} (Lv 30-45): portal em Argent. Precisa de um {Ancient Generator} (Little Daniel, Argent 2193, 2730: 10 Robot Core + 5.000 de ouro). La caem as Cracked Gems.
+* {Dark Swamp} (Lv 40-55): portal em Shaitan. La caem as Chipped Gems.
+* {Demonic World} (Lv 50+): portal em Argent. Chefes fortes e os melhores drops.
+
+=hell|Abaddon (Gate to Hell)||
+* Portal em {Icicle} na {sexta, sabado e domingo as 11:00}.
+* Os andares seguintes abrem as 11:30, 12:00, 14:00 e 14:30.
+* Melhor a partir do {Lv 70}, em grupo. Os Abyss Lords derrubam baus Death Soul.
+
+=worldboss|World Boss||
+* Todo dia as {12:00} e as {21:00}, fora de {Argent}.
+* Todos que ajudam ganham premio; o top 3 de dano ganha mais.
+* Tambem da pontos de Voyage e progresso no Journal.
+
+=minibosses|Mini Bosses||
+Os Mini Bosses voltam a cada {30 minutos} e derrubam bons itens e gemas. O Timers mostra onde cada um esta e quando volta.
+
+=guildwar|Guerra de Guildas||
+* {Quarta} e {domingo} as {20:00} na Arena Island (Lv 40+).
+* Entre pelo {Pappa} em Argent (2222, 2768).
+
+=hexathlon|Hexathlon||
+* {Sabado} das 9:00 as 12:00 e das 21:00 as 24:00, ate o {Lv 75}.
+* Entre pelo {Pappa} em Argent. Muita EXP, e conta para as missoes do Journal.
+
+=pvp|Chaos Argent e Sacred War||
+* {Chaos Argent}: 01:00, 07:00, 13:00 e 19:00. Lv 20+, sozinho, sem grupo. Precisa da {Medal of Valor} (Arena Administrator, Argent 2210, 2893, 50.000 de ouro).
+* {Sacred War}: a cada 4 horas, a partir das 03:00.
+
+@Itens e equipamento
+=forge|Forja||
+Forje armas e equipamentos com o {Blacksmith}. Em Argent e a {Goldie} (2193, 2706).
+* Chance: Lv 4 {95%}, Lv 5 {80%}, Lv 6 {70%}, Lv 7 {60%}, Lv 8 {50%}, Lv 9 {40%}.
+* Uma {Blue Forging Fruit} soma +10% por 1 minuto.
+* A janela da forja fica aberta depois de forjar e mostra SUCCESS ou FAILED.
+! Cada tipo de arma tem seu proprio brilho, que cresce ate a aura do +14.
+
+=gems|Gemas, Combine e Extract||
+* As gemas caem de Mini Bosses e dungeons: {Cracked} na Forsaken City, {Chipped} no Dark Swamp.
+* Junte gemas com a {Goldie} (Combine). Uma {Red Combining Fruit} soma +10% por 1 minuto.
+* O {Extract Gem} tira a gema de um item.
+* A dica da gema mostra o bonus por nivel e onde ela pode ser forjada.
+
+=apparel|Apparel e Fusion||
+Apparel sao roupas de aparencia do IMP Mall e dos Apparel Chests.
+* O {Apparel Fusion} (100%) poe a aparencia do apparel no seu equipamento e mantem os atributos dele.
+* Registre os sets no {Wardrobe} para ter bonus na conta.
+
+=mobinfo|Mob Info e drops||
+* Veja o {Mob Info} de um monstro: o que ele derruba e a chance de cada item.
+* Os drops {lendarios} brilham em dourado, e o servidor inteiro recebe o aviso quando alguem pega um.
+* Clique perto de um item no chao para pegar, ou use {Ctrl+A}.
+
+=bank|Banco da conta||
+* Um banco de {144 casas} para os seus 3 personagens, com pesquisa.
+* Guarde num personagem e pegue no outro. Fale com o NPC do banco (Storage) de qualquer cidade.
+
+=stall|Barraca e Market||
+* Abra uma {barraca} para vender itens. Ela continua vendendo com voce offline.
+* O {Market} mostra todas as barracas, com categorias, favoritos, preco medio e provador.
+
+=mall|IMP Mall||
+* A loja do jogo para {IMPs}: apparel, asas, fadas, frutas e o Captain's Pass.
+* Experimente as roupas no {provador} antes de comprar.
+* Os IMPs vem de doacoes e de alguns premios do Journal e da Voyage.
+
+=reputation|Reputacao (Valeria)||
+Troque a reputacao das Bounties com a {Valeria} em Argent (2201, 2778): Refining Gem, Blacksmith Pliers, frutas, comida de fada e mais.
+
+@Fadas e navios
+=fairy|Fada (pet)||
+* A fada da atributos e cresce com voce, ate o {Lv 62}.
+* A primeira vem de um {Egg of Mordo} (Award Center ou IMP Mall).
+* Alimente com {Fairy Ration}, ou deixe {Auto Ration} na 3a casa do inventario.
+* A dica da fada mostra as barras, os tempos e os premios.
+
+=marriage|Casamento de fadas||
+Fale com o {Pets} em Argent (2211, 2781). Duas fadas e {10 + 10} dos materiais da fruta fazem uma fada nova. A janela mostra o que falta.
+
+=ship|Navios e navegacao||
+* Compre e melhore navios no {Shipyard}. Os navios vao ate o {Lv 100}.
+* Use o Radar para navegar no piloto automatico.
+
+@Conta e seguranca
+=vip|VIP Club|frmVip|Alt+V
+O {VIP Club} tem 7 niveis, ganhos com doacoes. Bonus: EXP e drop, desconto no IMP Mall, titulo, banco e teleporte VIP, e um premio a cada nivel novo.
+* Abra o {Alt+V} para ver os bonus de cada nivel.
+! Nada do VIP Club e obrigatorio para jogar.
+
+=currencies|Moedas||
+* {Ouro}: monstros, missoes, Bounties, barracas. Lojas de NPC, classes, forja.
+* {Creditos}: votos e ranking semanal. Award Center do site.
+* {IMPs}: doacoes. IMP Mall.
+* {Reputacao}: Bounties. Valeria em Argent.
+
+=safety|Seguranca da conta||
+* A equipe {nunca} pede sua senha. Nunca passe para ninguem.
+* Use a {segunda senha} para proteger o IMP Mall e seus itens.
+* Ignore mensagens que prometem IMPs ou itens de graca.
+! Para conta, doacao ou denuncias, abra um ticket no {#tickets} do Discord.
+
+=npcs|Quem e quem em Argent|frmSearch|Alt+R
+* {Jenna} (2216, 2783): primeira e segunda classe.
+* {Pappa} (2222, 2768): Hexathlon e Guerra de Guildas.
+* {Valeria} (2201, 2778): troca de reputacao.
+* {Goldie} (2193, 2706): forja, Combine, Extract Gem.
+* {Little Daniel} (2193, 2730): Ancient Generator.
+* {Gina} (2244, 2770): cura HP e SP de graca.
+* {Jovial} (2187, 2776) e {Silvius} (2248, 2853): teleportadores.
+* {Pets} (2211, 2781): casamento de fadas.
+* {Arena Administrator} (2210, 2893): Medal of Valor.
+
+=news|Novidades|frmNovidades|Alt+N
+A janela {Novidades} (What's New) mostra as notas de cada atualizacao. Ela abre sozinha quando chega uma versao nova.

@@ -735,164 +735,26 @@ UI_SetProgressHintStyle( proPetSP, 3 )
 ---- 定义新手帮助系统面板
 -------------------------------------------------------------------------
 --创建帮助系统面板
-frmHelpSystem = UI_CreateForm( "frmHelpSystem", FALSE, 480, 350, 300, 100, TRUE, FALSE )
-UI_ShowForm( frmHelpSystem, TRUE )
+-- Tales of Corsairs: janela de ajuda nova (skin_ajuda.py e Ajuda.cpp); textos em scripts/table/ajuda_en/es/pt.txt
+frmHelpSystem = UI_CreateForm( "frmHelpSystem", FALSE, 700, 470, 333, 149, FALSE, FALSE )
+UI_ShowForm( frmHelpSystem, FALSE )
 UI_AddFormToTemplete( frmHelpSystem, FORM_MAIN )
 UI_FormSetIsEscClose( frmHelpSystem, TRUE )
-UI_SetIsDrag(frmHelpSystem,TRUE)
-UI_SetFormStyle(frmHelpSystem,1)
---UI_FormSetHotKey( frmHelpSystem, ALT_KEY, HOTKEY_Z )
-
-
---加载帮助系统面板背景图片
-imgBackGround1 = UI_CreateCompent( frmHelpSystem, IMAGE_TYPE, "imgBackGround1", 605, 462, 0, 0 )
-UI_LoadImage( imgBackGround1, "texture/ui/corsairs/ajuda_fundo.png", NORMAL, 605, 462, 0, 0 )
-
--- Tales of Corsairs: fundo novo numa imagem so: imgBackGround2 = UI_CreateCompent( frmHelpSystem, IMAGE_TYPE, "imgBackGround2", 256, 256, 256, 0 )
--- Tales of Corsairs: fundo novo numa imagem so: UI_LoadImage( imgBackGround2, "texture/ui/newshelp/newhelp02.tga", NORMAL, 256,256, 0, 0 )
-
--- Tales of Corsairs: fundo novo numa imagem so: imgBackGround3 = UI_CreateCompent( frmHelpSystem, IMAGE_TYPE, "imgBackGround3", 256, 206, 0, 256 )
--- Tales of Corsairs: fundo novo numa imagem so: UI_LoadImage( imgBackGround3, "texture/ui/newshelp/newhelp03.tga", NORMAL, 256,206, 0, 0 )
-
--- Tales of Corsairs: fundo novo numa imagem so: imgBackGround4 = UI_CreateCompent( frmHelpSystem, IMAGE_TYPE, "imgBackGround4", 256, 206, 256, 256 )
--- Tales of Corsairs: fundo novo numa imagem so: UI_LoadImage( imgBackGround4, "texture/ui/newshelp/newhelp04.tga", NORMAL, 256,206, 0, 0 )
-
--- Tales of Corsairs: fundo novo numa imagem so: imgBackGround5 = UI_CreateCompent( frmHelpSystem, IMAGE_TYPE, "imgBackGround5", 93, 256, 512, 0 )
--- Tales of Corsairs: fundo novo numa imagem so: UI_LoadImage( imgBackGround5, "texture/ui/newshelp/newhelp05.tga", NORMAL, 93,256, 0, 0 )
-
--- Tales of Corsairs: fundo novo numa imagem so: imgBackGround6 = UI_CreateCompent( frmHelpSystem, IMAGE_TYPE, "imgBackGround6", 93, 206, 512, 256 )
--- Tales of Corsairs: fundo novo numa imagem so: UI_LoadImage( imgBackGround6, "texture/ui/newshelp/newhelp05.tga", NORMAL, 93,206,93,0  )
-
-labTitle = UI_CreateCompent( frmHelpSystem, LABELEX_TYPE, "labTitle", 400, 150, 10, 3 )
-UI_SetCaption( labTitle, "")
-UI_SetTextColor( labTitle, COLOR_BLACK )
-UI_SetLabelExFont( labTitle, DEFAULT_FONT, TRUE, COLOR_WHITE )
-
---创建滚动菜单区域
-lstHelpList = UI_CreateCompent( frmHelpSystem, LIST_TYPE, "lstHelpList", 170, 390, 19,42 )
-
-lstHelpButton = UI_GetList(lstHelpList)
-UI_SetListRowHeight(lstHelpButton,15)
-UI_SetListIsMouseFollow( lstHelpList, TRUE )
-
-	--获得滚动条
-	scrollid = UI_GetScroll( lstHelpButton )
-	UI_SetSize( scrollid, 11, 1 )
-	UI_LoadImage( scrollid, "texture/ui/PublicC.tga", COMPENT_BACK, 11, 1, 194, 13 )
-	
-	--加载向上按钮
-	id = UI_GetScrollObj( scrollid, SCROLL_UP )
-	UI_LoadButtonImage( id, "texture/ui/PublicC.tga", 11, 9, 166, 0, TRUE )
-	UI_SetSize( id, 11, 9 )
-	
-	--加载滚动条
-	id = UI_GetScrollObj( scrollid, SCROLL_SCROLL )
-	UI_LoadImage( id, "texture/ui/PublicC.tga", COMPENT_BACK, 11, 33, 166, 10 )
-	UI_SetSize( id, 11, 33 )
-	
-	--加载向下按钮
-	id = UI_GetScrollObj( scrollid, SCROLL_DOWN )
-	UI_LoadButtonImage( id, "texture/ui/PublicC.tga", 11, 9, 166, 0, TRUE )
-	UI_SetSize( id, 11, 9 )
-
-
---加载显示图片栏
-local tabImage1 = {}
-local tabImage2 = {}
-local tabImage3 = {}
-local tabImage4 = {}
-for i=1,68,1 do
-	tabImage1[i]  = UI_CreateCompent( frmHelpSystem, IMAGE_TYPE, "imgHelpShow"..i.."_1", 256, 256, 223, 43 )
-	UI_LoadImage( tabImage1[i], "texture/ui/newshelp/"..i.."_1.tga", NORMAL, 256,256, 0, 0 )
-	UI_SetIsShow(tabImage1[i],FALSE)
-
-	tabImage2[i]  = UI_CreateCompent( frmHelpSystem, IMAGE_TYPE, "imgHelpShow"..i.."_2",256, 132, 223, 299 )
-	UI_LoadImage( tabImage2[i], "texture/ui/newshelp/"..i.."_2.tga", NORMAL, 256,132, 0, 0 )
-	UI_SetIsShow(tabImage2[i],FALSE)
-
-	tabImage3[i]  = UI_CreateCompent( frmHelpSystem, IMAGE_TYPE, "imgHelpShow"..i.."_3", 104, 256, 479, 43 )
-	UI_LoadImage( tabImage3[i], "texture/ui/newshelp/"..i.."_3.tga", NORMAL, 104,256, 0, 0 )
-	UI_SetIsShow(tabImage3[i],FALSE)
-
-	tabImage4[i]  = UI_CreateCompent( frmHelpSystem, IMAGE_TYPE, "imgHelpShow"..i.."_4", 104, 132, 479, 299)
-	UI_LoadImage( tabImage4[i], "texture/ui/newshelp/"..i.."_3.tga", NORMAL, 104, 132, 104, 0 )
-	UI_SetIsShow(tabImage4[i],FALSE)
-end
-
---加载关闭按钮
-btnClose = UI_CreateCompent( frmHelpSystem, BUTTON_TYPE, "btnClose", 14, 14, 585, 3 )
-UI_LoadButtonImage( btnClose, "texture/ui/PublicC.tga", 14, 14, 116, 175, TRUE )
-UI_SetButtonModalResult( btnClose, BUTTON_CLOSE )
-
---加载主菜单
-UI_AddListText( lstHelpList,"Attribute")
-UI_AddListText( lstHelpList,"Classes")
-UI_AddListText( lstHelpList,"Swordsman")
-UI_AddListText( lstHelpList,"Hunter")
-UI_AddListText( lstHelpList,"Herbalist")
-UI_AddListText( lstHelpList,"Explorer")
-UI_AddListText( lstHelpList,"Crusader")
-UI_AddListText( lstHelpList,"Champion")
-UI_AddListText( lstHelpList,"Cleric")
-UI_AddListText( lstHelpList,"Seal Master")
-UI_AddListText( lstHelpList,"Sharpshooter")
-UI_AddListText( lstHelpList,"Voyager")
-UI_AddListText( lstHelpList,"Item")
-UI_AddListText( lstHelpList,"Skill")
-UI_AddListText( lstHelpList,"Quest")
-UI_AddListText( lstHelpList,"Friends/Guild")
-UI_AddListText( lstHelpList,"Help Interface")
-UI_AddListText( lstHelpList,"System Setting")
-UI_AddListText( lstHelpList,"Chat System")
-UI_AddListText( lstHelpList,"Movement")
-UI_AddListText( lstHelpList,"Battle Mode")
-UI_AddListText( lstHelpList,"NPC")
-UI_AddListText( lstHelpList,"Camera View")
-UI_AddListText( lstHelpList,"Party")
-UI_AddListText( lstHelpList,"Trade")
-UI_AddListText( lstHelpList,"World Map")
-UI_AddListText( lstHelpList,"Account Secrecy")
-UI_AddListText( lstHelpList,"Game Master")
-UI_AddListText( lstHelpList,"Shortcut Keys")
-UI_AddListText( lstHelpList,"Radar Guide")
-UI_AddListText( lstHelpList,"Equipment")
-UI_AddListText( lstHelpList,"Class Advancement")
-UI_AddListText( lstHelpList,"Item Pickup")
-UI_AddListText( lstHelpList,"HP/SP Recovery")
-UI_AddListText( lstHelpList,"Special Chest")
-UI_AddListText( lstHelpList,"Help!")
-UI_AddListText( lstHelpList,"Advancement Quest I")
-UI_AddListText( lstHelpList,"Advancement Quest II")
-UI_AddListText( lstHelpList,"Learning Skill")
-UI_AddListText( lstHelpList,"Official Guide")
-UI_AddListText( lstHelpList,"Leveling")
-UI_AddListText( lstHelpList,"Story Quest")
-UI_AddListText( lstHelpList,"Teleportation")
-UI_AddListText( lstHelpList,"Lifeskill")
-UI_AddListText( lstHelpList,"Emoticons")
-UI_AddListText( lstHelpList,"Spawn Point")
-UI_AddListText( lstHelpList,"Storage")
-UI_AddListText( lstHelpList,"Accessory")
-UI_AddListText( lstHelpList,"Sailing")
-UI_AddListText( lstHelpList,"Party Benefits")
-UI_AddListText( lstHelpList,"Whisper")
-UI_AddListText( lstHelpList,"Decorative Wings")
-UI_AddListText( lstHelpList,"Follow Mode")
-UI_AddListText( lstHelpList,"Equipment Attribute")
-UI_AddListText( lstHelpList,"Experience Cap")
-UI_AddListText( lstHelpList,"Sea Commerce")
-UI_AddListText( lstHelpList,"Virtual Bag")
-UI_AddListText( lstHelpList,"Pet Fairy")
-UI_AddListText( lstHelpList,"System Notice")
-UI_AddListText( lstHelpList,"Training Area")
-UI_AddListText( lstHelpList,"Discussion Forum")
-UI_AddListText( lstHelpList,"Events")
-UI_AddListText( lstHelpList,"Class Advancement II")
-UI_AddListText( lstHelpList,"Mazes")
-UI_AddListText( lstHelpList,"Runestones")
-UI_AddListText( lstHelpList,"Guild")
-UI_AddListText( lstHelpList,"Advancement I")
-UI_AddListText( lstHelpList,"Advancement II")
+UI_SetIsDrag( frmHelpSystem, TRUE )
+UI_FormSetHotKey( frmHelpSystem, ALT_KEY, HOTKEY_H )
+imgAjudaFundo = UI_CreateCompent( frmHelpSystem, IMAGE_TYPE, "imgAjudaFundo", 700, 470, 0, 0 )
+UI_LoadImage( imgAjudaFundo, "texture/ui/corsairs/ajuda.png", NORMAL, 700, 470, 0, 0 )
+-- conteudo (desenhado pelo Game.exe)
+UI_CreateCompent( frmHelpSystem, UI3D_COMPENT_TYPE, "d3dAjuda", 688, 458, 6, 6 )
+-- pesquisa: o Game.exe le o texto a cada quadro e refaz a lista
+edtAjudaBusca = UI_CreateCompent( frmHelpSystem, EDIT_TYPE, "edtAjudaBusca", 150, 13, 44, 52 )
+UI_SetTextColor( edtAjudaBusca, 4293976766 )
+UI_SetLabelExFont( edtAjudaBusca, DEFAULT_FONT, TRUE, COLOR_BLACK )
+UI_SetEditCursorColor( edtAjudaBusca, 4293976766 )
+UI_SetEditMaxNum( edtAjudaBusca, 24 )
+btnAjudaFechar = UI_CreateCompent( frmHelpSystem, BUTTON_TYPE, "btnAjudaFechar", 14, 14, 676, 12 )
+UI_LoadButtonImage( btnAjudaFechar, "texture/ui/ods/PublicC.tga", 14, 14, 116, 175, TRUE )
+UI_SetButtonModalResult( btnAjudaFechar, BUTTON_CLOSE )
 
 
 
