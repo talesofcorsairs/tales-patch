@@ -1,4 +1,4 @@
-Versión 2.0.162
+Versión 2.0.163
 
 • Bienvenido a Tales of Corsairs: Todo lo que el servidor tiene hoy, en un solo lugar. Las cuentas y los rankings se reiniciaron: todos empiezan desde cero. Rates: EXP 2x, bono de grupo 2x (+50% de EXP por cada miembro extra), drop 1x, crecimiento del hada 4x y EXP de barco 2x. Nivel máximo 100, primera clase en el Lv 10 y segunda en el Lv 40. Novatos: kit inicial y premios en los niveles 10, 20, 30 y 40; la Story Quest paga el doble de EXP y de oro. Launcher que actualiza el juego solo y descarga solo lo que cambió. Juego, sitio, launcher y Discord en español, inglés y portugués.
 
