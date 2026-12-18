@@ -1331,3 +1331,5 @@ texture/ui/corsairs/cidade_natal2.png
 texture/ui/corsairs/cidade_natal2.wsd
 texture/ui/corsairs/cidade_natal3.png
 texture/ui/corsairs/cidade_natal3.wsd
+scripts/lua/filter.bin
+scripts/lua/filter.clu
