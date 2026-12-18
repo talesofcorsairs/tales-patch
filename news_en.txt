@@ -1,4 +1,4 @@
-Version 2.0.167
+Version 2.0.168
 
 • Welcome to Tales of Corsairs: Everything the server has today, in one place. Accounts and rankings were reset: everyone starts from zero. Rates: EXP 2x, party bonus 1.5x (+37.5% EXP for each extra member), drop 1x, fairy growth 4x and ship EXP 2x. Max level 100, first class at Lv 10 and second at Lv 40. Newbies: starter kit and rewards at levels 10, 20, 30 and 40; the Story Quest pays double EXP and gold. Launcher that updates the game by itself and downloads only what changed. Game, site, launcher and Discord in English, Spanish and Portuguese.
 
