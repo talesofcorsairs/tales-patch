@@ -148,6 +148,8 @@ Os Mini Bosses voltam a cada {30 minutos} e derrubam bons itens e gemas. O Timer
 =guildwar|Guerra de Guildas||
 * {Quarta} e {domingo} as {20:00} na Arena Island (Lv 40+).
 * Entre pelo {Pappa} em Argent (2222, 2768).
+* Cada inimigo de outra guilda derrotado vale {1 ponto}. Nao valem: o mesmo alvo antes de 1 minuto, alvo 20+ niveis abaixo, nem personagem da mesma conta ou do mesmo IP.
+* Guilda campea: cada membro na arena no fim ganha o {Guild War Chest} (preso ao personagem; com a Temp Bag cheia ele chega depois) e a guilda inteira leva o titulo {Guild War Champion} por 7 dias.
 
 =hexathlon|Hexathlon||
 * {Sabado} das 9:00 as 12:00 e das 21:00 as 24:00, ate o {Lv 75}.

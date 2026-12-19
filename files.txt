@@ -1333,3 +1333,4 @@ texture/ui/corsairs/cidade_natal3.png
 texture/ui/corsairs/cidade_natal3.wsd
 scripts/lua/filter.bin
 scripts/lua/filter.clu
+texture/icon/n7330.png

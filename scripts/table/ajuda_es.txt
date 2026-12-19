@@ -148,6 +148,8 @@ Los Mini Bosses reaparecen cada {30 minutos} y sueltan buenos objetos y gemas. E
 =guildwar|Guerra de Gremios||
 * {Miercoles} y {domingo} a las {20:00} en Arena Island (Nv 40+).
 * Se entra por {Pappa} en Argent (2222, 2768).
+* Cada enemigo de otro gremio derrotado vale {1 punto}. No valen: el mismo objetivo antes de 1 minuto, un objetivo 20+ niveles abajo, ni un personaje de la misma cuenta o IP.
+* Gremio campeon: cada miembro en la arena al final gana el {Guild War Chest} (ligado al personaje; con la Temp Bag llena llega despues) y todo el gremio lleva el titulo {Guild War Champion} por 7 dias.
 
 =hexathlon|Hexathlon||
 * {Sabado} de 9:00 a 12:00 y de 21:00 a 24:00, hasta el {Nv 75}.

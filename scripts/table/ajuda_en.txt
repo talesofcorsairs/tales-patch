@@ -152,6 +152,8 @@ Mini Bosses respawn every {30 minutes} and drop good items and gems. Timers show
 =guildwar|Guild War||
 * {Wednesday} and {Sunday} at {20:00} on Arena Island (Lv 40+).
 * Enter through {Pappa} in Argent (2222, 2768).
+* Each enemy from another guild you defeat is worth {1 point}. No point for the same target within 1 minute, a target 20+ levels below you, or a character from the same account or IP.
+* Winning guild: every member in the arena at the end gets the {Guild War Chest} (bound; with a full Temp Bag it arrives later) and the whole guild carries the {Guild War Champion} title for 7 days.
 
 =hexathlon|Hexathlon||
 * {Saturday} from 9:00 to 12:00 and from 21:00 to 24:00, up to {Lv 75}.
