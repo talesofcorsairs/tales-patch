@@ -142,6 +142,21 @@ Os portais abrem a cada {3 horas} (00:00, 03:00, 06:00...) e ficam abertos 1 hor
 * Todos que ajudam ganham premio; o top 3 de dano ganha mais.
 * Tambem da pontos de Voyage e progresso no Journal.
 
+=hightide|High Tide|frmCronometros|Alt+T
+* Todo dia as {14:00} e as {19:00}, por {1 hora}, um bonus vale para todos que estao online.
+* O bonus e sorteado: {EXP +25%}, {drop +15%}, {crescimento da fada x2} ou {reputacao das Bounties +25%}. Os dois do mesmo dia nunca se repetem.
+* Um aviso aparece no topo da tela e no Discord 15 minutos antes. O Timers (Alt+T) mostra o proximo.
+! Ele soma com os bonus do VIP e do Wardrobe.
+
+=maelstrom|The Maelstrom|frmCronometros|Alt+T
+* Uma descida de {50 andares} em ondas numa arena so sua. Fale com {Maelstrom Seer - Morwen} em Argent (2222, 2762). Do {Lv 45} ao {100}, sozinho ou em grupo de ate {3} (o lider comeca, o grupo precisa estar perto).
+* Cada andar tem {10 minutos}: derrote todos os monstros e o proximo abre. Os monstros ficam espalhados: va atras deles.
+* Comeca facil e fica mais forte a cada andar. Do andar 6 em diante um deles e {elite}. A cada {10 andares} vem um {chefao}, que chama ajuda e fica furioso quando esta perdendo.
+* A cada 5 andares voce quebra 1 de 3 barris e ganha uma {reliquia} ate o fim da descida. A cada 10 andares fica uma {ancora}: na proxima vez da semana voce comeca dali.
+* Toda segunda mudam as {correntes}, duas regras da semana (mais vida, mais dano, menos tempo...).
+* Premios: {50 de reputacao} a cada 5 andares novos na semana e {300} na primeira vitoria da semana no andar 50. Recorde novo e vitoria saem no jogo e no Discord.
+! Em grupo vem mais monstros, mas o grupo vai bem mais longe.
+
 =minibosses|Mini Bosses||
 Os Mini Bosses voltam a cada {30 minutos} e derrubam bons itens e gemas. O Timers mostra onde cada um esta e quando volta.
 
@@ -160,6 +175,12 @@ Os Mini Bosses voltam a cada {30 minutos} e derrubam bons itens e gemas. O Timer
 * {Sacred War}: a cada 4 horas, a partir das 03:00.
 
 @Itens e equipamento
+=wanted|Wanted|frmCronometros|Alt+T
+* Derrube {5 jogadores seguidos} sem cair nos mapas de PvP ({Chaos Argent}, {Sacred War}, {Mini Sacred War}, {Arena Island}, {Garden of Edel}) e voce vira {Wanted}.
+* O servidor todo ve o mapa onde voce esta, e o Timers (Alt+T) mostra voce na aba Events.
+* Quem derrubar o procurado ganha {500 de reputacao}.
+* Acaba quando voce cai ou depois de {30 minutos} sem abater ninguem. Nao contam abates da mesma conta ou IP, de alvo com 20+ niveis a menos nem do mesmo alvo em 10 minutos.
+
 =forge|Forja||
 Forje armas e equipamentos com o {Blacksmith}. Em Argent e a {Goldie} (2193, 2706).
 * Chance: Lv 4 {95%}, Lv 5 {80%}, Lv 6 {70%}, Lv 7 {60%}, Lv 8 {50%}, Lv 9 {40%}.

@@ -1334,3 +1334,5 @@ texture/ui/corsairs/cidade_natal3.wsd
 scripts/lua/filter.bin
 scripts/lua/filter.clu
 texture/icon/n7330.png
+scripts/table/AreaSet.bin
+texture/minimap/starena13/starena13.pk

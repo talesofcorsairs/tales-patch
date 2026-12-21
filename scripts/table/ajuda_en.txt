@@ -146,6 +146,21 @@ Portals open every {3 hours} (00:00, 03:00, 06:00...) and stay open for 1 hour. 
 * Everyone who helps gets a reward; the top 3 in damage get more.
 * It also gives Voyage points and Journal progress.
 
+=hightide|High Tide|frmCronometros|Alt+T
+* Every day at {14:00} and {19:00}, for {1 hour}, one bonus works for everyone online.
+* The bonus is drawn: {EXP +25%}, {drop +15%}, {fairy growth x2} or {Bounty reputation +25%}. The two of the same day are never the same.
+* A warning shows at the top of the screen and on Discord 15 minutes before. Timers (Alt+T) shows the next one.
+! It adds up with the VIP and Wardrobe bonuses.
+
+=maelstrom|The Maelstrom|frmCronometros|Alt+T
+* A {50-floor} descent in waves, in an arena of your own. Talk to {Maelstrom Seer - Morwen} in Argent (2222, 2762). {Lv 45} to {100}, alone or with a crew of up to {3} (the leader starts, the crew must be near).
+* Each floor has {10 minutes}: defeat every monster and the next one opens. Monsters are spread around: go hunt them.
+* It starts easy and gets stronger every floor. From floor 6 one of them is an {elite}. Every {10 floors} a {guardian} rises: it calls for help and rages when it is losing.
+* Every 5 floors you break 1 of 3 barrels for a {relic} until the dive ends. Every 10 floors you drop an {anchor}: your next dive that week starts there.
+* Every Monday the {currents} change: two rules for the week (more HP, more damage, less time...).
+* Rewards: {50 reputation} every 5 new floors in the week and {300} on your first win of the week at floor 50. New records and wins show in game and on Discord.
+! A crew faces more monsters, but goes much deeper.
+
 =minibosses|Mini Bosses||
 Mini Bosses respawn every {30 minutes} and drop good items and gems. Timers shows where each one is and when it comes back.
 
@@ -164,6 +179,12 @@ Mini Bosses respawn every {30 minutes} and drop good items and gems. Timers show
 * {Sacred War}: every 4 hours, from 03:00.
 
 @Items and Gear
+=wanted|Wanted|frmCronometros|Alt+T
+* Take down {5 players in a row} without falling in the PvP maps ({Chaos Argent}, {Sacred War}, {Mini Sacred War}, {Arena Island}, {Garden of Edel}) and you become {Wanted}.
+* The whole server sees the map you are in, and Timers (Alt+T) shows you on the Events tab.
+* Whoever takes the Wanted pirate down earns {500 reputation}.
+* It ends when you fall or after {30 minutes} without a kill. Kills of the same account or IP, of a target 20+ levels below you or of the same target within 10 minutes do not count.
+
 =forge|Forging||
 Forge weapons and gear with the {Blacksmith}. In Argent it is {Goldie} (2193, 2706).
 * Chance: Lv 4 {95%}, Lv 5 {80%}, Lv 6 {70%}, Lv 7 {60%}, Lv 8 {50%}, Lv 9 {40%}.

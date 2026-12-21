@@ -142,6 +142,21 @@ Los portales abren cada {3 horas} (00:00, 03:00, 06:00...) y quedan abiertos 1 h
 * Todos los que ayudan reciben premio; el top 3 de dano recibe mas.
 * Tambien da puntos de Voyage y progreso en el Journal.
 
+=hightide|High Tide|frmCronometros|Alt+T
+* Todos los dias a las {14:00} y a las {19:00}, durante {1 hora}, un bono vale para todos los que estan conectados.
+* El bono se sortea: {EXP +25%}, {drop +15%}, {crecimiento del hada x2} o {reputacion de los Bounties +25%}. Los dos del mismo dia nunca se repiten.
+* Un aviso sale arriba de la pantalla y en Discord 15 minutos antes. Timers (Alt+T) muestra el siguiente.
+! Se suma a los bonos del VIP y del Wardrobe.
+
+=maelstrom|The Maelstrom|frmCronometros|Alt+T
+* Un descenso de {50 pisos} en oleadas, en una arena solo tuya. Habla con {Maelstrom Seer - Morwen} en Argent (2222, 2762). Del {Lv 45} al {100}, solo o en grupo de hasta {3} (el lider empieza, el grupo debe estar cerca).
+* Cada piso tiene {10 minutos}: derrota a todos los monstruos y se abre el siguiente. Los monstruos estan repartidos: ve a buscarlos.
+* Empieza facil y se hace mas fuerte en cada piso. Desde el piso 6 uno de ellos es {elite}. Cada {10 pisos} aparece un {guardian}, que pide ayuda y se enfurece cuando va perdiendo.
+* Cada 5 pisos rompes 1 de 3 barriles y ganas una {reliquia} hasta el final del descenso. Cada 10 pisos queda un {ancla}: tu proximo descenso de la semana empieza ahi.
+* Cada lunes cambian las {corrientes}: dos reglas de la semana (mas vida, mas dano, menos tiempo...).
+* Premios: {50 de reputacion} cada 5 pisos nuevos en la semana y {300} en tu primera victoria de la semana en el piso 50. Los records y victorias salen en el juego y en Discord.
+! En grupo vienen mas monstruos, pero el grupo llega mucho mas lejos.
+
 =minibosses|Mini Bosses||
 Los Mini Bosses reaparecen cada {30 minutos} y sueltan buenos objetos y gemas. El Timers muestra donde esta cada uno y cuando vuelve.
 
@@ -160,6 +175,12 @@ Los Mini Bosses reaparecen cada {30 minutos} y sueltan buenos objetos y gemas. E
 * {Sacred War}: cada 4 horas, desde las 03:00.
 
 @Objetos y equipo
+=wanted|Wanted|frmCronometros|Alt+T
+* Derriba a {5 jugadores seguidos} sin caer en los mapas de PvP ({Chaos Argent}, {Sacred War}, {Mini Sacred War}, {Arena Island}, {Garden of Edel}) y te vuelves {Wanted}.
+* Todo el servidor ve el mapa donde estas, y Timers (Alt+T) te muestra en la pestana Events.
+* Quien derribe al buscado gana {500 de reputacion}.
+* Termina cuando caes o tras {30 minutos} sin bajas. No cuentan bajas de la misma cuenta o IP, de un objetivo con 20+ niveles menos ni del mismo objetivo en 10 minutos.
+
 =forge|Forja||
 Forja armas y equipo con el {Blacksmith}. En Argent es {Goldie} (2193, 2706).
 * Probabilidad: Nv 4 {95%}, Nv 5 {80%}, Nv 6 {70%}, Nv 7 {60%}, Nv 8 {50%}, Nv 9 {40%}.
