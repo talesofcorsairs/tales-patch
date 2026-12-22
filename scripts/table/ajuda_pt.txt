@@ -155,6 +155,8 @@ Os portais abrem a cada {3 horas} (00:00, 03:00, 06:00...) e ficam abertos 1 hor
 * A cada 5 andares voce quebra 1 de 3 barris e ganha uma {reliquia} ate o fim da descida. A cada 10 andares fica uma {ancora}: na proxima vez da semana voce comeca dali.
 * Toda segunda mudam as {correntes}, duas regras da semana (mais vida, mais dano, menos tempo...).
 * Premios: {50 de reputacao} a cada 5 andares novos na semana e {300} na primeira vitoria da semana no andar 50. Recorde novo e vitoria saem no jogo e no Discord.
+* Cada {chefao} solta no chao um premio so seu, uma vez por semana em cada andar 10/20/30/40/50: gemas, ouro direto na bolsa, Fairy Box, Strengthening ou Hi-Amplifier, e {1%} de Refining Gem. So voce pega o seu por 10 minutos. O Mob Info do chefao mostra o premio.
+* O grupo precisa ter no maximo {15 niveis} de diferenca entre o maior e o menor.
 ! Em grupo vem mais monstros, mas o grupo vai bem mais longe.
 
 =minibosses|Mini Bosses||

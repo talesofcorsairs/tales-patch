@@ -155,6 +155,8 @@ Los portales abren cada {3 horas} (00:00, 03:00, 06:00...) y quedan abiertos 1 h
 * Cada 5 pisos rompes 1 de 3 barriles y ganas una {reliquia} hasta el final del descenso. Cada 10 pisos queda un {ancla}: tu proximo descenso de la semana empieza ahi.
 * Cada lunes cambian las {corrientes}: dos reglas de la semana (mas vida, mas dano, menos tiempo...).
 * Premios: {50 de reputacion} cada 5 pisos nuevos en la semana y {300} en tu primera victoria de la semana en el piso 50. Los records y victorias salen en el juego y en Discord.
+* Cada {guardian} suelta en el suelo un premio solo tuyo, una vez por semana en cada piso 10/20/30/40/50: gemas, oro directo a tu bolsa, Fairy Box, Strengthening o Hi-Amplifier, y {1%} de Refining Gem. Solo tu recoges el tuyo durante 10 minutos. El Mob Info del guardian muestra el premio.
+* El grupo puede tener como maximo {15 niveles} de diferencia entre el mayor y el menor.
 ! En grupo vienen mas monstruos, pero el grupo llega mucho mas lejos.
 
 =minibosses|Mini Bosses||

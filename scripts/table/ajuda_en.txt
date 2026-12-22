@@ -159,6 +159,8 @@ Portals open every {3 hours} (00:00, 03:00, 06:00...) and stay open for 1 hour. 
 * Every 5 floors you break 1 of 3 barrels for a {relic} until the dive ends. Every 10 floors you drop an {anchor}: your next dive that week starts there.
 * Every Monday the {currents} change: two rules for the week (more HP, more damage, less time...).
 * Rewards: {50 reputation} every 5 new floors in the week and {300} on your first win of the week at floor 50. New records and wins show in game and on Discord.
+* Each {guardian} drops a reward just for you, once a week on each floor 10/20/30/40/50: gems, gold straight to your bag, Fairy Box, Strengthening or Hi-Amplifier, and a {1%} Refining Gem. Only you can pick yours up for 10 minutes. The guardian's Mob Info shows the reward.
+* The crew can be at most {15 levels} apart between highest and lowest.
 ! A crew faces more monsters, but goes much deeper.
 
 =minibosses|Mini Bosses||
