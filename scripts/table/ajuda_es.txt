@@ -150,9 +150,9 @@ Los portales abren cada {3 horas} (00:00, 03:00, 06:00...) y quedan abiertos 1 h
 
 =maelstrom|The Maelstrom|frmCronometros|Alt+T
 * Un descenso de {50 pisos} en oleadas, en una arena solo tuya. Habla con {Maelstrom Seer - Morwen} en Argent (2222, 2762). Del {Lv 45} al {100}, solo o en grupo de hasta {3} (el lider empieza, el grupo debe estar cerca).
-* Cada piso tiene {10 minutos}: derrota a todos los monstruos y se abre el siguiente. Los monstruos estan repartidos: ve a buscarlos.
+* Cada piso tiene {10 minutos}: derrota a todos los monstruos y se abre el siguiente. Los monstruos estan repartidos: ve a buscarlos. Arriba en la pantalla un {panel} muestra el piso, los monstruos que faltan y el tiempo.
 * Empieza facil y se hace mas fuerte en cada piso. Desde el piso 6 uno de ellos es {elite}. Cada {10 pisos} aparece un {guardian}, que pide ayuda y se enfurece cuando va perdiendo.
-* Cada 5 pisos rompes 1 de 3 barriles y ganas una {reliquia} hasta el final del descenso. Cada 10 pisos queda un {ancla}: tu proximo descenso de la semana empieza ahi.
+* Cada 5 pisos rompes 1 de 3 barriles y ganas una {reliquia} hasta el final del descenso. Cada 10 pisos queda un {ancla} en cuanto cae el guardian: tu proximo descenso de la semana empieza ahi, aunque caigas despues.
 * Cada lunes cambian las {corrientes}: dos reglas de la semana (mas vida, mas dano, menos tiempo...).
 * Premios: {50 de reputacion} cada 5 pisos nuevos en la semana y {300} en tu primera victoria de la semana en el piso 50. Los records y victorias salen en el juego y en Discord.
 * Cada {guardian} suelta en el suelo un premio solo tuyo, una vez por semana en cada piso 10/20/30/40/50: gemas, oro directo a tu bolsa, Fairy Box, Strengthening o Hi-Amplifier, y {1%} de Refining Gem. Solo tu recoges el tuyo durante 10 minutos. El Mob Info del guardian muestra el premio.

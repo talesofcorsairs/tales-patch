@@ -154,9 +154,9 @@ Portals open every {3 hours} (00:00, 03:00, 06:00...) and stay open for 1 hour. 
 
 =maelstrom|The Maelstrom|frmCronometros|Alt+T
 * A {50-floor} descent in waves, in an arena of your own. Talk to {Maelstrom Seer - Morwen} in Argent (2222, 2762). {Lv 45} to {100}, alone or with a crew of up to {3} (the leader starts, the crew must be near).
-* Each floor has {10 minutes}: defeat every monster and the next one opens. Monsters are spread around: go hunt them.
+* Each floor has {10 minutes}: defeat every monster and the next one opens. Monsters are spread around: go hunt them. A {panel} at the top of the screen shows the floor, the monsters left and the time.
 * It starts easy and gets stronger every floor. From floor 6 one of them is an {elite}. Every {10 floors} a {guardian} rises: it calls for help and rages when it is losing.
-* Every 5 floors you break 1 of 3 barrels for a {relic} until the dive ends. Every 10 floors you drop an {anchor}: your next dive that week starts there.
+* Every 5 floors you break 1 of 3 barrels for a {relic} until the dive ends. Every 10 floors you drop an {anchor} as soon as the guardian falls: your next dive that week starts there, even if you fall afterwards.
 * Every Monday the {currents} change: two rules for the week (more HP, more damage, less time...).
 * Rewards: {50 reputation} every 5 new floors in the week and {300} on your first win of the week at floor 50. New records and wins show in game and on Discord.
 * Each {guardian} drops a reward just for you, once a week on each floor 10/20/30/40/50: gems, gold straight to your bag, Fairy Box, Strengthening or Hi-Amplifier, and a {1%} Refining Gem. Only you can pick yours up for 10 minutes. The guardian's Mob Info shows the reward.
