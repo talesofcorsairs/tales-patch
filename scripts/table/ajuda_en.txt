@@ -160,6 +160,8 @@ Portals open every {3 hours} (00:00, 03:00, 06:00...) and stay open for 1 hour. 
 * Every Monday the {currents} change: two rules for the week (more HP, more damage, less time...).
 * Rewards: {50 reputation} every 5 new floors in the week and {300} on your first win of the week at floor 50. New records and wins show in game and on Discord.
 * Each {guardian} drops a reward just for you, once a week on each floor 10/20/30/40/50: gems, gold straight to your bag, Fairy Box, Strengthening or Hi-Amplifier, and a {1%} Refining Gem. Only you can pick yours up for 10 minutes. The guardian's Mob Info shows the reward.
+* {Top 3 of the week} (floor 10 or deeper): a title for 7 days, from Monday. Ties go to the fastest dive, counting only dives that start at floor 1: pick {Dive from depth 1} at Morwen, your anchor stays saved.
+* {Captain's Journal} (Alt+J) achievements at floors {10}, {25} and {50}, with permanent titles.
 * The crew can be at most {15 levels} apart between highest and lowest.
 ! A crew faces more monsters, but goes much deeper.
 
