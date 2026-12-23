@@ -1050,293 +1050,148 @@ UI_SetButtonModalResult( btnForgeNo, BUTTON_CLOSE )
 -----------------------------------------------------------------------
 -- 定义精灵老虎机面板  2006.8.29 by Leo
 -----------------------------------------------------------------------
-frmSpiritErnie = UI_CreateForm( "frmSpiritErnie", FALSE, 423, 357, 0, 0, TRUE, FALSE )
+-- Tales of Corsairs: caca-niqueis (skin_caca_niqueis.py); os nomes sao os que o Game.exe procura
+frmSpiritErnie = UI_CreateForm( "frmSpiritErnie", FALSE, 600, 430, 0, 0, TRUE, FALSE )
 UI_AddFormToTemplete( frmSpiritErnie, FORM_MAIN )
 UI_FormSetIsEscClose( frmSpiritErnie, TRUE )
-UI_SetIsDrag( frmSpiritErnie,TRUE)
-UI_SetFormStyle( frmSpiritErnie,1)
-
---UI_FormSetHotKey( frmSpiritErnie, ALT_KEY, HOTKEY_V )
-
---加载背景图片
-imgBakTopLeft = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgBakTopLeft", 256, 256, 0, 0 )
-UI_LoadImage( imgBakTopLeft, "texture/ui/corsairs/diversos1.png", NORMAL, 256, 256, 0, 560 )
-
-imgBakTopRight = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgBakTopRight", 167, 256, 256, 0 )
-UI_LoadImage( imgBakTopRight, "texture/ui/corsairs/diversos1.png", NORMAL, 167, 256, 256, 560 )
-
-imgBakBottomLeft = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgBakBottomLeft", 256, 101, 0, 256 )
-UI_LoadImage( imgBakBottomLeft, "texture/ui/corsairs/diversos1.png", NORMAL, 256, 101, 0, 816 )
-
-imgBakBottomRight = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgBakBottomRight", 167, 101, 256, 256 )
-UI_LoadImage( imgBakBottomRight, "texture/ui/corsairs/diversos1.png", NORMAL, 167, 101, 256, 816 )
-
---加载滚动动画
-	--第一竖条
-		--第一行
-		imgLine1_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine1_1", 32, 32, 180, 86 )
-		UI_LoadImage( imgLine1_1, "texture/ui/tiger.tga", NORMAL, 32, 32, 0, 0 )
-
-		imgLine1_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine1_2", 32, 32, 180, 86 )
-		UI_LoadImage( imgLine1_2, "texture/ui/tiger.tga", NORMAL, 32, 32, 32, 0 )
-
-		imgLine1_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine1_3", 32, 32, 180, 86 )
-		UI_LoadImage( imgLine1_3, "texture/ui/tiger.tga", NORMAL, 32, 32, 64, 0 )
-
-		imgLine1_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine1_4", 32, 32, 180, 86 )
-		UI_LoadImage( imgLine1_4, "texture/ui/tiger.tga", NORMAL, 32, 32, 96, 0 )
-
-		imgLine1_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine1_5", 32, 32, 180, 86 )
-		UI_LoadImage( imgLine1_5, "texture/ui/tiger.tga", NORMAL, 32, 32, 128, 0 )
-		--第二行
-		imgLine2_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine2_1", 32, 32, 180, 143 )
-		UI_LoadImage( imgLine2_1, "texture/ui/tiger.tga", NORMAL, 32, 32, 0, 32 )
-
-		imgLine2_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine2_2", 32, 32, 180, 143 )
-		UI_LoadImage( imgLine2_2, "texture/ui/tiger.tga", NORMAL, 32, 32, 32, 32 )
-
-		imgLine2_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine2_3", 32, 32, 180, 143 )
-		UI_LoadImage( imgLine2_3, "texture/ui/tiger.tga", NORMAL, 32, 32, 64, 32 )
-
-		imgLine2_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine2_4", 32, 32, 180, 143 )
-		UI_LoadImage( imgLine2_4, "texture/ui/tiger.tga", NORMAL, 32, 32, 96, 32 )
-
-		imgLine2_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine2_5", 32, 32, 180, 143 )
-		UI_LoadImage( imgLine2_5, "texture/ui/tiger.tga", NORMAL, 32, 32, 128, 32 )
-		--第三行
-		imgLine3_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine3_1", 32, 32, 180, 199 )
-		UI_LoadImage( imgLine3_1, "texture/ui/tiger.tga", NORMAL, 32, 32, 0, 64 )
-
-		imgLine3_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine3_2", 32, 32, 180, 199 )
-		UI_LoadImage( imgLine3_2, "texture/ui/tiger.tga", NORMAL, 32, 32, 32, 64 )
-
-		imgLine3_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine3_3", 32, 32, 180, 199 )
-		UI_LoadImage( imgLine3_3, "texture/ui/tiger.tga", NORMAL, 32, 32, 64, 64 )
-
-		imgLine3_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine3_4", 32, 32, 180, 199 )
-		UI_LoadImage( imgLine3_4, "texture/ui/tiger.tga", NORMAL, 32, 32, 96, 64 )
-
-		imgLine3_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine3_5", 32, 32, 180, 199 )
-		UI_LoadImage( imgLine3_5, "texture/ui/tiger.tga", NORMAL, 32, 32, 128, 64 )
-	-------------------------------------------------------------------------------------------------
-	--第二竖条
-		--第一行
-		imgLine4_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine4_1", 32, 32, 239,86 )
-		UI_LoadImage( imgLine4_1, "texture/ui/tiger.tga", NORMAL, 32, 32, 0, 96 )
-
-		imgLine4_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine4_2", 32, 32, 239,86 )
-		UI_LoadImage( imgLine4_2, "texture/ui/tiger.tga", NORMAL, 32, 32, 32, 96 )
-
-		imgLine4_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine4_3", 32, 32, 239,86 )
-		UI_LoadImage( imgLine4_3,"texture/ui/tiger.tga", NORMAL, 32, 32, 64, 96 )
-
-		imgLine4_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine4_4", 32, 32, 239,86 )
-		UI_LoadImage( imgLine4_4, "texture/ui/tiger.tga", NORMAL, 32, 32, 96, 96 )
-
-		imgLine4_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine4_5", 32, 32, 239,86 )
-		UI_LoadImage( imgLine4_5, "texture/ui/tiger.tga", NORMAL, 32, 32, 128, 96 )
-		--第二行
-		imgLine5_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine5_1", 32, 32, 239,143 )
-		UI_LoadImage( imgLine5_1, "texture/ui/tiger.tga", NORMAL, 32, 32, 0, 128 )
-
-		imgLine5_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine5_2", 32, 32, 239,143 )
-		UI_LoadImage( imgLine5_2, "texture/ui/tiger.tga", NORMAL, 32, 32, 32, 128 )
-
-		imgLine5_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine5_3", 32, 32, 239,143 )
-		UI_LoadImage( imgLine5_3,"texture/ui/tiger.tga", NORMAL, 32, 32, 64, 128 )
-
-		imgLine5_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine5_4", 32, 32, 239,143 )
-		UI_LoadImage( imgLine5_4, "texture/ui/tiger.tga", NORMAL, 32, 32, 96, 128 )
-
-		imgLine5_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine5_5", 32, 32, 239,143 )
-		UI_LoadImage( imgLine5_5, "texture/ui/tiger.tga", NORMAL, 32, 32, 128, 128 )
-		--第三行
-		imgLine6_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine6_1", 32, 32, 239,199 )
-		UI_LoadImage( imgLine6_1, "texture/ui/tiger.tga", NORMAL, 32, 32, 0, 160 )
-
-		imgLine6_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine6_2", 32, 32, 239,199 )
-		UI_LoadImage( imgLine6_2, "texture/ui/tiger.tga", NORMAL, 32, 32, 32, 160 )
-
-		imgLine6_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine6_3", 32, 32, 239,199 )
-		UI_LoadImage( imgLine6_3,"texture/ui/tiger.tga", NORMAL, 32, 32, 64, 160 )
-
-		imgLine6_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine6_4", 32, 32, 239,199 )
-		UI_LoadImage( imgLine6_4, "texture/ui/tiger.tga", NORMAL, 32, 32, 96, 160 )
-
-		imgLine6_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine6_5", 32, 32, 239,199 )
-		UI_LoadImage( imgLine6_5, "texture/ui/tiger.tga", NORMAL, 32, 32, 128, 160 )
-	-------------------------------------------------------------------------------------------------
-	--第三竖条
-		--第一行
-		imgLine7_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine7_1", 32, 32, 297, 86 )
-		UI_LoadImage( imgLine7_1, "texture/ui/tiger.tga", NORMAL, 32, 32, 160, 0 )
-
-		imgLine7_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine7_2", 32, 32, 297, 86 )
-		UI_LoadImage( imgLine7_2, "texture/ui/tiger.tga", NORMAL, 32, 32, 192, 0 )
-
-		imgLine7_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine7_3", 32, 32, 297, 86 )
-		UI_LoadImage( imgLine7_3,"texture/ui/tiger.tga", NORMAL, 32, 32, 224, 0 )
-
-		imgLine7_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine7_4", 32, 32, 297, 86 )
-		UI_LoadImage( imgLine7_4, "texture/ui/tiger.tga", NORMAL, 32, 32, 160, 96 )
-
-		imgLine7_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine7_5", 32, 32, 297, 86 )
-		UI_LoadImage( imgLine7_5, "texture/ui/tiger.tga", NORMAL, 32, 32, 192, 96 )
-		--第二行
-		imgLine8_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine8_1", 32, 32, 297, 143 )
-		UI_LoadImage( imgLine3_1_1, "texture/ui/tiger.tga", NORMAL, 32, 32, 160, 32 )
-
-		imgLine8_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine8_2", 32, 32, 297, 143 )
-		UI_LoadImage( imgLine8_2, "texture/ui/tiger.tga", NORMAL, 32, 32, 192, 32 )
-
-		imgLine8_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine8_3", 32, 32, 297, 143 )
-		UI_LoadImage( imgLine8_3,"texture/ui/tiger.tga", NORMAL, 32, 32, 224, 32 )
-
-		imgLine8_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine8_4", 32, 32, 297, 143 )
-		UI_LoadImage( imgLine8_4, "texture/ui/tiger.tga", NORMAL, 32, 32, 160, 128 )
-
-		imgLine8_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine8_5", 32, 32, 297, 143 )
-		UI_LoadImage( imgLine8_5, "texture/ui/tiger.tga", NORMAL, 32, 32, 192, 128 )
-		--第三行
-		imgLine9_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine9_1", 32, 32, 297, 199 )
-		UI_LoadImage( imgLine9_1, "texture/ui/tiger.tga", NORMAL, 32, 32, 160, 64 )
-
-		imgLine9_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine9_2", 32, 32, 297, 199 )
-		UI_LoadImage( imgLine9_2, "texture/ui/tiger.tga", NORMAL, 32, 32, 192, 64 )
-
-		imgLine9_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine9_3", 32, 32, 297, 199 )
-		UI_LoadImage( imgLine9_3,"texture/ui/tiger.tga", NORMAL, 32, 32, 224, 64 )
-
-		imgLine9_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine9_4", 32, 32, 297, 199 )
-		UI_LoadImage( imgLine9_4, "texture/ui/tiger.tga", NORMAL, 32, 32, 160, 160 )
-
-		imgLine9_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine9_5", 32, 32, 297, 199 )
-		UI_LoadImage( imgLine9_5, "texture/ui/tiger.tga", NORMAL, 32, 32, 192, 160 )
-
---创建9个道具栏
-cmdItemTiger1 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger1", 32, 32, 180, 86 )
-cmdItemTiger2 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger2", 32, 32, 180, 143 )
-cmdItemTiger3 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger3", 32, 32, 180, 199 )
-cmdItemTiger4 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger4", 32, 32, 239, 86 )
-cmdItemTiger5 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger5", 32, 32, 239, 143 )
-cmdItemTiger6 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger6", 32, 32, 239, 199 )
-cmdItemTiger7 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger7", 32, 32, 297, 86 )
-cmdItemTiger8 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger8", 32, 32, 297, 143 )
-cmdItemTiger9 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger9", 32, 32, 297, 199 )
-
---创建开始按钮
-btnStart = UI_CreateCompent( frmSpiritErnie, BUTTON_TYPE, "btnStart", 48, 19, 80, 252 )
-UI_LoadButtonImage( btnStart, "texture/ui/corsairs/diversos1.png", 48, 19, 610, 250, TRUE )
-
-labStart = UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labStart", 400, 150, 92, 255 )
-UI_SetCaption( labStart, "")
-UI_SetTextColor( labStart, COLOR_BLACK )
-UI_SetLabelExFont( labStart, DEFAULT_FONT, TRUE, COLOR_WHITE )
-
---创建关闭按钮
-btnClose = UI_CreateCompent( frmSpiritErnie, BUTTON_TYPE, "btnClose", 14, 14, 403, 7 )
+UI_SetIsDrag( frmSpiritErnie, TRUE )
+UI_SetFormStyle( frmSpiritErnie, 1 )
+labUsemoney1 = UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labUsemoney1", 12, 14, 60, 90 )
+UI_SetCaption( labUsemoney1, "" )
+labUsemoney2 = UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labUsemoney2", 12, 14, 60, 110 )
+UI_SetCaption( labUsemoney2, "" )
+labUsemoney3 = UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labUsemoney3", 12, 14, 60, 130 )
+UI_SetCaption( labUsemoney3, "" )
+imgErnieFundo = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgErnieFundo", 600, 430, 0, 0 )
+UI_LoadImage( imgErnieFundo, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 600, 430, 0, 0 )
+imgLine1_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine1_1", 44, 44, 172, 74 )
+UI_LoadImage( imgLine1_1, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 604, 140 )
+imgLine1_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine1_2", 44, 44, 172, 74 )
+UI_LoadImage( imgLine1_2, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 604, 185 )
+imgLine1_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine1_3", 44, 44, 172, 74 )
+UI_LoadImage( imgLine1_3, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 604, 230 )
+imgLine1_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine1_4", 44, 44, 172, 74 )
+UI_LoadImage( imgLine1_4, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 604, 275 )
+imgLine1_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine1_5", 44, 44, 172, 74 )
+UI_LoadImage( imgLine1_5, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 604, 320 )
+imgLine2_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine2_1", 44, 44, 172, 132 )
+UI_LoadImage( imgLine2_1, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 649, 140 )
+imgLine2_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine2_2", 44, 44, 172, 132 )
+UI_LoadImage( imgLine2_2, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 649, 185 )
+imgLine2_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine2_3", 44, 44, 172, 132 )
+UI_LoadImage( imgLine2_3, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 649, 230 )
+imgLine2_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine2_4", 44, 44, 172, 132 )
+UI_LoadImage( imgLine2_4, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 649, 275 )
+imgLine2_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine2_5", 44, 44, 172, 132 )
+UI_LoadImage( imgLine2_5, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 649, 320 )
+imgLine3_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine3_1", 44, 44, 172, 190 )
+UI_LoadImage( imgLine3_1, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 694, 140 )
+imgLine3_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine3_2", 44, 44, 172, 190 )
+UI_LoadImage( imgLine3_2, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 694, 185 )
+imgLine3_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine3_3", 44, 44, 172, 190 )
+UI_LoadImage( imgLine3_3, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 694, 230 )
+imgLine3_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine3_4", 44, 44, 172, 190 )
+UI_LoadImage( imgLine3_4, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 694, 275 )
+imgLine3_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine3_5", 44, 44, 172, 190 )
+UI_LoadImage( imgLine3_5, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 694, 320 )
+imgLine4_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine4_1", 44, 44, 232, 74 )
+UI_LoadImage( imgLine4_1, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 739, 140 )
+imgLine4_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine4_2", 44, 44, 232, 74 )
+UI_LoadImage( imgLine4_2, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 739, 185 )
+imgLine4_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine4_3", 44, 44, 232, 74 )
+UI_LoadImage( imgLine4_3, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 739, 230 )
+imgLine4_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine4_4", 44, 44, 232, 74 )
+UI_LoadImage( imgLine4_4, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 739, 275 )
+imgLine4_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine4_5", 44, 44, 232, 74 )
+UI_LoadImage( imgLine4_5, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 739, 320 )
+imgLine5_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine5_1", 44, 44, 232, 132 )
+UI_LoadImage( imgLine5_1, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 784, 140 )
+imgLine5_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine5_2", 44, 44, 232, 132 )
+UI_LoadImage( imgLine5_2, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 784, 185 )
+imgLine5_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine5_3", 44, 44, 232, 132 )
+UI_LoadImage( imgLine5_3, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 784, 230 )
+imgLine5_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine5_4", 44, 44, 232, 132 )
+UI_LoadImage( imgLine5_4, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 784, 275 )
+imgLine5_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine5_5", 44, 44, 232, 132 )
+UI_LoadImage( imgLine5_5, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 784, 320 )
+imgLine6_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine6_1", 44, 44, 232, 190 )
+UI_LoadImage( imgLine6_1, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 829, 140 )
+imgLine6_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine6_2", 44, 44, 232, 190 )
+UI_LoadImage( imgLine6_2, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 829, 185 )
+imgLine6_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine6_3", 44, 44, 232, 190 )
+UI_LoadImage( imgLine6_3, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 829, 230 )
+imgLine6_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine6_4", 44, 44, 232, 190 )
+UI_LoadImage( imgLine6_4, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 829, 275 )
+imgLine6_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine6_5", 44, 44, 232, 190 )
+UI_LoadImage( imgLine6_5, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 829, 320 )
+imgLine7_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine7_1", 44, 44, 292, 74 )
+UI_LoadImage( imgLine7_1, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 874, 140 )
+imgLine7_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine7_2", 44, 44, 292, 74 )
+UI_LoadImage( imgLine7_2, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 874, 185 )
+imgLine7_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine7_3", 44, 44, 292, 74 )
+UI_LoadImage( imgLine7_3, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 874, 230 )
+imgLine7_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine7_4", 44, 44, 292, 74 )
+UI_LoadImage( imgLine7_4, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 874, 275 )
+imgLine7_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine7_5", 44, 44, 292, 74 )
+UI_LoadImage( imgLine7_5, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 874, 320 )
+imgLine8_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine8_1", 44, 44, 292, 132 )
+UI_LoadImage( imgLine8_1, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 919, 140 )
+imgLine8_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine8_2", 44, 44, 292, 132 )
+UI_LoadImage( imgLine8_2, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 919, 185 )
+imgLine8_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine8_3", 44, 44, 292, 132 )
+UI_LoadImage( imgLine8_3, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 919, 230 )
+imgLine8_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine8_4", 44, 44, 292, 132 )
+UI_LoadImage( imgLine8_4, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 919, 275 )
+imgLine8_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine8_5", 44, 44, 292, 132 )
+UI_LoadImage( imgLine8_5, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 919, 320 )
+imgLine9_1 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine9_1", 44, 44, 292, 190 )
+UI_LoadImage( imgLine9_1, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 964, 140 )
+imgLine9_2 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine9_2", 44, 44, 292, 190 )
+UI_LoadImage( imgLine9_2, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 964, 185 )
+imgLine9_3 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine9_3", 44, 44, 292, 190 )
+UI_LoadImage( imgLine9_3, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 964, 230 )
+imgLine9_4 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine9_4", 44, 44, 292, 190 )
+UI_LoadImage( imgLine9_4, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 964, 275 )
+imgLine9_5 = UI_CreateCompent( frmSpiritErnie, IMAGE_TYPE, "imgLine9_5", 44, 44, 292, 190 )
+UI_LoadImage( imgLine9_5, "texture/ui/corsairs/caca_niqueis.png", NORMAL, 44, 44, 964, 320 )
+cmdItemTiger1 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger1", 32, 32, 178, 80 )
+cmdItemTiger2 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger2", 32, 32, 178, 138 )
+cmdItemTiger3 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger3", 32, 32, 178, 196 )
+cmdItemTiger4 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger4", 32, 32, 238, 80 )
+cmdItemTiger5 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger5", 32, 32, 238, 138 )
+cmdItemTiger6 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger6", 32, 32, 238, 196 )
+cmdItemTiger7 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger7", 32, 32, 298, 80 )
+cmdItemTiger8 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger8", 32, 32, 298, 138 )
+cmdItemTiger9 = UI_CreateCompent( frmSpiritErnie, COMMAND_ONE_TYPE, "cmdItemTiger9", 32, 32, 298, 196 )
+btnStart = UI_CreateCompent( frmSpiritErnie, BUTTON_TYPE, "btnStart", 114, 32, 26, 246 )
+UI_LoadButtonImage( btnStart, "texture/ui/corsairs/caca_niqueis.png", 114, 32, 604, 0, FALSE )
+btnClose = UI_CreateCompent( frmSpiritErnie, BUTTON_TYPE, "btnClose", 14, 14, 576, 14 )
 UI_LoadButtonImage( btnClose, "texture/ui/ods/PublicC.tga", 14, 14, 116, 175, TRUE )
 UI_SetButtonModalResult( btnClose, BUTTON_CLOSE )
-
---创建提示
-labMoneyShow = UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labMoneyShow", 112, 14, 84, 42 )
-UI_SetCaption( labMoneyShow, "Note: Minimum try cost 5 Fairy Coins!")
-UI_SetTextColor( labMoneyShow, 4294941312 )
-UI_SetLabelExFont( labMoneyShow, DEFAULT_FONT, TRUE, COLOR_BLACK )
-
---创建提示
-labMoneyShow = UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labMoneyShow", 112, 14, 84, 60 )
-UI_SetCaption( labMoneyShow, "Note: Do not have than 1900000000G in your inventory!")
-UI_SetTextColor( labMoneyShow, 4294941312 )
-UI_SetLabelExFont( labMoneyShow, DEFAULT_FONT, TRUE, COLOR_BLACK )
-
---创建下注label1
-labSetmoney1= UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labSetmoney1", 112, 14, 100, 85 )
-UI_SetCaption( labSetmoney1, "Bet")
-UI_SetTextColor( labSetmoney1, 4293976766 )
-UI_SetLabelExFont( labSetmoney1, DEFAULT_FONT, TRUE, COLOR_BLACK )
-
---设置压注按钮1
-chkSetmoney1 = UI_CreateCompent( frmSpiritErnie, CHECK_TYPE, "chkSetmoney1", 10, 10, 130, 85 )
-UI_LoadImage( chkSetmoney1, "texture/ui/QQ2.tga", UNCHECKED, 10, 10, 40, 231 )
-UI_LoadImage( chkSetmoney1, "texture/ui/QQ2.tga", CHECKED, 10, 10, 52, 231 )
-UI_SetHint( chkSetmoney1, "Bet" )
-
---设置下注显示label
-labUsemoney1= UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labUsemoney1", 112, 14, 78, 106 )
-UI_SetCaption( labUsemoney1, "")
-UI_SetTextColor( labUsemoney1, 4293976766 )
-UI_SetLabelExFont( labUsemoney1, DEFAULT_FONT, TRUE, COLOR_BLACK )
-
---创建下注label2
-labSetmoney2= UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labSetmoney2", 112, 14, 100, 142 )
-UI_SetCaption( labSetmoney2, "Bet")
-UI_SetTextColor( labSetmoney2, 4293976766 )
-UI_SetLabelExFont( labSetmoney2, DEFAULT_FONT, TRUE, COLOR_BLACK )
-
---设置压注按钮2
-chkSetmoney2 = UI_CreateCompent( frmSpiritErnie, CHECK_TYPE, "chkSetmoney2", 10, 10, 130, 142 )
-UI_LoadImage( chkSetmoney2, "texture/ui/QQ2.tga", UNCHECKED, 10, 10, 40, 231 )
-UI_LoadImage( chkSetmoney2, "texture/ui/QQ2.tga", CHECKED, 10, 10, 52, 231 )
-UI_SetHint( chkSetmoney2, "Bet" )
---设置下注显示label
-
-labUsemoney2= UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labUsemoney2", 112, 14, 78, 163 )
-UI_SetCaption( labUsemoney2, "")
-UI_SetTextColor( labUsemoney2, 4293976766 )
-UI_SetLabelExFont( labUsemoney2, DEFAULT_FONT, TRUE, COLOR_BLACK )
-
---创建下注label3
-labSetmoney3 = UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labSetmoney3", 112, 14, 100, 198 )
-UI_SetCaption( labSetmoney3, "Bet")
-UI_SetTextColor( labSetmoney3, 4293976766 )
-UI_SetLabelExFont( labSetmoney3, DEFAULT_FONT, TRUE, COLOR_BLACK )
-
---设置压注按钮3
-chkSetmoney3 = UI_CreateCompent( frmSpiritErnie, CHECK_TYPE, "chkSetmoney3", 10, 10, 130, 198 )
-UI_LoadImage( chkSetmoney3, "texture/ui/QQ2.tga", UNCHECKED, 10, 10, 40, 231 )
-UI_LoadImage( chkSetmoney3, "texture/ui/QQ2.tga", CHECKED, 10, 10, 52, 231 )
-UI_SetHint( chkSetmoney3, "Bet" )
---设置下注显示label
-
-labUsemoney3= UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labUsemoney3", 112, 14, 78, 219 )
-UI_SetCaption( labUsemoney3, "")
-UI_SetTextColor( labUsemoney3, 4293976766 )
-UI_SetLabelExFont( labUsemoney3, DEFAULT_FONT, TRUE, COLOR_BLACK )
-
---创建停止按钮
-btnStop1 = UI_CreateCompent( frmSpiritErnie, BUTTON_TYPE, "btnStop1", 48, 19, 175, 252 )
-UI_LoadButtonImage( btnStop1, "texture/ui/corsairs/diversos1.png", 48, 19, 610, 270, TRUE )
-
-labStop1 = UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labTryon", 400, 150, 187, 255 )
-UI_SetCaption( labStop1, "")
-UI_SetTextColor( labStop1, COLOR_BLACK )
-UI_SetLabelExFont( labStop1, DEFAULT_FONT, TRUE, COLOR_WHITE )
-
-btnStop2 = UI_CreateCompent( frmSpiritErnie, BUTTON_TYPE, "btnStop2", 48, 19, 234, 252 )
-UI_LoadButtonImage( btnStop2, "texture/ui/corsairs/diversos1.png", 48, 19, 610, 270, TRUE )
-
-labStop2 = UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labTryon", 400, 150, 246, 255 )
-UI_SetCaption( labStop2, "")
-UI_SetTextColor( labStop2, COLOR_BLACK )
-UI_SetLabelExFont( labStop2, DEFAULT_FONT, TRUE, COLOR_WHITE )
-
-btnStop3 = UI_CreateCompent( frmSpiritErnie, BUTTON_TYPE, "btnStop3", 48, 19, 292, 252 )
-UI_LoadButtonImage( btnStop3, "texture/ui/corsairs/diversos1.png", 48, 19, 610, 270, TRUE )
-
-labStop3 = UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labStop3", 400, 150, 304, 255 )
-UI_SetCaption( labStop3, "")
-UI_SetTextColor( labStop3, COLOR_BLACK )
-UI_SetLabelExFont( labStop3, DEFAULT_FONT, TRUE, COLOR_WHITE )
-
---创建最终显示label
-labLastshow1= UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labLastshow1", 112, 14, 40, 300 )
-UI_SetCaption( labLastshow1, "This is the first result explanation")
+chkSetmoney1 = UI_CreateCompent( frmSpiritErnie, CHECK_TYPE, "chkSetmoney1", 22, 22, 29, 85 )
+UI_LoadImage( chkSetmoney1, "texture/ui/corsairs/caca_niqueis.png", UNCHECKED, 22, 22, 784, 0 )
+UI_LoadImage( chkSetmoney1, "texture/ui/corsairs/caca_niqueis.png", CHECKED, 22, 22, 810, 0 )
+UI_SetHint( chkSetmoney1, "Bet 5 Fairy Coins on line 1" )
+btnStop1 = UI_CreateCompent( frmSpiritErnie, BUTTON_TYPE, "btnStop1", 52, 26, 168, 250 )
+UI_LoadButtonImage( btnStop1, "texture/ui/corsairs/caca_niqueis.png", 52, 26, 724, 0, FALSE )
+chkSetmoney2 = UI_CreateCompent( frmSpiritErnie, CHECK_TYPE, "chkSetmoney2", 22, 22, 29, 143 )
+UI_LoadImage( chkSetmoney2, "texture/ui/corsairs/caca_niqueis.png", UNCHECKED, 22, 22, 784, 0 )
+UI_LoadImage( chkSetmoney2, "texture/ui/corsairs/caca_niqueis.png", CHECKED, 22, 22, 810, 0 )
+UI_SetHint( chkSetmoney2, "Bet 5 Fairy Coins on line 2" )
+btnStop2 = UI_CreateCompent( frmSpiritErnie, BUTTON_TYPE, "btnStop2", 52, 26, 228, 250 )
+UI_LoadButtonImage( btnStop2, "texture/ui/corsairs/caca_niqueis.png", 52, 26, 724, 0, FALSE )
+chkSetmoney3 = UI_CreateCompent( frmSpiritErnie, CHECK_TYPE, "chkSetmoney3", 22, 22, 29, 201 )
+UI_LoadImage( chkSetmoney3, "texture/ui/corsairs/caca_niqueis.png", UNCHECKED, 22, 22, 784, 0 )
+UI_LoadImage( chkSetmoney3, "texture/ui/corsairs/caca_niqueis.png", CHECKED, 22, 22, 810, 0 )
+UI_SetHint( chkSetmoney3, "Bet 5 Fairy Coins on line 3" )
+btnStop3 = UI_CreateCompent( frmSpiritErnie, BUTTON_TYPE, "btnStop3", 52, 26, 288, 250 )
+UI_LoadButtonImage( btnStop3, "texture/ui/corsairs/caca_niqueis.png", 52, 26, 724, 0, FALSE )
+labLastshow1 = UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labLastshow1", 330, 14, 22, 314 )
+UI_SetCaption( labLastshow1, "Choose your lines and press START!" )
 UI_SetTextColor( labLastshow1, COLOR_BLACK )
 UI_SetLabelExFont( labLastshow1, DEFAULT_FONT, TRUE, COLOR_WHITE )
-
-labLastshow2= UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labLastshow2", 112, 14, 40, 320 )
-UI_SetCaption( labLastshow2, "This is the second line outcome explaination")
+labLastshow2 = UI_CreateCompent( frmSpiritErnie, LABELEX_TYPE, "labLastshow2", 330, 14, 22, 334 )
+UI_SetCaption( labLastshow2, "Stop the reels one by one. Good luck!" )
 UI_SetTextColor( labLastshow2, COLOR_BLACK )
 UI_SetLabelExFont( labLastshow2, DEFAULT_FONT, TRUE, COLOR_WHITE )
 
