@@ -158,6 +158,7 @@ Os portais abrem a cada {3 horas} (00:00, 03:00, 06:00...) e ficam abertos 1 hor
 * Cada {chefao} solta no chao um premio so seu, uma vez por semana em cada andar 10/20/30/40/50: gemas, ouro direto na bolsa, Fairy Box, Strengthening ou Hi-Amplifier, e {1%} de Refining Gem. So voce pega o seu por 10 minutos. O Mob Info do chefao mostra o premio.
 * {Top 3 da semana} (andar 10 ou mais): titulo por 7 dias, a partir de segunda. No empate vence a descida mais rapida, contando so quem comeca do andar 1: use {Dive from depth 1} na Morwen, a ancora continua guardada.
 * Conquistas no {Captain's Journal} (Alt+J) nos andares {10}, {25} e {50}, com titulos permanentes.
+* Sem grupo? {Find a crew} na Morwen poe o seu nome num quadro por 30 minutos e mostra quem procura tripulacao e pode descer com voce.
 * O grupo precisa ter no maximo {15 niveis} de diferenca entre o maior e o menor.
 ! Em grupo vem mais monstros, mas o grupo vai bem mais longe.
 
