@@ -232,6 +232,10 @@ Apparel are cosmetic outfits from the IMP Mall and the Apparel Chests.
 =stall|Stall and Market||
 * Open a {stall} to sell items. It keeps selling while you are offline.
 * The {Market} lists every stall with categories, favorites, average price and a fitting room.
+* {Buy orders} (Market): ask for any tradable item, set your price and get it when someone sells it to you, even while you are offline. No fee.
+* Your gold is held by the server; cancel at any time to get it back. Up to {5 orders}, open for {7 days}.
+* For gear, fairies and gems, choose the minimum sockets, forge or level. You get the exact piece that was sold.
+* To sell, open {Items I have}, then collect what you bought in {My orders}.
 
 =mall|IMP Mall||
 * The in-game shop for {IMPs}: apparel, wings, fairies, fruits and the Captain's Pass.
