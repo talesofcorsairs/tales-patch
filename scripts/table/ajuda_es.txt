@@ -177,6 +177,9 @@ Los Mini Bosses reaparecen cada {30 minutos} y sueltan buenos objetos y gemas. E
 
 =pvp|Chaos Argent y Sacred War||
 * {Chaos Argent}: 01:00, 07:00, 13:00 y 19:00. Nv 20+, solo, sin grupo. Necesita la {Medal of Valor} (Arena Administrator, Argent 2210, 2893, 50.000 de oro).
+* En {Chaos Argent}, el marcador bajo el minimapa muestra el tiempo, quien sigue vivo, tus bajas y el {top 5}.
+* Al terminar la ronda, el {top 3 en bajas} gana {300, 200 y 100 de reputacion} (minimo 3 bajas a 2 jugadores distintos). Llega aunque ya hayas salido.
+! No cuentan las bajas a tu propia cuenta o conexion, a jugadores con mas de 20 niveles menos, ni al mismo jugador antes de 2 minutos (maximo 5 veces por ronda).
 * {Sacred War}: cada 4 horas, desde las 03:00.
 
 =slots|Lucky Chance (tragamonedas)||

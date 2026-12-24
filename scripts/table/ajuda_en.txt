@@ -181,6 +181,9 @@ Mini Bosses respawn every {30 minutes} and drop good items and gems. Timers show
 
 =pvp|Chaos Argent and Sacred War||
 * {Chaos Argent}: 01:00, 07:00, 13:00 and 19:00. Lv 20+, solo, no party. Needs the {Medal of Valor} (Arena Administrator, Argent 2210, 2893, 50,000 gold).
+* At {Chaos Argent}, the board under the minimap shows the time left, who is alive, your kills and the {top 5}.
+* When the round ends, the {top 3 in kills} earn {300, 200 and 100 reputation} (at least 3 kills on 2 different players). It arrives even if you already left.
+! Kills on your own account or connection, on players more than 20 levels below you, or on the same player within 2 minutes do not count (5 times per round at most).
 * {Sacred War}: every 4 hours, from 03:00.
 
 =slots|Lucky Chance (slot machine)||

@@ -177,6 +177,9 @@ Os Mini Bosses voltam a cada {30 minutos} e derrubam bons itens e gemas. O Timer
 
 =pvp|Chaos Argent e Sacred War||
 * {Chaos Argent}: 01:00, 07:00, 13:00 e 19:00. Lv 20+, sozinho, sem grupo. Precisa da {Medal of Valor} (Arena Administrator, Argent 2210, 2893, 50.000 de ouro).
+* No {Chaos Argent}, o placar embaixo do minimapa mostra o tempo, quem esta vivo, seus abates e o {top 5}.
+* No fim da rodada, o {top 3 em abates} ganha {300, 200 e 100 de reputacao} (minimo de 3 abates em 2 jogadores diferentes). Chega mesmo se voce ja saiu.
+! Nao contam abates na sua propria conta ou conexao, em jogadores com mais de 20 niveis a menos, nem no mesmo jogador antes de 2 minutos (no maximo 5 vezes por rodada).
 * {Sacred War}: a cada 4 horas, a partir das 03:00.
 
 =slots|Lucky Chance (caca-niqueis)||
