@@ -21,7 +21,7 @@ Que hacer en cada nivel:
 ! Los premios de los Nv 10, 20, 30 y 40 llegan a la Temp Bag (Alt+D).
 
 =controls|Controles||
-* {Clic izquierdo}: caminar, atacar y hablar con los NPC.
+* {Clic izquierdo}: caminar, atacar y hablar con los NPC. En sus ventanas, un lugar en azul o {Find} te lleva hasta alli.
 * {Clic derecho} en un objeto: usarlo. {Shift + clic derecho}: mostrar el objeto en el chat.
 * {Ctrl+A}: recoger todo lo que cayo cerca.
 * {Insert}: sentarse para recuperar HP y SP mas rapido.

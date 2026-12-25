@@ -2,78 +2,18 @@
 -- 定义NPC对话 npc chat window , teleporter chat window and etc
 -----------------------------------------------------------------------	
 --- 创建NPC对话表单
-frmNPCchat = UI_CreateForm( "frmNPCchat", FALSE, 320, 285, 240, 70, TRUE, FALSE )
-UI_ShowForm( frmNPCchat, TRUE )
+-- Tales of Corsairs: conversa com o NPC nova (skin_missoes.py e UIMisLogForm.cpp, DialogoAbrir)
+-- sem os controles antigos: "imgBakLeft" "labTitle" "btnClose" "labNPCCity" "labNPCName" "memCtrl" "btnNo"
+frmNPCchat = UI_CreateForm( "frmNPCchat", FALSE, 440, 470, 203, 109, TRUE, FALSE )
+UI_ShowForm( frmNPCchat, FALSE )
 UI_AddFormToTemplete( frmNPCchat, FORM_MAIN )
-UI_SetFormStyle( frmNPCchat, 2 )---左右居中
+UI_FormSetIsEscClose( frmNPCchat, TRUE )
 UI_SetIsDrag( frmNPCchat, TRUE )
-
--- 加载背景图片
-imgBakLeft = UI_CreateCompent( frmNPCchat, IMAGE_TYPE, "imgBakLeft", 320, 285, 0, 0 )
-UI_LoadImage( imgBakLeft, "texture/ui/ods/NPC1.tga", NORMAL, 320, 285, 0, 0 )
-
---imgBakRight = UI_CreateCompent( frmNPCchat, IMAGE_TYPE, "imgBakRight", 64, 256, 256, 0 )
---UI_LoadImage( imgBakRight, "texture/ui/NPC2.tga", NORMAL, 64, 256, 0, 0 )
-
---imgBakLeftD = UI_CreateCompent( frmNPCchat, IMAGE_TYPE, "imgBakLeftD", 256, 29, 0, 256 )
---UI_LoadImage( imgBakLeftD, "texture/ui/NPC3.tga", NORMAL, 256, 29, 0, 0 )
-
---imgBakRightD = UI_CreateCompent( frmNPCchat, IMAGE_TYPE, "imgBakRightD", 64, 29, 256, 256 )
---UI_LoadImage( imgBakRightD, "texture/ui/NPC2.tga", NORMAL, 64, 29, 64, 0 )
-
--- 加载界面title
-labTitle = UI_CreateCompent( frmNPCchat, LABELEX_TYPE, "labTitle", 400, 150, 10, 4 )
-UI_SetCaption( labTitle, "Dialogue")
-UI_SetTextColor( labTitle, COLOR_YELLOW )
-UI_SetLabelExFont( labTitle, DEFAULT_FONT, TRUE, COLOR_BLACK )
-
---创建关闭按钮
-btnClose = UI_CreateCompent( frmNPCchat, BUTTON_TYPE, "btnClose", 14, 14, 299, 3 )
-UI_LoadButtonImage( btnClose, "texture/ui/ods/PublicC.tga", 14, 14, 116, 175, TRUE )
-
---创建NPC所在城市
-labNPCCity = UI_CreateCompent( frmNPCchat, LABELEX_TYPE, "labNPCCity", 34, 11, 53, 29 )
-UI_SetCaption( labNPCCity, "" )
-UI_SetTextColor( labNPCCity, COLOR_WHITE )
-UI_SetLabelExFont( labNPCCity, DEFAULT_FONT, TRUE, COLOR_BLACK )
-
---创建NPC名称描述
-labNPCName = UI_CreateCompent( frmNPCchat, LABELEX_TYPE, "labNPCName", 155, 11, 53, 44 )
-UI_SetCaption( labNPCName, "" )
-UI_SetTextColor( labNPCName, COLOR_WHITE )
-UI_SetLabelExFont( labNPCName, DEFAULT_FONT, TRUE, COLOR_BLACK )
-
---加载聊天对话
-memCtrl = UI_CreateCompent( frmNPCchat, MEMO_TYPE, "memCtrl", 292, 205, 16, 46 )
-UI_SetTextColor( memCtrl, COLOR_BLACK )
-UI_SetCaption( memCtrl, "" ) 
-UI_SetMemoMaxNumPerRow(memCtrl, 42 )
-UI_SetMemoPageShowNum(memCtrl, 8 )
-UI_SetMemoRowHeight( memCtrl , 22 )
-
---获得滚动条
-scrollid = UI_GetScroll( memCtrl )
-UI_SetSize( scrollid, 11, 1 )
-UI_LoadImage( scrollid, "texture/ui/ods/PublicC.tga", COMPENT_BACK, 11, 1, 194, 13 )
-
---加载向上按钮
-id = UI_GetScrollObj( scrollid, SCROLL_UP )
-UI_LoadButtonImage( id, "texture/ui/ods/PublicC.tga", 11, 9, 166, 0, TRUE )
-UI_SetSize( id, 11, 9 )
-
---加载滚动条
-id = UI_GetScrollObj( scrollid, SCROLL_SCROLL )
-UI_LoadImage( id, "texture/ui/ods/PublicC.tga", COMPENT_BACK, 10, 44, 166, 9 )
-UI_SetSize( id, 10, 44 )
-
---加载向下按钮
-id = UI_GetScrollObj( scrollid, SCROLL_DOWN )
-UI_LoadButtonImage( id, "texture/ui/ods/PublicC.tga", 11, 9, 166, 0, TRUE )
-UI_SetSize( id, 11, 9 )
-
---加载取消按钮
-btnNo = UI_CreateCompent( frmNPCchat, BUTTON_TYPE, "btnNo", 36, 16, 142, 260 )
-UI_LoadButtonImage( btnNo, "texture/ui/ods/sysbtn.tga", 36, 16, 300, 96, TRUE )
+-- painel, fala e opcoes (desenhados pelo Game.exe; a altura muda com o conteudo)
+UI_CreateCompent( frmNPCchat, UI3D_COMPENT_TYPE, "d3dDialogo", 428, 428, 6, 36 )
+btnDialogoFechar = UI_CreateCompent( frmNPCchat, BUTTON_TYPE, "btnDialogoFechar", 14, 14, 415, 12 )
+UI_LoadButtonImage( btnDialogoFechar, "texture/ui/ods/PublicC.tga", 14, 14, 116, 175, TRUE )
+UI_SetButtonModalResult( btnDialogoFechar, BUTTON_CLOSE )
 
 -----------------------------------------------------------------------
 -- 定义NPC交易 NPC item trade window weapons armor grocery
@@ -289,99 +229,19 @@ UI_CreateCompent( frmNPCstorage, UI3D_COMPENT_TYPE, "d3dBanco", 2, 2, 0, 0 )
 -- 定义NPC任务对话
 -----------------------------------------------------------------------
 -- 创建任务对话表单
-frmNPCMission = UI_CreateForm( "frmNPCMission", FALSE, 235, 394, 235, 150, TRUE, FALSE )
---UI_FormSetHotKey( frmNPCMission, ALT_KEY, HOTKEY_V ) 
+-- Tales of Corsairs: missao do NPC nova (skin_missoes.py e UIMisLogForm.cpp, NpcAbrir)
+-- sem os controles antigos: "imgBakTop" "imgBakDown" "labTitle" "btnClose" "labNPCCity" "labNPCName" "memMission" "btnYes" "btnComplete" "btnNo" "labYes" "labComplete" "labNo"
+frmNPCMission = UI_CreateForm( "frmNPCMission", FALSE, 440, 470, 203, 109, TRUE, FALSE )
 UI_ShowForm( frmNPCMission, FALSE )
 UI_AddFormToTemplete( frmNPCMission, FORM_MAIN )
+UI_FormSetIsEscClose( frmNPCMission, TRUE )
 UI_SetIsDrag( frmNPCMission, TRUE )
---UI_SetFormStyle( frmNPCMission, 0 )
---UI_SetAlpha( frmNPCMission, 200 )
-
--- 加载背景图片
-imgBakTop = UI_CreateCompent( frmNPCMission, IMAGE_TYPE, "imgBakTop", 235, 256, 0, 0 )
-UI_LoadImage( imgBakTop, "texture/ui/corsairs/npc_janelas.png", NORMAL, 235, 256, 420, 450 )
-imgBakDown = UI_CreateCompent( frmNPCMission, IMAGE_TYPE, "imgBakDown", 235, 138, 0, 256 )
-UI_LoadImage( imgBakDown, "texture/ui/corsairs/npc_janelas.png", NORMAL, 235, 138, 420, 706 )
-
--- 加载界面title
-labTitle = UI_CreateCompent( frmNPCMission, LABELEX_TYPE, "labTitle", 400, 150, 10, 4 )
-UI_SetCaption( labTitle, "")
-UI_SetTextColor( labTitle, COLOR_BLACK )
-UI_SetLabelExFont( labTitle, DEFAULT_FONT, TRUE, COLOR_WHITE )
-
---创建关闭按钮
-btnClose = UI_CreateCompent( frmNPCMission, BUTTON_TYPE, "btnClose", 14, 14, 214, 7 )
-UI_LoadButtonImage( btnClose, "texture/ui/ods/PublicC.tga", 14, 14, 116, 175, TRUE )
-
---创建NPC所在城市
-labNPCCity = UI_CreateCompent( frmNPCMission, LABELEX_TYPE, "labNPCCity", 180, 11, 48, 31 )
-UI_SetCaption( labNPCCity, "" )
-UI_SetTextColor( labNPCCity, 4294366590 )
-UI_SetLabelExFont( labNPCCity, DEFAULT_FONT, TRUE, COLOR_BLACK )
-
---创建NPC名称描述
-labNPCName = UI_CreateCompent( frmNPCMission, LABELEX_TYPE, "labNPCName", 180, 11, 48, 45 )
-UI_SetCaption( labNPCName, "" )
-UI_SetTextColor( labNPCName, 4293976766 )
-UI_SetLabelExFont( labNPCName, DEFAULT_FONT, TRUE, COLOR_BLACK )
-
---加载聊天对话
-memMission = UI_CreateCompent( frmNPCMission, MEMOEX_TYPE, "memMission", 210, 294, 14, 66 )
-UI_SetTextColor( memMission, COLOR_BLACK )
-UI_SetCaption( memMission, "" ) 
-UI_SetMemoMaxNumPerRow(memMission, 30 )
-UI_SetMemoPageShowNum(memMission, 17 )
-UI_SetMemoRowHeight( memMission, 16 )
-
---获得滚动条
-scrollid = UI_GetScroll( memMission )
-UI_SetSize( scrollid, 11, 1 )
-UI_LoadImage( scrollid, "texture/ui/PublicC.tga", COMPENT_BACK, 11, 1, 194, 13 )
-
---加载向上按钮
-id = UI_GetScrollObj( scrollid, SCROLL_UP )
-UI_LoadButtonImage( id, "texture/ui/PublicC.tga", 11, 9, 166, 0, TRUE )
-UI_SetSize( id, 11, 9 )
-
---加载滚动条
-id = UI_GetScrollObj( scrollid, SCROLL_SCROLL )
-UI_LoadImage( id, "texture/ui/PublicC.tga", COMPENT_BACK, 11, 43, 166, 10 )
-UI_SetSize( id, 11, 43 )
-
---加载向下按钮
-id = UI_GetScrollObj( scrollid, SCROLL_DOWN )
-UI_LoadButtonImage( id, "texture/ui/PublicC.tga", 11, 9, 166, 0, TRUE )
-UI_SetSize( id, 11, 9 )
-
---加载接受按钮
-btnYes = UI_CreateCompent( frmNPCMission, BUTTON_TYPE, "btnYes", 41, 19, 91, 370 )
-UI_LoadButtonImage( btnYes, "texture/ui/SystemBotton3.tga", 41, 19, 0, 0, TRUE )
-
---加载完成按钮
-btnComplete = UI_CreateCompent( frmNPCMission, BUTTON_TYPE, "btnComplete", 41, 19, 91, 370 )
-UI_LoadButtonImage( btnComplete, "texture/ui/SystemBotton3.tga", 41, 19, 0, 76, TRUE )
-
---加载关闭按钮
-btnNo = UI_CreateCompent( frmNPCMission, BUTTON_TYPE, "btnNo", 41, 19, 139, 370 )
-UI_LoadButtonImage( btnNo, "texture/ui/corsairs/npc_janelas.png", 41, 19, 660, 458, TRUE )
-
---加载接受按钮
-labYes = UI_CreateCompent( frmNPCMission, LABELEX_TYPE, "labYes", 42, 10, 29, 409 )
-UI_SetCaption( labYes, "" )
-UI_SetTextColor( labYes, COLOR_WHITE )
-UI_SetLabelExFont( labYes, DEFAULT_FONT, TRUE, COLOR_BLACK )
-
---加载完成按钮
-labComplete = UI_CreateCompent( frmNPCMission, LABELEX_TYPE, "labComplete", 42, 10, 29, 409 )
-UI_SetCaption( labComplete, "" )
-UI_SetTextColor( labComplete, COLOR_WHITE )
-UI_SetLabelExFont( labComplete, DEFAULT_FONT, TRUE, COLOR_BLACK )
-
---加载关闭按钮
-labNo = UI_CreateCompent( frmNPCMission, LABELEX_TYPE, "labNo", 42, 10, 180, 409 )
-UI_SetCaption( labNo, "" )
-UI_SetTextColor( labNo, COLOR_WHITE )
-UI_SetLabelExFont( labNo, DEFAULT_FONT, TRUE, COLOR_BLACK )
+imgMisNpcFundo = UI_CreateCompent( frmNPCMission, IMAGE_TYPE, "imgMisNpcFundo", 440, 470, 0, 0 )
+UI_LoadImage( imgMisNpcFundo, "texture/ui/corsairs/missao_npc.png", NORMAL, 440, 470, 0, 0 )
+UI_CreateCompent( frmNPCMission, UI3D_COMPENT_TYPE, "d3dMissaoNpc", 428, 428, 6, 36 )
+btnMisNpcFechar = UI_CreateCompent( frmNPCMission, BUTTON_TYPE, "btnMisNpcFechar", 14, 14, 415, 12 )
+UI_LoadButtonImage( btnMisNpcFechar, "texture/ui/ods/PublicC.tga", 14, 14, 116, 175, TRUE )
+UI_SetButtonModalResult( btnMisNpcFechar, BUTTON_CLOSE )
 
 
 -----------------------------------------------------------------------

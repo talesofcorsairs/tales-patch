@@ -89,6 +89,10 @@ texture/ui/corsairs/missoes.wsd
 texture/ui/corsairs/missoes_monstros.png
 texture/ui/corsairs/missoes_monstros.wsd
 texture/ui/corsairs/missoes_monstros.txt
+texture/ui/corsairs/missao_npc.png
+texture/ui/corsairs/missao_npc.wsd
+texture/ui/corsairs/dialogo_npc.png
+texture/ui/corsairs/dialogo_npc.wsd
 scripts/lua/forms/minimap.bin
 scripts/lua/forms/minimap.clu
 texture/ui/corsairs/minimapa.png

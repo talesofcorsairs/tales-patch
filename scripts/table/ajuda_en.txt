@@ -25,7 +25,7 @@ What to do at each level:
 ! Level rewards at Lv 10, 20, 30 and 40 arrive in the Temp Bag (Alt+D).
 
 =controls|Controls||
-* {Left click}: walk, attack and talk to NPCs.
+* {Left click}: walk, attack and talk to NPCs. In the NPC windows, click a blue place or {Find} to walk there.
 * {Right click} on an item: use it. {Shift + right click}: show the item in the chat.
 * {Ctrl+A}: pick up everything that dropped near you.
 * {Insert}: sit down to recover HP and SP faster.
