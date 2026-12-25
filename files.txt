@@ -1326,6 +1326,8 @@ texture/ui/corsairs/novidades.wsd
 texture/ui/ods/frmfast12n.png
 texture/ui/ods/frmfast12n.wsd
 scripts/table/rotas.bin
+scripts/table/rotas_grandes.bin
+scripts/table/missoes_itens.txt
 scripts/txt/HelpInfo.tx
 scripts/table/ajuda_en.txt
 scripts/table/ajuda_es.txt

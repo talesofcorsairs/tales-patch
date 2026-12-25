@@ -33,6 +33,8 @@ Que hacer en cada nivel:
 * {Alt+S}: habilidades
 * {Alt+A}: atributos del personaje
 * {Alt+Q}: Quest Log. Progreso de cada mision, premios y {Find} / {Go there}, que te llevan al monstruo o al lugar.
+* Cada objetivo muestra {donde encontrarlo}: monstruo, nivel, probabilidad de drop y coordenadas. Haz clic en las azules para ir.
+* Los {pines dorados} del Mapa Mundi (Alt+W) y del minimapa marcan tus objetivos. {Map} en el Quest Log abre el lugar.
 ! Si el lugar esta en otro mapa, la ventana te dice cual. Algunas misiones de historia no se pueden abandonar.
 * {Alt+W}: Mapa Mundi
 * {Alt+R}: Radar

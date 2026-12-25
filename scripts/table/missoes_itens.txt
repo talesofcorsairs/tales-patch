@@ -1,0 +1,2615 @@
+M	garner	Ascaron
+M	puzzleworld	Demonic World
+M	puzzleworld2	Demonic World 2
+M	winterland	Winter Island
+M	mjing1	1st Aurora Area
+M	mjing2	2nd Aurora Area
+M	mjing3	1st Dark Area
+M	mjing4	2nd Dark Area
+M	darkblue	Deep Blue
+M	abandonedcity	Forsaken City
+M	darkswamp	Dark Swamp
+M	magicsea	Magical Ocean
+M	jialebi	Pirate Hideout
+M	eastgoaf	Eastern Goaf
+M	hell2	Drown
+M	hell5	Abaddon Eternal
+F	31	D	15	Armored Crab
+P	31	garner	1773	2517	15	0
+P	31	garner	1734	3128	5	0
+P	31	garner	1721	3049	4	0
+P	31	garner	825	3053	4	0
+P	31	garner	263	2383	3	0
+P	31	garner	269	2713	3	0
+P	31	garner	533	3067	3	0
+P	31	garner	526	3015	2	0
+F	32	D	13	Sharp Beak
+P	32	darkblue	848	518	42	0
+P	32	darkblue	1015	760	21	0
+P	32	darkblue	947	872	21	0
+F	34	D	15	Horned Penguin
+P	34	darkblue	885	333	37	0
+F	37	D	46	Pumpkin Knight
+P	37	garner	622	2864	50	0
+P	37	eastgoaf	431	79	37	0
+P	37	eastgoaf	256	79	9	0
+F	38	D	55	Tribal Shaman
+P	38	garner	625	1289	57	0
+F	39	D	8	Sea Snail
+P	39	garner	1989	2838	8	0
+P	39	garner	1972	2982	4	0
+P	39	garner	1707	2967	4	0
+P	39	garner	961	3169	3	0
+P	39	garner	1987	2920	2	0
+P	39	garner	1872	2999	2	0
+P	39	garner	1731	3051	2	0
+P	39	garner	1737	3153	2	0
+F	41	D	53	Iron Mummy
+P	41	garner	556	1557	39	0
+F	42	D	54	Steel Mummy
+P	42	garner	440	1440	39	0
+F	43	D	14	Killer Cactus
+P	43	magicsea	884	3156	52	0
+P	43	magicsea	1473	3310	17	0
+P	43	magicsea	1420	2968	14	0
+P	43	magicsea	1231	3132	10	0
+F	44	D	30	Blackarrow Squid
+P	44	magicsea	2680	3126	86	1
+F	45	D	22	Sand Bandit
+P	45	magicsea	1087	3128	42	0
+P	45	magicsea	1339	3300	37	0
+P	45	magicsea	1171	3026	5	0
+F	46	D	16	Snowy Bat
+P	46	darkblue	743	358	42	0
+P	46	darkblue	873	463	28	0
+P	46	darkblue	1060	651	17	0
+F	48	D	6	Humpy Camel
+P	48	magicsea	1033	3412	32	0
+P	48	magicsea	892	3373	31	0
+P	48	magicsea	687	3093	17	0
+F	49	D	25	Sand Raider
+P	49	magicsea	1231	3107	37	0
+P	49	magicsea	1027	3010	35	0
+F	51	D	11	Naiad
+P	51	darkblue	1079	520	52	0
+P	51	darkblue	861	760	21	0
+F	52	D	59	Cursed Corpse
+P	52	garner	360	1440	20	0
+F	53	D	30	Water Dancer
+P	53	magicsea	2680	3126	86	1
+F	54	D	40	Azure Siren
+P	54	garner	3171	270	52	1
+P	54	magicsea	3068	2116	230	1
+F	55	D	64	Chimera
+P	55	garner	662	2461	26	0
+F	58	D	37	Ruby Dolphin
+P	58	garner	1300	3253	102	0
+P	58	darkblue	3446	1142	150	1
+P	58	darkblue	1495	1000	59	1
+F	59	D	35	Mermaid
+P	59	garner	1350	2200	42	1
+F	60	D	27	Skeleton Fish
+P	60	garner	3661	981	115	1
+P	60	garner	3930	3150	42	1
+P	60	darkblue	856	3355	150	0
+P	60	darkblue	791	983	50	0
+P	60	magicsea	3923	1994	120	1
+P	60	magicsea	634	1908	110	1
+P	60	magicsea	860	3769	55	1
+P	60	magicsea	155	3429	40	1
+F	62	D	10	Hopping Lizard
+P	62	magicsea	1033	3280	25	0
+P	62	magicsea	893	3273	24	0
+P	62	magicsea	884	3028	16	0
+F	64	D	30	Mad Boar
+P	64	garner	910	2971	45	0
+F	65	D	70	Terra Artificer
+P	65	magicsea	1382	3135	8	0
+F	66	D	60	Terra Soldier Leader
+P	66	garner	546	2726	48	0
+F	67	D	65	Terra Captain
+P	67	garner	373	2590	48	0
+F	68	D	70	Terra Elder
+P	68	magicsea	1382	3135	8	0
+F	69	D	3	Little Squirt
+P	69	garner	2292	2564	4	0
+P	69	garner	2066	2812	4	0
+P	69	garner	2114	2805	3	0
+P	69	garner	1521	3236	3	0
+P	69	garner	1280	3232	3	0
+P	69	garner	1661	3223	3	0
+P	69	garner	1223	3212	3	0
+P	69	garner	1059	3203	3	0
+F	70	D	5	Little Squidy
+P	70	garner	2275	2502	5	0
+P	70	garner	1991	2800	4	0
+P	70	garner	1712	2981	4	0
+P	70	garner	1932	2983	3	0
+P	70	garner	1442	3223	3	0
+P	70	garner	515	2953	3	0
+P	70	garner	2297	2547	2	0
+P	70	garner	1724	3105	2	0
+F	71	D	2	Sleepy Snail
+P	71	garner	2220	2638	21	0
+P	71	garner	2131	2730	21	0
+P	71	garner	2220	2564	18	0
+P	71	garner	2088	2602	7	0
+P	71	garner	1767	2873	5	0
+P	71	darkblue	2898	2911	3	0
+P	71	darkblue	3294	2445	2	0
+P	71	darkblue	3372	2493	2	0
+P	71	darkblue	3285	2557	2	0
+P	71	darkblue	3189	2571	2	0
+P	71	darkblue	3150	2513	2	0
+P	71	darkblue	3198	2435	1	0
+P	71	darkblue	3693	2810	1	0
+F	74	D	75	Icy Dragon
+P	74	garner	3479	724	1	0
+F	75	D	1	Mystic Shrub
+P	75	garner	2220	2602	14	0
+P	75	garner	2118	2638	14	0
+P	75	garner	2090	2730	14	0
+P	75	garner	2088	2602	7	0
+P	75	garner	1900	2873	5	0
+P	75	garner	1767	2873	4	0
+P	75	darkblue	3189	2571	3	0
+P	75	darkblue	3294	2445	2	0
+P	75	darkblue	3372	2493	2	0
+P	75	darkblue	3150	2513	2	0
+P	75	darkblue	3693	2810	2	0
+P	75	darkblue	2898	2911	2	0
+P	75	darkblue	3198	2435	1	0
+P	75	darkblue	3285	2557	1	0
+P	75	eastgoaf	256	79	18	0
+P	75	eastgoaf	78	77	3	0
+P	75	eastgoaf	431	79	3	0
+F	76	D	27	Rookie Boxeroo
+P	76	garner	1117	2924	63	0
+P	76	garner	1498	2688	9	0
+F	78	D	45	Crimson Siren
+P	78	garner	1866	309	55	1
+P	78	magicsea	3068	2116	230	1
+F	79	D	26	Fallen Naiad
+P	79	darkblue	891	750	20	0
+F	80	D	34	Berserk Boxeroo
+P	80	garner	1161	2639	28	0
+F	82	D	31	Vampire Bat
+P	82	garner	1793	2640	5	0
+P	82	garner	1785	2708	4	0
+P	82	garner	1901	2643	4	0
+P	82	garner	1906	2696	4	0
+P	82	garner	1905	2755	4	0
+P	82	garner	1794	2758	3	0
+P	82	garner	1848	2655	2	0
+P	82	garner	1850	2751	2	0
+P	82	eastgoaf	78	77	18	0
+P	82	eastgoaf	256	79	9	0
+P	82	eastgoaf	431	79	9	0
+F	83	D	10	Sailor Penguin
+P	83	darkblue	994	365	50	0
+P	83	darkblue	1108	622	35	0
+F	85	D	26	Stramonium
+P	85	garner	1414	2896	31	0
+P	85	garner	707	2657	10	0
+F	86	D	42	Needle of Stramonium
+P	86	garner	819	2439	55	0
+P	86	garner	826	2150	17	0
+P	86	garner	556	1511	15	0
+P	86	garner	395	1651	15	0
+P	86	garner	669	1721	12	0
+P	86	garner	631	2175	12	0
+P	86	garner	838	1923	12	0
+P	86	garner	919	1581	10	0
+F	88	D	35	Miner Mole
+P	88	garner	1682	2658	7	0
+P	88	garner	1675	2712	7	0
+P	88	garner	1782	2700	6	0
+P	88	garner	1807	2654	5	0
+P	88	garner	1724	2727	4	0
+P	88	garner	1905	2757	4	0
+P	88	garner	1897	2678	3	0
+P	88	garner	1861	2642	2	0
+P	88	eastgoaf	256	79	18	0
+P	88	eastgoaf	78	77	9	0
+P	88	eastgoaf	431	79	9	0
+F	89	D	100	Mermaid Queen
+P	89	magicsea	3068	2116	1	1
+F	91	D	32	Electric Sea Jelly
+P	91	garner	1747	3242	110	0
+P	91	garner	3108	3539	100	1
+P	91	garner	1759	1951	40	1
+P	91	magicsea	3487	904	132	1
+P	91	magicsea	2466	3485	81	1
+F	92	D	36	Tempest Sea Jelly
+P	92	garner	2281	1084	150	0
+P	92	garner	3050	1908	102	1
+P	92	garner	3108	3539	100	1
+P	92	garner	71	3604	50	1
+P	92	garner	1350	2200	42	1
+P	92	magicsea	634	1908	110	1
+P	92	magicsea	1615	3119	88	0
+P	92	magicsea	1498	2528	45	1
+F	93	D	25	Bandit
+P	93	garner	1042	3064	49	0
+P	93	eastgoaf	78	77	13	0
+F	94	D	20	Smuggler
+P	94	garner	1624	3017	66	0
+F	95	D	4	Cactus
+P	95	magicsea	1031	3556	28	0
+F	96	D	1	Melon
+P	96	magicsea	1031	3556	39	0
+P	96	magicsea	1202	3295	14	0
+P	96	magicsea	1184	3542	11	0
+P	96	magicsea	892	3333	10	0
+F	97	D	25	Seaweed
+P	97	garner	402	309	100	1
+P	97	garner	3330	2186	100	1
+P	97	garner	1293	3253	100	0
+P	97	garner	1092	1304	80	0
+P	97	garner	3439	3107	70	0
+P	97	garner	3769	500	55	1
+P	97	garner	1751	1951	50	1
+P	97	garner	2347	2836	50	0
+P	97	darkblue	2283	3726	90	1
+P	97	darkblue	2591	2335	90	1
+P	97	darkblue	3311	2234	70	1
+P	97	darkblue	791	983	50	0
+P	97	darkblue	1812	1108	40	1
+P	97	magicsea	1757	3736	100	0
+P	97	magicsea	2026	634	90	1
+P	97	magicsea	2015	2728	60	1
+P	97	magicsea	860	3769	55	1
+P	97	magicsea	555	3106	53	0
+P	97	magicsea	530	3770	42	1
+P	97	magicsea	3052	2576	40	1
+P	97	magicsea	155	3429	40	1
+F	98	D	31	Yeti
+P	98	darkblue	1495	667	45	0
+P	98	darkblue	897	924	24	0
+P	98	darkblue	1588	566	14	0
+F	99	D	40	Behemoth
+P	99	eastgoaf	78	77	1	0
+P	99	eastgoaf	134	137	1	0
+F	100	D	11	Wolf Cub
+P	100	magicsea	687	3093	59	0
+P	100	magicsea	1517	3055	17	0
+P	100	magicsea	1334	3438	9	0
+F	101	D	20	Starving Wolf
+P	101	magicsea	718	2938	42	0
+F	102	D	26	Feral Wolf
+P	102	magicsea	1473	3295	51	0
+F	103	D	3	Forest Spirit
+P	103	garner	2059	2753	23	0
+P	103	garner	2220	2638	21	0
+P	103	garner	2131	2730	21	0
+P	103	garner	1589	2868	12	0
+P	103	garner	1902	2492	10	0
+P	103	garner	2057	2638	8	0
+P	103	garner	2088	2602	7	0
+P	103	garner	1973	2697	7	0
+F	104	D	9	Marsh Spirit
+P	104	garner	1900	2873	8	0
+P	104	garner	1973	2697	7	0
+F	105	D	100	Siren Queen
+P	105	magicsea	2002	1298	1	1
+F	106	D	28	Sand Bandit Leader - Garet
+P	106	magicsea	1171	3026	1	0
+F	107	D	48	Treant
+P	107	garner	828	1923	117	0
+P	107	garner	522	2132	95	0
+P	107	garner	683	2385	70	0
+P	107	garner	463	2656	58	0
+P	107	garner	442	2384	40	0
+P	107	garner	687	2941	40	0
+P	107	garner	826	2150	17	0
+P	107	garner	824	2396	17	0
+F	119	D	7	Grass Tortoise
+P	119	garner	2057	2564	28	0
+P	119	garner	1958	2472	14	0
+P	119	garner	1799	2563	9	0
+P	119	garner	2119	2564	8	0
+F	125	D	8	Cuddly Lamb
+P	125	garner	1968	2697	36	0
+P	125	garner	2057	2638	8	0
+P	125	garner	1900	2873	8	0
+F	126	D	14	Whacky Lamb
+P	126	garner	1762	2858	38	0
+P	126	garner	1968	2697	8	0
+F	127	D	35	Slowpoke Snail
+P	127	garner	1226	2742	31	0
+F	128	D	37	Stinging Beak
+P	128	garner	937	2684	24	0
+F	129	D	23	Sandy Shroom
+P	129	magicsea	1334	3438	42	0
+F	130	D	17	Snowy Shroom
+P	130	darkblue	952	550	52	0
+F	131	D	20	Sand Brigand
+P	131	magicsea	718	3288	56	0
+F	132	D	38	Ferocious Scorpion
+P	132	darkblue	2373	551	35	0
+P	132	darkblue	2776	501	20	0
+P	132	darkblue	2594	506	15	0
+P	132	darkblue	3042	578	15	0
+P	132	darkblue	2738	402	11	0
+P	132	darkblue	2587	870	10	0
+P	132	darkblue	2793	655	8	0
+P	132	darkblue	2471	507	7	0
+F	133	D	37	Snowy Tortoise
+P	133	darkblue	2165	462	15	0
+F	134	D	21	Sandy Tortoise
+P	134	magicsea	1197	3270	59	0
+F	135	D	28	Mature Grass Tortoise
+P	135	garner	1198	3116	31	0
+F	136	D	33	Grassland Wolf
+P	136	garner	1143	2705	42	0
+F	137	D	24	Snowy Wolf
+P	137	darkblue	965	775	38	0
+P	137	darkblue	2147	492	14	0
+P	137	darkblue	2266	539	10	0
+F	138	D	28	Snow Spirit
+P	138	darkblue	1060	805	15	0
+F	139	D	20	Barbaric Bee
+P	139	garner	1626	3138	56	0
+P	139	garner	1121	3096	21	0
+P	139	garner	1390	2862	11	0
+F	140	D	39	Thickskin Lizard
+P	140	garner	732	2697	28	0
+F	141	D	35	Battle Tortoise
+P	141	darkblue	2165	462	15	0
+F	142	D	22	Snowy Bear Cub
+P	142	darkblue	958	661	42	0
+P	142	darkblue	2147	492	14	0
+F	143	D	26	Armored Crab
+P	143	darkblue	994	857	28	0
+F	144	D	39	Snowy Tusk Boar
+P	144	darkblue	2776	501	20	0
+P	144	darkblue	2266	590	18	0
+P	144	darkblue	2594	506	15	0
+P	144	darkblue	3042	578	15	0
+P	144	darkblue	2738	402	11	0
+P	144	darkblue	2587	870	10	0
+P	144	darkblue	2793	655	8	0
+P	144	darkblue	2471	507	7	0
+F	145	D	30	Jack the Pirate's Sailor
+P	145	magicsea	1662	3785	7	0
+P	145	magicsea	2483	2509	6	0
+P	145	magicsea	2577	2505	6	0
+P	145	magicsea	2538	2551	5	0
+P	145	magicsea	2618	2457	5	0
+P	145	magicsea	2603	2394	5	0
+P	145	magicsea	2434	2404	4	0
+P	145	magicsea	1653	3736	4	0
+F	146	D	41	Jack the Pirate's Fighter
+P	146	magicsea	2501	2526	8	0
+P	146	magicsea	2589	2488	6	0
+P	146	magicsea	2520	2437	5	0
+P	146	magicsea	1645	3743	5	0
+P	146	magicsea	1659	3804	5	0
+P	146	magicsea	2449	2476	4	0
+P	146	magicsea	2548	2532	4	0
+P	146	magicsea	2623	2431	4	0
+F	184	D	6	Greedy Shroom
+P	184	garner	2220	2564	18	0
+P	184	garner	1589	2868	12	0
+P	184	garner	2119	2564	8	0
+F	185	D	4	Mystic Flower
+P	185	garner	2220	2602	14	0
+P	185	garner	2118	2638	14	0
+P	185	garner	2090	2730	14	0
+P	185	garner	1626	3138	14	0
+P	185	garner	1900	2873	5	0
+P	185	garner	1767	2873	4	0
+P	185	darkblue	3372	2493	5	0
+P	185	darkblue	3693	2810	3	0
+P	185	darkblue	3294	2445	2	0
+P	185	darkblue	3189	2571	2	0
+P	185	darkblue	3150	2513	2	0
+P	185	darkblue	3444	2996	2	0
+P	185	darkblue	2898	2911	2	0
+P	185	darkblue	3198	2435	1	0
+F	186	D	47	Sand Crab
+P	186	magicsea	1382	3135	10	0
+F	187	D	65	Baby Icy Dragon
+P	187	garner	3497	733	2	0
+F	188	D	3	Baby Scorpion
+P	188	magicsea	1184	3557	28	0
+F	189	D	17	Angelic Panda
+P	189	garner	1692	2578	42	0
+P	189	garner	1594	2868	42	0
+P	189	garner	910	2991	18	0
+P	189	garner	1335	2688	11	0
+P	189	garner	1390	2862	11	0
+P	189	garner	1410	3075	10	0
+F	193	D	28	Baby Squid
+P	193	darkblue	856	3355	150	0
+P	193	darkblue	3664	469	62	1
+P	193	darkblue	3446	1142	50	1
+P	193	darkblue	461	677	48	1
+P	193	magicsea	3923	1994	120	1
+P	193	magicsea	634	1908	110	1
+P	193	magicsea	3220	3488	100	1
+P	193	magicsea	3487	904	62	1
+P	193	magicsea	860	3769	55	1
+P	193	magicsea	530	3770	42	1
+F	194	D	43	Snowman
+P	194	darkblue	2594	455	44	0
+F	195	D	45	Cumbersome Yeti
+P	195	darkblue	2855	450	44	0
+F	196	D	55	Lizardman
+P	196	darkblue	2587	900	22	0
+F	197	D	60	Lizard Warrior
+P	197	garner	382	2726	48	0
+F	198	D	34	Blood Polliwog
+P	198	darkblue	214	1713	157	1
+P	198	darkblue	3446	1142	150	1
+P	198	darkblue	2263	2015	130	1
+P	198	darkblue	1812	1108	100	1
+P	198	darkblue	2283	3726	90	1
+P	198	darkblue	3634	3808	80	1
+F	199	D	39	Great Polliwog
+P	199	garner	570	750	70	1
+P	199	darkblue	214	1713	157	1
+P	199	darkblue	2263	2015	130	1
+P	199	darkblue	2092	1298	91	1
+F	200	D	29	Cavalier
+P	200	darkblue	3693	2810	2	0
+P	200	darkblue	3444	2996	2	0
+P	200	magicsea	1255	2973	42	0
+F	201	D	68	Shadow Hunter
+P	201	garner	450	2121	20	0
+F	202	D	68	Palace Guard
+P	202	garner	435	1690	25	0
+F	203	D	17	Phantom Tree
+P	203	magicsea	884	3028	63	0
+F	204	D	40	Rock Golem
+P	204	garner	682	2592	24	0
+F	205	D	62	Small Treant
+P	205	garner	522	2132	95	0
+P	205	garner	687	2941	50	0
+P	205	garner	463	2656	38	0
+P	205	garner	442	2384	30	0
+P	205	garner	683	2385	20	0
+P	205	garner	705	2121	20	0
+F	206	D	5	Mini Bee
+P	206	garner	2059	2753	23	0
+F	207	R	1	Pine Tree
+P	207	garner	1632	3115	8	0
+P	207	garner	1566	3012	6	0
+P	207	garner	1677	3119	5	0
+P	207	garner	1652	2980	5	0
+P	207	garner	1682	3164	4	0
+P	207	garner	1615	3056	3	0
+P	207	garner	1497	2948	2	0
+P	207	garner	1690	3022	2	0
+P	207	jialebi	512	938	5	0
+P	207	jialebi	463	1034	4	0
+P	207	jialebi	667	984	4	0
+P	207	jialebi	693	1031	4	0
+P	207	jialebi	491	988	3	0
+P	207	jialebi	416	1035	3	0
+P	207	jialebi	556	952	3	0
+P	207	jialebi	624	954	3	0
+F	208	R	1	Crystal Ore
+P	208	garner	1872	2624	12	0
+P	208	garner	1893	2740	9	0
+P	208	garner	1907	2691	6	0
+P	208	garner	1846	2709	6	0
+P	208	garner	1804	2757	5	0
+P	208	garner	1808	2654	4	0
+P	208	garner	1781	2701	3	0
+P	208	jialebi	647	963	2	0
+P	208	jialebi	506	926	2	0
+P	208	jialebi	602	942	1	0
+F	209	R	1	Crystal Ore
+P	209	jialebi	573	919	3	0
+P	209	jialebi	687	989	2	0
+P	209	jialebi	523	930	1	0
+F	210	D	27	Man-Eating Spider
+P	210	magicsea	1508	3138	32	0
+P	210	magicsea	1093	2948	25	0
+F	211	D	25	Bandit Leader - Adder
+P	211	garner	1052	3037	1	0
+F	213	D	9	Bubble Clam
+P	213	garner	2050	2510	6	0
+P	213	garner	2096	2517	5	0
+P	213	garner	1790	2979	5	0
+P	213	garner	2163	2515	4	0
+P	213	garner	1889	2998	4	0
+P	213	garner	2258	2510	3	0
+P	213	garner	1965	2999	1	0
+F	214	D	13	Oyster
+P	214	garner	1817	2472	14	0
+P	214	garner	1795	2987	2	0
+P	214	garner	1841	2984	2	0
+P	214	garner	1394	3239	2	0
+P	214	garner	1290	3229	1	0
+P	214	darkblue	944	415	46	0
+F	215	D	1	Orange Mystic Shrub
+P	215	darkblue	2776	3303	3	0
+P	215	darkblue	3022	2920	2	0
+P	215	darkblue	3003	2771	1	0
+P	215	darkblue	2873	3398	1	0
+P	215	darkblue	2238	3401	1	0
+F	216	D	1	Snowy Mystic Shrub
+P	216	winterland	947	170	10	0
+P	216	winterland	451	329	5	0
+P	216	winterland	500	408	5	0
+P	216	winterland	591	219	5	0
+P	216	winterland	1024	67	5	0
+P	216	winterland	1031	218	5	0
+P	216	winterland	1252	143	5	0
+P	216	winterland	970	498	5	0
+P	216	darkblue	994	371	35	0
+P	216	darkblue	1007	520	24	0
+P	216	darkblue	1296	300	21	0
+P	216	darkblue	1155	578	20	0
+P	216	darkblue	2776	501	20	0
+P	216	darkblue	2266	539	17	0
+P	216	darkblue	2594	506	15	0
+P	216	darkblue	3042	578	15	0
+F	217	D	1	Red Mystic Shrub
+P	217	darkblue	3453	3355	3	0
+F	218	D	1	Dry Mystic Shrub
+P	218	darkblue	2776	3303	5	0
+P	218	darkblue	3444	2996	2	0
+P	218	darkblue	2873	3398	2	0
+P	218	darkblue	2238	3401	2	0
+P	218	darkblue	3693	2810	1	0
+P	218	darkblue	3003	2771	1	0
+P	218	darkblue	3022	2920	1	0
+P	218	magicsea	868	2933	24	0
+P	218	magicsea	687	3093	19	0
+P	218	magicsea	884	3156	17	0
+P	218	magicsea	1026	3551	14	0
+P	218	magicsea	678	3308	14	0
+P	218	magicsea	1043	3357	14	0
+P	218	magicsea	1334	3315	14	0
+P	218	magicsea	1184	3542	14	0
+P	218	eastgoaf	78	77	3	0
+P	218	eastgoaf	256	79	3	0
+P	218	eastgoaf	431	79	3	0
+F	220	D	1	Purple Mystic Shrub
+P	220	darkblue	3453	3355	3	0
+F	222	D	4	Snowy Mystic Flower
+P	222	winterland	947	170	10	0
+P	222	winterland	451	329	5	0
+P	222	winterland	500	408	5	0
+P	222	winterland	591	219	5	0
+P	222	winterland	1024	67	5	0
+P	222	winterland	1031	218	5	0
+P	222	winterland	258	1350	5	0
+P	222	winterland	383	1510	5	0
+F	224	D	21	Owlie
+P	224	garner	1384	3069	42	0
+P	224	garner	1498	2688	11	0
+P	224	garner	1335	2688	11	0
+P	224	garner	1146	2639	11	0
+P	224	garner	707	2657	10	0
+F	225	D	32	White Owlie
+P	225	garner	1360	2683	20	0
+F	227	D	16	Sentry Crab
+P	227	garner	1783	2507	11	0
+F	228	D	19	Snowy Snail
+P	228	darkblue	657	332	56	0
+P	228	darkblue	908	651	17	0
+F	229	D	15	Great King Clam
+P	229	garner	2048	2514	1	0
+F	232	D	15	Sailor Squirt
+P	232	darkblue	738	426	22	0
+P	232	darkblue	772	293	21	0
+P	232	darkblue	1485	620	17	0
+P	232	darkblue	1847	530	10	0
+F	233	D	16	Sailor Squidy
+P	233	darkblue	657	411	22	0
+P	233	darkblue	772	293	21	0
+P	233	darkblue	1485	620	17	0
+P	233	darkblue	1847	530	10	0
+F	234	D	2	Snow Squirt
+P	234	darkblue	1465	402	35	0
+P	234	darkblue	692	357	21	0
+P	234	darkblue	843	493	17	0
+P	234	darkblue	1155	578	17	0
+P	234	darkblue	1212	578	14	0
+P	234	darkblue	1179	436	12	0
+F	235	D	4	Snow Squidy
+P	235	darkblue	1465	402	31	0
+P	235	darkblue	1179	475	28	0
+F	237	D	10	Piglet
+P	237	garner	1950	2563	31	0
+P	237	garner	1958	2472	17	0
+P	237	garner	1593	2688	10	0
+P	237	garner	1799	2563	9	0
+F	238	D	7	Little Deer
+P	238	darkblue	1163	304	25	0
+F	239	D	6	Snowy Piglet
+P	239	darkblue	1179	371	42	0
+P	239	darkblue	828	368	17	0
+F	240	D	9	Little White Deer
+P	240	darkblue	1325	305	25	0
+F	241	D	30	Lizard King
+P	241	magicsea	1420	2973	46	0
+P	241	magicsea	1507	2970	25	0
+F	242	D	38	Fish Bone
+P	242	garner	3760	1656	157	1
+P	242	garner	2281	1084	150	0
+P	242	garner	402	309	75	1
+P	242	darkblue	2263	2015	130	1
+P	242	darkblue	3634	3808	80	1
+P	242	darkblue	3664	469	62	1
+P	242	magicsea	634	1908	110	1
+P	242	magicsea	3220	3488	80	1
+F	243	D	38	Ninja Mole
+P	243	garner	1718	2686	12	0
+P	243	garner	1700	2730	3	0
+P	243	eastgoaf	256	79	36	0
+P	243	eastgoaf	431	79	13	0
+F	244	D	49	Water Fairy
+P	244	darkblue	2997	560	20	0
+F	247	D	8	Big Scorpion
+P	247	magicsea	1184	3557	21	0
+F	248	D	46	Tribal Warrior
+P	248	garner	522	2132	95	0
+P	248	garner	683	2385	70	0
+P	248	garner	826	2165	70	0
+P	248	garner	463	2656	58	0
+P	248	garner	442	2384	50	0
+P	248	garner	687	2941	50	0
+F	250	D	62	Giant Lizard
+P	250	garner	705	2121	20	0
+F	251	D	24	Mudman
+P	251	magicsea	1463	3433	15	0
+F	252	D	19	Killer Shroom
+P	252	garner	1593	2688	59	0
+P	252	garner	1117	2924	31	0
+P	252	garner	1410	3075	17	0
+F	253	D	36	Mud Monster
+P	253	garner	934	2747	45	0
+P	253	garner	1787	2717	6	0
+P	253	garner	1847	2710	5	0
+P	253	garner	1911	2711	4	0
+P	253	garner	1789	2766	3	0
+P	253	garner	1839	2758	3	0
+P	253	garner	1895	2760	1	0
+P	253	garner	1888	2644	1	0
+P	253	eastgoaf	78	77	31	0
+P	253	eastgoaf	431	79	13	0
+F	255	D	21	Naive Snow Doll
+P	255	darkblue	1055	738	31	0
+F	256	D	29	Fragile Snow Doll
+P	256	darkblue	907	842	35	0
+F	257	D	34	Playful Snow Doll
+P	257	darkblue	1746	530	15	0
+P	257	darkblue	1588	566	14	0
+F	258	D	12	Bear Cub
+P	258	garner	1905	2853	56	0
+P	258	garner	1626	3017	14	0
+P	258	garner	1767	2873	6	0
+F	259	D	38	Polar Bear
+P	259	darkblue	1982	530	18	0
+F	261	D	58	Forest Hunter
+P	261	garner	938	1115	44	0
+P	261	garner	919	1581	38	0
+F	263	D	70	Terra Captain
+P	263	magicsea	1382	3135	6	0
+F	264	D	23	Tusk Battle Boar
+P	264	garner	1384	3069	38	0
+F	265	D	25	War Tortoise
+P	265	darkblue	891	750	20	0
+F	266	D	14	Elk
+P	266	darkblue	885	333	37	0
+F	267	D	52	Undead Warrior
+P	267	garner	511	1722	44	0
+F	268	D	40	Skeletal Warrior
+P	268	darkblue	2266	470	17	0
+F	269	D	36	Skeletal Archer
+P	269	darkblue	2266	470	24	0
+F	270	D	45	Undead Archer
+P	270	darkblue	2746	450	44	0
+F	271	D	42	Werewolf Warrior
+P	271	garner	755	2941	50	0
+P	271	darkblue	2594	555	38	0
+F	272	D	50	Werewolf Archer
+P	272	darkblue	2680	795	10	0
+F	274	D	20	Armored King Crab
+P	274	garner	1783	2507	1	0
+F	277	D	38	Fearsome Tortoise
+P	277	garner	969	2587	35	0
+F	281	D	23	Snow Lady
+P	281	darkblue	873	646	21	0
+F	284	D	55	Guardian Angel
+P	284	garner	886	1283	57	0
+F	289	D	35	Atrocious Yeti King
+P	289	darkblue	875	924	1	0
+F	290	D	30	Captain Fickle
+P	290	magicsea	1506	3436	1	0
+F	291	D	45	Jack the Pirate's Militia
+P	291	magicsea	1668	3762	9	0
+P	291	magicsea	2545	2542	6	0
+P	291	magicsea	2584	2499	6	0
+P	291	magicsea	2492	2519	5	0
+P	291	magicsea	2428	2410	4	0
+P	291	magicsea	2622	2444	4	0
+P	291	magicsea	2596	2386	4	0
+P	291	magicsea	2547	2411	4	0
+F	292	D	22	Hard Crust Snail
+P	292	garner	1495	3232	2	0
+P	292	garner	1653	3226	2	0
+P	292	garner	1271	3215	1	0
+P	292	garner	1367	3231	1	0
+P	292	garner	1424	3220	1	0
+F	293	D	27	Northern Snail
+P	293	darkblue	802	750	18	0
+F	294	D	15	Gigantic Melon
+P	294	magicsea	687	3093	52	0
+P	294	magicsea	1280	2968	17	0
+P	294	magicsea	1067	3026	10	0
+P	294	magicsea	1067	3158	10	0
+F	295	D	23	Air Porky
+P	295	garner	1414	2896	45	0
+P	295	garner	1143	2757	21	0
+F	296	D	30	Combat Piglet
+P	296	darkblue	1455	560	38	0
+F	297	D	37	Crazy Sheep
+P	297	darkblue	2266	590	25	0
+P	297	darkblue	2776	501	20	0
+P	297	darkblue	2594	506	15	0
+P	297	darkblue	3042	578	15	0
+P	297	darkblue	2738	402	11	0
+P	297	darkblue	2587	870	10	0
+P	297	darkblue	2793	655	8	0
+P	297	darkblue	2471	507	7	0
+F	298	D	25	Meadow Deer
+P	298	garner	1503	2698	25	0
+F	299	D	31	Grassland Elk
+P	299	garner	1360	2683	21	0
+F	461	R	1	Fish Swarm
+P	461	garner	1576	731	5	1
+P	461	garner	1999	3310	2	1
+P	461	garner	1877	3118	2	1
+P	461	garner	1952	3166	2	1
+P	461	garner	1547	681	2	1
+P	461	garner	1654	701	2	1
+P	461	garner	1653	750	2	1
+P	461	garner	2399	2824	2	1
+F	462	R	2	Fish Swarm (Bountiful)
+P	462	garner	2181	1062	4	1
+P	462	garner	3477	700	3	1
+P	462	garner	3304	3080	2	1
+P	462	garner	3503	3142	2	1
+P	462	garner	3362	3326	2	1
+P	462	garner	3541	686	2	1
+P	462	garner	3637	817	2	1
+P	462	garner	3554	884	2	1
+P	462	jialebi	256	1155	2	1
+P	462	jialebi	762	947	2	1
+P	462	jialebi	755	1022	2	1
+P	462	jialebi	83	1342	1	1
+P	462	jialebi	32	1260	1	1
+P	462	jialebi	15	1041	1	1
+P	462	jialebi	67	1120	1	1
+P	462	jialebi	144	1109	1	1
+F	465	R	1	Stone Ore
+P	465	magicsea	1299	3119	8	0
+P	465	magicsea	1369	3085	6	0
+P	465	magicsea	1299	3181	6	0
+P	465	magicsea	1450	3111	6	0
+P	465	magicsea	1326	3057	5	0
+P	465	magicsea	1408	3212	4	0
+P	465	magicsea	1459	3187	4	0
+P	465	magicsea	1358	3213	3	0
+F	471	R	4	Pine Tree
+P	471	garner	917	1237	10	0
+P	471	garner	998	1222	9	0
+P	471	garner	830	1047	6	0
+P	471	garner	894	1099	5	0
+P	471	garner	925	1178	4	0
+P	471	garner	945	1102	4	0
+P	471	garner	986	1140	3	0
+P	471	garner	838	1120	2	0
+F	500	D	41	Wolf
+P	500	garner	755	2941	50	0
+P	500	garner	826	2150	17	0
+P	500	garner	824	2396	17	0
+P	500	garner	556	1511	15	0
+P	500	garner	395	1651	15	0
+P	500	garner	669	1721	12	0
+P	500	garner	631	2175	12	0
+P	500	garner	838	1923	12	0
+F	501	D	44	Steel-shell Snail
+P	501	darkblue	2736	650	22	0
+F	502	D	47	Elite Skeletal Archer
+P	502	darkblue	2713	372	41	0
+F	503	D	49	Dark Mud Monster
+P	503	garner	631	2000	67	0
+F	504	D	49	Great Polar Bear
+P	504	garner	3561	827	4	0
+P	504	garner	3492	793	2	0
+P	504	garner	3558	760	2	0
+P	504	garner	3602	803	1	0
+P	504	darkblue	3101	666	22	0
+F	505	D	51	Sturdy Rock Golem
+P	505	garner	712	1716	48	0
+P	505	garner	3360	3262	12	0
+P	505	garner	3427	3201	10	0
+P	505	garner	3303	3256	10	0
+P	505	garner	3410	3286	6	0
+P	505	garner	3439	3147	5	0
+P	505	garner	3400	3116	4	0
+P	505	garner	3352	3122	4	0
+F	506	D	52	Elite Skeletal Warrior
+P	506	darkblue	2597	831	10	0
+F	508	D	63	Horrific Cursed Corpse
+P	508	garner	360	1340	20	0
+F	511	D	68	Lumbering Treant
+P	511	garner	450	2121	20	0
+F	513	D	53	Elite Werewolf Warrior
+P	513	garner	556	1439	39	0
+P	513	garner	3342	3169	17	0
+P	513	garner	3404	3192	9	0
+P	513	garner	3365	3128	8	0
+P	513	garner	3390	3243	6	0
+P	513	garner	3344	3245	6	0
+P	513	garner	3410	3134	5	0
+F	514	D	54	Huge Spiky Stramonium
+P	514	garner	440	1320	39	0
+F	515	D	56	Agile Tribal Villager
+P	515	garner	735	1289	43	0
+F	516	D	41	Cumbersome Snowman
+P	516	darkblue	2471	502	40	0
+F	517	D	44	Cumbersome Yeti
+P	517	darkblue	2811	565	48	0
+F	518	D	63	Vicious Pumpkin Knight
+P	518	garner	622	3018	33	0
+F	519	D	64	Elite Tribal Warrior
+P	519	garner	645	2310	57	0
+F	520	D	65	Elite Werewolf Archer
+P	520	garner	472	2484	22	0
+F	521	D	57	Vicious Undead Warrior
+P	521	garner	831	1125	44	0
+F	522	D	69	Corrupted Guardian Angel
+P	522	garner	335	2121	39	0
+F	528	D	71	Elite Lizardman Warrior
+P	528	darkblue	3650	2967	24	0
+P	528	darkblue	3438	3467	20	0
+P	528	darkblue	3470	3226	18	0
+P	528	darkblue	3694	2831	15	0
+P	528	darkblue	3621	3064	14	0
+P	528	darkblue	3472	3152	13	0
+P	528	darkblue	3335	3298	13	0
+P	528	darkblue	3627	3362	12	0
+F	530	D	47	Infant Icy Dragon
+P	530	darkblue	2852	650	22	0
+F	538	D	52	Sakura Pirate Fighter
+P	538	garner	2165	1106	7	0
+P	538	garner	2220	1102	6	0
+P	538	garner	2273	1093	2	0
+P	538	garner	2270	1151	1	0
+F	539	D	52	Sakura Pirate Militia
+P	539	garner	2170	1103	7	0
+P	539	garner	2229	1098	7	0
+P	539	garner	2202	1143	1	0
+F	541	D	58	Deadly Skeletal Archer
+P	541	garner	720	1105	57	0
+P	541	garner	919	1581	38	0
+F	543	D	66	Mad Tribal Villager
+P	543	garner	561	2334	48	0
+F	544	D	50	Horrific Snowman
+P	544	garner	3491	728	2	0
+P	544	garner	3512	789	2	0
+P	544	garner	3535	834	2	0
+P	544	garner	3573	768	2	0
+P	544	garner	3582	821	1	0
+P	544	darkblue	3126	588	39	0
+F	545	D	51	Horrific Yeti
+P	545	garner	3524	800	3	0
+P	545	garner	3510	728	2	0
+P	545	garner	3585	788	2	0
+P	545	garner	3551	839	1	0
+P	545	garner	3575	740	1	0
+P	545	darkblue	2590	795	10	0
+F	546	D	67	Evil Pumpkin Knight
+P	546	garner	340	1581	11	0
+F	547	D	64	Treant Terror
+P	547	garner	662	2461	26	0
+F	549	D	66	Evil Undead Warrior
+P	549	garner	580	2121	39	0
+P	549	darkblue	859	3434	4	0
+P	549	darkblue	904	3411	3	0
+P	549	darkblue	835	3388	1	0
+P	549	darkblue	806	3452	1	0
+F	551	D	76	Evil Tribal Shaman
+P	551	darkblue	3438	3467	20	0
+P	551	darkblue	3519	3436	19	0
+P	551	darkblue	3444	3418	16	0
+P	551	darkblue	3610	3299	13	0
+P	551	darkblue	3627	3362	12	0
+P	551	darkblue	3504	3511	8	0
+P	551	darkblue	3440	3572	8	0
+P	551	darkblue	3538	2958	7	0
+F	552	D	77	Frantic Lizardman
+P	552	darkblue	3438	3467	20	0
+P	552	darkblue	3470	3226	18	0
+P	552	darkblue	3335	3298	13	0
+P	552	darkblue	3519	3436	13	0
+P	552	darkblue	3627	3362	12	0
+P	552	darkblue	3694	2831	12	0
+P	552	darkblue	3299	3423	11	0
+P	552	darkblue	3545	3075	10	0
+F	562	D	57	Northern Pirate Sailor
+P	562	magicsea	2481	582	11	0
+P	562	magicsea	2357	582	6	0
+P	562	magicsea	2362	635	6	0
+P	562	magicsea	2409	615	6	0
+P	562	magicsea	2366	684	4	0
+P	562	magicsea	2358	730	3	0
+P	562	magicsea	2410	670	2	0
+P	562	magicsea	2476	630	1	0
+F	563	D	57	Northern Pirate Fighter
+P	563	magicsea	2367	667	6	0
+P	563	magicsea	2352	572	5	0
+P	563	magicsea	2354	618	5	0
+P	563	magicsea	2407	595	5	0
+P	563	magicsea	2459	633	4	0
+P	563	magicsea	2450	571	4	0
+P	563	magicsea	2359	713	3	0
+P	563	magicsea	2408	640	3	0
+F	564	D	58	Northern Pirate Militia
+P	564	magicsea	2358	575	7	0
+P	564	magicsea	2366	675	7	0
+P	564	magicsea	2404	626	5	0
+P	564	magicsea	2353	629	4	0
+P	564	magicsea	2452	623	4	0
+P	564	magicsea	2465	568	4	0
+P	564	magicsea	2352	718	2	0
+P	564	magicsea	2420	573	2	0
+F	565	D	59	Skeletal Warrior Leader
+P	565	garner	360	1440	20	0
+F	566	D	67	Werewolf Warrior Leader
+P	566	garner	472	2484	22	0
+P	566	darkblue	823	3394	4	0
+P	566	darkblue	841	3461	2	0
+P	566	darkblue	904	3415	2	0
+F	567	D	71	Lizard Warrior Leader
+P	567	garner	412	2334	58	0
+F	568	D	72	Terra Warrior Leader
+P	568	garner	412	2334	58	0
+P	568	magicsea	1382	3135	4	0
+F	569	D	67	Beardy Pirate Sailor
+P	569	darkblue	1524	1881	11	0
+P	569	darkblue	1553	1799	8	0
+P	569	darkblue	1583	1966	7	0
+P	569	darkblue	1604	1792	6	0
+P	569	darkblue	1527	1934	6	0
+P	569	darkblue	1578	1745	5	0
+P	569	darkblue	1644	1950	5	0
+P	569	darkblue	1634	1837	4	0
+F	570	D	68	Beardy Pirate Fighter
+P	570	darkblue	1528	1890	10	0
+P	570	darkblue	1584	1765	7	0
+P	570	darkblue	1541	1785	5	0
+P	570	darkblue	1562	1827	5	0
+P	570	darkblue	1654	1799	5	0
+P	570	darkblue	1585	1872	5	0
+P	570	darkblue	1517	1940	5	0
+P	570	darkblue	1582	1920	5	0
+F	571	D	68	Beardy Pirate Militia
+P	571	darkblue	1554	1902	10	0
+P	571	darkblue	1548	1792	8	0
+P	571	darkblue	1582	1751	6	0
+P	571	darkblue	1599	1801	6	0
+P	571	darkblue	1631	1852	6	0
+P	571	darkblue	1565	1965	6	0
+P	571	darkblue	1628	1945	6	0
+P	571	darkblue	1689	1873	5	0
+F	572	D	37	Blackout Squid
+P	572	garner	1350	1980	42	1
+F	573	D	54	Sakura 13 Support Ship
+P	573	garner	2586	1385	70	1
+P	573	garner	2031	1336	40	1
+F	574	D	55	Sakura 13 Warship
+P	574	garner	2586	1385	70	1
+P	574	garner	2031	1336	40	1
+F	575	D	27	Icky Seaweed
+P	575	garner	3930	3150	42	1
+F	577	D	31	Swift Skeleton Fish
+P	577	magicsea	2466	3485	81	1
+F	578	D	32	Sluggish Squid
+P	578	magicsea	1498	2528	45	1
+F	579	D	33	Ocean Water Dancer
+P	579	garner	1747	3242	110	0
+P	579	darkblue	1495	1000	59	1
+F	580	D	46	Thunder Sea Jelly
+P	580	darkblue	3746	1292	33	1
+F	582	D	49	Vicious Mermaid
+P	582	darkblue	3746	998	40	1
+F	583	D	56	Tempest Sea Jelly
+P	583	garner	2675	3793	90	1
+P	583	darkblue	441	2957	100	1
+F	584	D	57	Topaz Dolphin
+P	584	darkblue	2631	2048	153	1
+P	584	darkblue	1167	3818	86	1
+F	585	D	59	Spiny Fish Bone
+P	585	darkblue	370	2317	78	1
+F	587	D	67	Bewitching Siren
+P	587	magicsea	1014	2550	45	1
+F	588	D	67	Amethyst Dolphin
+P	588	magicsea	900	2000	22	1
+F	589	D	69	Siren Archer
+P	589	darkblue	3634	3808	79	1
+F	590	D	71	Berserk Mermaid Protector
+P	590	magicsea	1114	1308	25	1
+F	591	D	72	Berserk Siren Guard
+P	591	magicsea	1114	1308	25	1
+F	593	D	49	Jack the Pirate's Support Ship
+P	593	magicsea	2047	2719	55	1
+P	593	magicsea	3142	2576	50	1
+P	593	magicsea	2210	3769	35	1
+P	593	magicsea	2050	3482	19	1
+F	594	D	50	Jack the Pirate's Warship
+P	594	magicsea	2047	2719	55	1
+P	594	magicsea	3142	2576	50	1
+P	594	magicsea	2050	3482	19	1
+F	595	D	25	Wild Seaweed
+P	595	garner	2519	3090	50	1
+P	595	garner	2859	2707	46	1
+P	595	garner	1490	1685	42	1
+F	597	D	31	Tanned Skeleton Fish
+P	597	magicsea	1498	2528	45	1
+F	598	D	33	Vicious Baby Squid
+P	598	garner	1503	730	74	1
+F	599	D	34	Evil Water Dancer
+P	599	garner	1759	1951	40	1
+F	600	D	46	Shocking Sea Jelly
+P	600	garner	2459	275	31	1
+F	601	D	48	Feral Blood Polliwog
+P	601	garner	2459	275	31	1
+F	602	D	50	Wandering Mermaid
+P	602	garner	3677	253	115	1
+P	602	darkblue	1167	3818	98	1
+F	603	D	57	Tornado Sea Jelly
+P	603	darkblue	1167	3818	86	1
+P	603	darkblue	219	1701	83	1
+F	604	D	60	Hungry Fish Bone
+P	604	darkblue	428	2957	101	1
+F	605	D	62	Evil Great Polliwog
+P	605	magicsea	3751	3583	105	1
+F	606	D	68	Dark Blue Siren
+P	606	darkblue	1038	2317	163	1
+F	607	D	71	Frenzied Siren
+P	607	darkblue	2896	3567	107	1
+F	608	D	74	Tanned Mermaid Protector
+P	608	magicsea	3068	2116	42	1
+F	609	D	74	Tanned Siren Guard
+P	609	magicsea	2002	1298	49	1
+F	613	D	26	Floating Seaweed
+P	613	garner	3439	3107	52	0
+P	613	garner	3801	2746	42	1
+P	613	garner	1525	1233	36	1
+F	614	D	35	Poisonous Sea Jelly
+P	614	garner	1503	730	74	1
+P	614	garner	1350	1980	42	1
+F	616	D	42	Swift Baby Squid
+P	616	darkblue	3814	469	76	1
+F	617	D	44	Midnight Water Dancer
+P	617	darkblue	3211	1731	63	1
+F	620	D	51	Shadow Mermaid
+P	620	darkblue	2996	2345	148	1
+F	621	D	63	Swift Cyclonic Sea Jelly
+P	621	magicsea	3750	1275	55	1
+F	622	D	58	Mature Ruby Dolphin
+P	622	darkblue	3785	1975	165	1
+P	622	darkblue	428	2957	101	1
+F	623	D	61	Scavenger Fish Bone
+P	623	magicsea	3828	3114	58	1
+F	625	D	72	Ancient Siren
+P	625	magicsea	3750	1675	116	1
+F	626	D	51	Old Sawtooth Shark
+P	626	garner	2925	3655	44	1
+F	627	D	73	Ancient Siren Archer
+P	627	magicsea	1502	1970	51	1
+P	627	magicsea	3122	1298	43	1
+F	628	D	75	Horrific Mermaid Protector
+P	628	magicsea	3068	2116	42	1
+F	629	D	75	Horrific Siren Guard
+P	629	magicsea	2002	1298	49	1
+F	630	D	69	Beardy Pirate Support Ship
+P	630	darkblue	919	1631	75	1
+P	630	darkblue	2251	2002	51	1
+F	631	D	70	Beardy Pirate Warship
+P	631	darkblue	919	1631	75	1
+P	631	darkblue	2251	2002	51	1
+F	633	D	36	Berserk Sea Jelly
+P	633	garner	1300	3253	102	0
+F	635	D	43	Rapid Squid
+P	635	darkblue	3132	998	33	1
+F	636	D	44	Swift Water Dancer
+P	636	darkblue	3211	1731	63	1
+F	637	D	54	Berserk Electric Sea Jelly
+P	637	darkblue	219	1701	83	1
+F	638	D	55	Vampiric Polliwog
+P	638	darkblue	370	2317	78	1
+F	639	D	64	Cursed Mermaid
+P	639	magicsea	3750	1275	55	1
+F	640	D	64	Raging Electric Sea Jelly
+P	640	magicsea	3750	2475	50	1
+F	641	D	65	Old Ruby Dolphin
+P	641	magicsea	3750	2475	50	1
+F	642	D	65	Feral Fish Bone
+P	642	magicsea	900	1308	25	1
+F	643	D	66	Stealth Great Polliwog
+P	643	magicsea	900	1308	25	1
+F	644	D	77	Ancient Bewitching Siren
+P	644	magicsea	1014	2182	21	1
+F	645	D	52	White Finned Shark
+P	645	garner	3554	3476	54	1
+F	647	D	76	Shadow Siren
+P	647	magicsea	3122	1298	43	1
+F	648	D	79	Ancient Mermaid Protector
+P	648	magicsea	2000	1950	40	1
+P	648	magicsea	1014	2182	21	1
+F	649	D	80	Ancient Siren Guard
+P	649	magicsea	2000	1950	40	1
+P	649	magicsea	1014	2182	21	1
+F	650	D	58	Sakura 13 Pirate Command Ship
+P	650	garner	2586	1385	30	1
+P	650	garner	2031	1336	10	1
+F	651	D	45	Feral Skeleton Fish
+P	651	darkblue	3132	1292	40	1
+F	652	D	66	Feral Ruby Dolphin
+P	652	magicsea	900	2000	22	1
+F	653	D	78	Ancient Dark Blue Siren
+P	653	darkblue	2081	2348	148	1
+F	655	D	70	Feral Diamond Dolphin
+P	655	darkblue	2283	3726	96	1
+F	656	D	52	Jack the Pirate's Command Ship
+P	656	magicsea	1966	3769	39	1
+P	656	magicsea	2047	2719	29	1
+P	656	magicsea	3142	2576	13	1
+F	657	D	76	Feral Siren
+P	657	magicsea	1502	1970	51	1
+F	658	D	53	Black Finned Shark
+P	658	garner	2925	3655	44	1
+P	658	darkblue	1167	3818	98	1
+F	660	D	56	Silk Shark
+P	660	garner	2675	3793	90	1
+F	661	D	73	Beardy Pirate Command Ship
+P	661	darkblue	2251	2002	51	1
+P	661	darkblue	919	1631	25	1
+F	666	D	60	Bloodthirsty Hunter
+P	666	garner	445	1571	33	0
+F	667	D	55	Navy Rifleman
+P	667	magicsea	2389	575	6	0
+F	669	D	50	Imaginary Snow Doll
+P	669	puzzleworld	250	50	14	0
+P	669	puzzleworld	293	495	13	0
+P	669	puzzleworld	94	107	12	0
+P	669	puzzleworld	114	153	12	0
+P	669	puzzleworld	166	164	12	0
+P	669	puzzleworld	483	304	11	0
+P	669	puzzleworld	472	245	11	0
+P	669	puzzleworld	102	527	11	0
+F	670	D	55	Snow Doll Spirit
+P	670	puzzleworld	52	296	17	0
+P	670	puzzleworld	240	302	11	0
+P	670	puzzleworld	262	251	11	0
+P	670	puzzleworld	303	290	10	0
+P	670	puzzleworld	74	102	8	0
+P	670	puzzleworld	173	390	8	0
+P	670	puzzleworld	463	106	8	0
+P	670	puzzleworld	485	297	7	0
+F	671	D	57	Evil Snow Doll Spirit
+P	671	puzzleworld	248	50	7	0
+P	671	puzzleworld	292	494	7	0
+P	671	puzzleworld	482	303	6	0
+P	671	puzzleworld	267	296	5	0
+P	671	puzzleworld	59	306	4	0
+P	671	puzzleworld	69	262	4	0
+P	671	puzzleworld	267	233	4	0
+P	671	puzzleworld	435	102	4	0
+F	672	D	59	Confused Snow Doll
+P	672	puzzleworld2	231	477	14	0
+P	672	puzzleworld2	114	379	14	0
+P	672	puzzleworld2	252	47	12	0
+P	672	puzzleworld2	94	107	12	0
+P	672	puzzleworld2	166	164	12	0
+P	672	puzzleworld2	472	245	11	0
+P	672	puzzleworld2	102	527	11	0
+P	672	puzzleworld2	27	491	11	0
+F	678	D	65	Snowman Warlord
+P	678	puzzleworld2	266	245	1	0
+F	679	D	55	Wandering Soul
+P	679	puzzleworld	266	245	1	0
+F	686	D	31	Sorrow Warrior
+P	686	abandonedcity	81	257	15	0
+P	686	abandonedcity	237	277	12	0
+P	686	abandonedcity	277	186	11	0
+P	686	abandonedcity	151	295	10	0
+P	686	abandonedcity	184	244	7	0
+P	686	abandonedcity	191	97	6	0
+P	686	abandonedcity	281	294	5	0
+P	686	abandonedcity	127	221	5	0
+F	687	D	33	Wailing Warrior
+P	687	abandonedcity	117	196	16	0
+P	687	abandonedcity	277	190	11	0
+P	687	abandonedcity	188	173	11	0
+P	687	abandonedcity	157	219	7	0
+P	687	abandonedcity	79	80	7	0
+P	687	abandonedcity	295	124	7	0
+P	687	abandonedcity	194	95	7	0
+P	687	abandonedcity	117	108	7	0
+F	688	D	34	Wailing Archer
+P	688	abandonedcity	106	186	12	0
+P	688	abandonedcity	205	101	12	0
+P	688	abandonedcity	259	153	10	0
+P	688	abandonedcity	148	225	9	0
+P	688	abandonedcity	239	210	9	0
+P	688	abandonedcity	78	75	8	0
+P	688	abandonedcity	108	122	8	0
+P	688	abandonedcity	146	161	8	0
+F	689	D	32	Sorrow Archer
+P	689	abandonedcity	267	277	13	0
+P	689	abandonedcity	106	294	9	0
+P	689	abandonedcity	202	262	8	0
+P	689	abandonedcity	158	250	8	0
+P	689	abandonedcity	223	304	6	0
+P	689	abandonedcity	163	307	6	0
+P	689	abandonedcity	119	225	5	0
+P	689	abandonedcity	238	164	5	0
+F	695	D	40	Swamp Bog
+P	695	darkswamp	188	91	9	0
+P	695	darkswamp	308	311	9	0
+P	695	darkswamp	188	283	9	0
+P	695	darkswamp	93	92	7	0
+P	695	darkswamp	143	87	7	0
+P	695	darkswamp	239	139	5	0
+P	695	darkswamp	322	145	5	0
+P	695	darkswamp	93	188	5	0
+F	696	D	50	Swamp Man
+P	696	darkswamp	53	1295	13	0
+P	696	darkswamp	232	1135	13	0
+P	696	darkswamp	351	1262	12	0
+P	696	darkswamp	57	1018	10	0
+P	696	darkswamp	483	586	10	0
+P	696	darkswamp	445	1297	9	0
+P	696	darkswamp	185	1360	9	0
+P	696	darkswamp	103	1034	9	0
+F	697	D	45	Swamp Watcher
+P	697	darkswamp	185	274	10	0
+P	697	darkswamp	245	180	9	0
+P	697	darkswamp	350	796	8	0
+P	697	darkswamp	58	875	6	0
+P	697	darkswamp	396	913	6	0
+P	697	darkswamp	481	503	6	0
+P	697	darkswamp	128	173	6	0
+P	697	darkswamp	208	225	6	0
+F	698	D	55	Swamp Warden
+P	698	darkswamp	224	1143	13	0
+P	698	darkswamp	50	1281	8	0
+P	698	darkswamp	363	1310	7	0
+P	698	darkswamp	497	1006	6	0
+P	698	darkswamp	417	1433	6	0
+P	698	darkswamp	322	1396	5	0
+P	698	darkswamp	405	1204	5	0
+P	698	darkswamp	266	1027	5	0
+F	707	D	55	Swamp Champion
+P	707	darkswamp	489	585	1	0
+F	708	D	50	Master Swamp Watcher
+P	708	darkswamp	365	1303	1	0
+F	709	D	0	Obscure Chest 1
+P	709	darkswamp	130	162	1	0
+P	709	darkswamp	240	183	1	0
+F	711	D	0	Obscure Chest 3
+P	711	darkswamp	47	1286	1	0
+P	711	darkswamp	231	1140	1	0
+P	711	darkswamp	499	994	1	0
+F	716	D	0	Chest of Demonic World 2
+P	716	puzzleworld2	266	305	1	0
+P	716	puzzleworld2	147	160	1	0
+P	716	puzzleworld2	147	382	1	0
+P	716	puzzleworld2	394	160	1	0
+P	716	puzzleworld2	395	401	1	0
+F	734	D	65	Pirate 006
+P	734	darkblue	2926	2947	10	0
+P	734	darkblue	2439	3115	9	0
+P	734	darkblue	2512	3198	6	0
+P	734	darkblue	2736	3041	4	0
+P	734	darkblue	2599	3103	4	0
+P	734	darkblue	3019	2971	2	0
+P	734	darkblue	3044	2784	2	0
+P	734	darkblue	2898	2911	1	0
+F	735	D	68	Pirate 007
+P	735	darkblue	2326	3294	15	0
+P	735	darkblue	2926	2947	11	0
+P	735	darkblue	2432	3263	10	0
+P	735	darkblue	2439	3115	9	0
+P	735	darkblue	2349	3195	7	0
+P	735	darkblue	2512	3198	5	0
+P	735	darkblue	2736	3041	4	0
+P	735	darkblue	2599	3103	4	0
+F	736	D	70	Pirate 008
+P	736	darkblue	2326	3294	15	0
+P	736	darkblue	2432	3263	10	0
+P	736	darkblue	2439	3115	9	0
+P	736	darkblue	2926	2947	8	0
+P	736	darkblue	2349	3195	7	0
+P	736	darkblue	2512	3198	5	0
+P	736	darkblue	3019	2971	2	0
+P	736	darkblue	3044	2784	2	0
+F	748	D	60	Fox Taoist
+P	748	darkblue	3294	2445	5	0
+F	761	D	65	Fox Spirit
+P	761	darkblue	3150	2513	5	0
+P	761	darkblue	3198	2435	3	0
+P	761	darkblue	3189	2571	3	0
+F	787	D	72	Evil Tribal Warrior
+P	787	darkblue	3650	2967	24	0
+P	787	darkblue	3519	3436	21	0
+P	787	darkblue	3438	3467	20	0
+P	787	darkblue	3470	3226	18	0
+P	787	darkblue	3444	3418	16	0
+P	787	darkblue	3621	3064	14	0
+P	787	darkblue	3694	2831	14	0
+P	787	darkblue	3472	3152	13	0
+F	796	D	90	Prehistoric Giant Octopus
+P	796	jialebi	520	168	1	1
+F	797	D	75	Skeletar Pirate - Lala
+P	797	jialebi	119	189	6	0
+P	797	jialebi	322	304	6	0
+P	797	jialebi	204	226	5	0
+P	797	jialebi	336	433	5	0
+P	797	jialebi	408	522	5	0
+P	797	jialebi	190	579	4	0
+P	797	jialebi	209	442	4	0
+P	797	jialebi	295	121	4	0
+F	799	D	80	Deathsoul Guard
+P	799	jialebi	937	840	10	1
+P	799	jialebi	923	972	9	1
+P	799	jialebi	1710	1111	8	0
+P	799	jialebi	1655	1117	7	0
+P	799	jialebi	1585	1149	5	0
+P	799	jialebi	1080	898	4	0
+P	799	jialebi	1083	965	4	0
+P	799	jialebi	1602	1106	3	0
+F	800	D	75	Auto Defense Weapon
+P	800	jialebi	1471	1003	5	0
+P	800	jialebi	1347	922	5	0
+P	800	jialebi	1387	994	4	0
+P	800	jialebi	1296	1019	4	0
+P	800	jialebi	1338	993	1	0
+P	800	jialebi	1249	1021	1	0
+P	800	jialebi	1377	862	1	0
+F	801	D	70	Deathsoul Turret
+P	801	jialebi	1239	561	6	0
+P	801	jialebi	928	564	4	0
+P	801	jialebi	968	426	3	0
+P	801	jialebi	1235	478	2	1
+P	801	jialebi	974	300	2	0
+P	801	jialebi	1197	421	2	0
+P	801	jialebi	852	242	2	0
+P	801	jialebi	1159	329	2	0
+F	805	D	85	Barborosa
+P	805	jialebi	282	173	1	0
+F	806	D	75	Skeletar Pirate - Kaka
+P	806	jialebi	211	514	8	0
+P	806	jialebi	328	152	8	0
+P	806	jialebi	296	214	7	0
+P	806	jialebi	214	162	6	0
+P	806	jialebi	249	434	6	0
+P	806	jialebi	403	499	6	0
+P	806	jialebi	147	451	6	0
+P	806	jialebi	242	296	6	0
+F	807	D	85	Deathsoul Commander
+P	807	jialebi	939	909	1	1
+F	808	D	70	Deathsoul Soldier
+P	808	jialebi	1082	134	16	0
+P	808	jialebi	959	163	10	0
+P	808	jialebi	1039	190	10	0
+P	808	jialebi	1376	847	9	0
+P	808	jialebi	1025	118	6	0
+P	808	jialebi	925	917	6	1
+P	808	jialebi	1349	889	5	0
+P	808	jialebi	1146	121	5	0
+F	809	D	80	Skeletar Pirate - Tutu
+P	809	jialebi	292	172	13	0
+P	809	jialebi	179	514	7	0
+P	809	jialebi	241	183	6	0
+P	809	jialebi	225	433	5	0
+P	809	jialebi	324	300	5	0
+P	809	jialebi	369	422	5	0
+P	809	jialebi	441	450	4	0
+P	809	jialebi	166	169	4	0
+F	812	D	70	Deathsoul Gunboat
+P	812	jialebi	869	153	6	1
+P	812	jialebi	835	122	3	1
+P	812	jialebi	912	130	3	1
+P	812	jialebi	1357	191	2	1
+P	812	jialebi	1343	426	2	1
+P	812	jialebi	831	597	2	1
+P	812	jialebi	1281	123	2	1
+P	812	jialebi	713	1109	1	1
+F	813	D	70	Deathsoul Speed Boat
+P	813	jialebi	1218	119	3	1
+P	813	jialebi	1048	608	2	1
+P	813	jialebi	890	606	2	1
+P	813	jialebi	1162	570	2	1
+P	813	jialebi	1149	404	1	1
+P	813	jialebi	910	158	1	1
+P	813	jialebi	1349	559	1	1
+P	813	jialebi	1296	356	1	1
+P	813	hell2	122	114	5	1
+P	813	hell2	163	79	3	1
+P	813	hell2	94	76	2	1
+P	813	hell2	205	102	1	1
+P	813	hell2	68	123	1	1
+F	814	D	60	Skeletar Pirate Ship
+P	814	jialebi	510	147	5	1
+P	814	jialebi	899	140	5	1
+P	814	jialebi	466	866	4	1
+P	814	jialebi	766	847	3	1
+P	814	jialebi	513	196	2	1
+P	814	jialebi	417	156	2	1
+P	814	jialebi	769	1114	2	1
+P	814	jialebi	686	818	2	1
+F	815	D	75	Black Jewel
+P	815	jialebi	869	139	1	1
+F	816	D	60	Spirit Ship
+P	816	jialebi	376	1147	4	1
+P	816	jialebi	745	1152	3	1
+P	816	jialebi	766	1036	3	1
+P	816	jialebi	676	915	3	1
+P	816	jialebi	725	888	3	1
+P	816	jialebi	607	832	3	1
+P	816	jialebi	497	818	3	1
+P	816	jialebi	366	872	3	1
+F	817	D	75	Deathsoul Officer
+P	817	jialebi	938	908	17	1
+P	817	jialebi	1322	993	9	0
+P	817	jialebi	1730	1138	7	0
+P	817	jialebi	1042	996	6	0
+P	817	jialebi	1240	1019	5	0
+P	817	jialebi	1437	1021	5	0
+P	817	jialebi	1359	918	5	0
+P	817	jialebi	1654	1161	5	0
+F	818	D	0	Soul Gathering Coffin
+P	818	jialebi	350	416	2	0
+P	818	jialebi	528	379	2	0
+P	818	jialebi	285	164	2	0
+P	818	jialebi	142	200	2	0
+P	818	jialebi	337	172	2	0
+P	818	jialebi	415	542	1	0
+P	818	jialebi	309	600	1	0
+P	818	jialebi	475	470	1	0
+F	819	R	1	Bayside Wreckage
+P	819	jialebi	1068	270	2	1
+P	819	jialebi	402	1120	2	1
+P	819	jialebi	585	1149	2	1
+P	819	jialebi	745	814	2	1
+P	819	jialebi	773	976	2	1
+P	819	jialebi	701	1080	1	1
+P	819	jialebi	507	848	1	1
+P	819	jialebi	595	821	1	1
+F	820	R	1	Bayside Wreckage
+P	820	jialebi	571	834	1	1
+P	820	jialebi	417	948	1	1
+P	820	jialebi	402	1057	1	1
+P	820	jialebi	479	1187	1	1
+P	820	jialebi	713	1109	1	1
+F	821	D	70	Hell Skeleton A
+P	821	jialebi	206	825	34	0
+P	821	jialebi	162	840	2	0
+P	821	jialebi	164	794	1	0
+F	822	D	70	Hell Skeleton B
+P	822	jialebi	191	825	25	0
+P	822	jialebi	225	863	2	0
+P	822	jialebi	224	793	2	0
+P	822	jialebi	157	855	2	0
+F	823	D	70	Hell Mummy A
+P	823	jialebi	93	864	15	0
+P	823	jialebi	50	816	11	0
+P	823	jialebi	113	811	3	0
+P	823	jialebi	43	861	1	0
+F	824	D	70	Hell Mummy B
+P	824	jialebi	100	809	11	0
+P	824	jialebi	53	807	7	0
+P	824	jialebi	115	855	2	0
+F	825	D	75	Hell Corpse A
+P	825	jialebi	87	954	22	0
+P	825	jialebi	42	919	5	0
+P	825	jialebi	39	973	2	0
+P	825	jialebi	823	945	1	0
+P	825	jialebi	114	910	1	0
+F	826	D	75	Hell Corpse B
+P	826	jialebi	86	945	23	0
+P	826	jialebi	39	912	2	0
+P	826	jialebi	71	9382	1	1
+P	826	jialebi	45	9582	1	1
+P	826	jialebi	72	9782	1	1
+P	826	jialebi	70	822	1	0
+P	826	jialebi	60	982	1	0
+F	888	R	1	Defoliate Pine
+P	888	garner	2177	2663	2	0
+P	888	garner	2225	2643	2	0
+P	888	garner	2146	2794	1	0
+P	888	garner	2128	2745	1	0
+P	888	garner	2144	2695	1	0
+F	898	R	1	Iron Ore
+P	898	darkblue	1164	400	3	0
+P	898	darkblue	1180	322	2	0
+P	898	darkblue	1209	401	1	0
+P	898	darkblue	1224	347	1	0
+F	902	R	5	Gold Ore
+P	902	puzzleworld	23	149	1	0
+P	902	puzzleworld	219	18	1	0
+P	902	puzzleworld	354	37	1	0
+P	902	puzzleworld	464	342	1	0
+P	902	puzzleworld	391	425	1	0
+P	902	darkswamp	180	185	2	0
+P	902	darkswamp	106	270	1	0
+P	902	darkswamp	156	306	1	0
+P	902	darkswamp	245	311	1	0
+F	989	D	100	Bloodwing Angel
+P	989	hell5	187	91	14	0
+P	989	hell5	140	103	7	0
+P	989	hell5	94	103	7	0
+P	989	hell5	217	125	1	0
+F	990	D	100	Black Devious Angel
+P	990	hell5	194	96	7	0
+P	990	hell5	54	112	7	0
+P	990	hell5	101	112	7	0
+P	990	hell5	147	112	1	0
+F	991	D	100	Death Squirty
+P	991	hell5	202	102	9	0
+F	992	D	100	Death Squirdy
+P	992	hell5	195	108	9	0
+F	1082	D	90	King Tortoise
+P	1082	winterland	258	1350	40	0
+P	1082	winterland	487	1033	30	0
+P	1082	winterland	471	1087	25	0
+P	1082	winterland	499	1134	20	0
+P	1082	winterland	327	1414	15	0
+P	1082	winterland	771	914	13	0
+P	1082	winterland	486	1182	10	0
+P	1082	winterland	460	1235	10	0
+F	1083	D	92	Stone Dragon
+P	1083	winterland	258	1350	35	0
+P	1083	winterland	383	1510	35	0
+P	1083	winterland	354	1626	35	0
+P	1083	winterland	343	1461	30	0
+P	1083	winterland	379	1563	25	0
+P	1083	winterland	327	1414	20	0
+P	1083	winterland	486	1182	10	0
+P	1083	winterland	460	1235	10	0
+F	1084	D	94	Red Stone
+P	1084	winterland	795	1080	45	0
+P	1084	winterland	374	1286	35	0
+P	1084	winterland	763	958	33	0
+P	1084	winterland	547	1273	25	0
+P	1084	winterland	787	1013	15	0
+P	1084	winterland	726	1098	15	0
+P	1084	winterland	556	1198	7	0
+P	1084	winterland	619	1254	5	0
+F	1085	D	95	Violent Bear
+P	1085	winterland	795	1080	35	0
+P	1085	winterland	687	1341	35	0
+P	1085	winterland	599	1598	30	0
+P	1085	winterland	698	1141	20	0
+P	1085	winterland	666	1217	20	0
+P	1085	winterland	847	1345	20	0
+P	1085	winterland	819	1394	20	0
+P	1085	winterland	579	1486	20	0
+F	1086	D	96	Soul Killer
+P	1086	winterland	947	1138	60	0
+P	1086	winterland	967	1218	45	0
+P	1086	winterland	925	1285	45	0
+P	1086	winterland	599	1598	30	0
+P	1086	winterland	847	1345	25	0
+P	1086	winterland	783	1430	20	0
+P	1086	winterland	547	1666	20	0
+P	1086	winterland	819	1394	15	0
+F	1087	D	98	Royal Beast
+P	1087	winterland	603	616	50	0
+P	1087	winterland	534	642	45	0
+P	1087	winterland	643	462	38	0
+P	1087	winterland	707	434	15	0
+P	1087	winterland	675	682	10	0
+P	1087	winterland	575	758	3	0
+F	1088	D	99	Half-beast Man
+P	1088	winterland	970	498	25	0
+P	1088	winterland	822	578	10	0
+P	1088	winterland	890	578	10	0
+P	1088	winterland	991	550	8	0
+P	1088	winterland	808	490	5	0
+P	1088	winterland	766	562	5	0
+P	1088	winterland	1027	583	5	0
+F	1089	D	100	Frost Chimera
+P	1089	winterland	339	462	25	0
+P	1089	winterland	455	609	25	0
+P	1089	winterland	431	561	23	0
+P	1089	winterland	534	642	23	0
+P	1089	winterland	451	329	20	0
+P	1089	winterland	339	522	18	0
+P	1089	winterland	404	428	10	0
+F	1090	D	102	Snow Leopard
+P	1090	winterland	947	170	40	0
+P	1090	winterland	550	445	35	0
+P	1090	winterland	1027	401	35	0
+P	1090	winterland	666	313	30	0
+P	1090	winterland	670	361	25	0
+P	1090	winterland	643	462	20	0
+P	1090	winterland	875	178	20	0
+P	1090	winterland	919	417	20	0
+F	1091	D	103	Pumpkin General
+P	1091	winterland	451	329	100	0
+P	1091	winterland	500	408	50	0
+P	1091	winterland	1207	221	50	0
+P	1091	winterland	1107	302	50	0
+P	1091	winterland	550	445	35	0
+P	1091	winterland	591	219	35	0
+P	1091	winterland	1252	143	35	0
+P	1091	winterland	1147	130	30	0
+F	1092	D	103	Blooding Warrior
+P	1092	winterland	947	170	40	0
+P	1092	winterland	1147	130	30	0
+P	1092	winterland	1024	67	25	0
+P	1092	winterland	875	178	20	0
+P	1092	winterland	1031	218	15	0
+F	1093	D	104	Icy Dragon
+P	1093	winterland	1599	554	22	0
+P	1093	winterland	1859	1242	21	0
+P	1093	winterland	1519	359	20	0
+P	1093	winterland	1527	414	18	0
+P	1093	winterland	1751	1275	18	0
+P	1093	winterland	1492	475	15	0
+P	1093	winterland	1632	1266	8	0
+P	1093	winterland	1811	1258	6	0
+F	1094	D	105	Crazy Snow Demon
+P	1094	winterland	1599	554	22	0
+P	1094	winterland	1892	565	20	0
+P	1094	winterland	1363	1265	20	0
+P	1094	winterland	1547	1275	13	0
+P	1094	winterland	1971	522	8	0
+P	1094	winterland	1632	1266	8	0
+P	1094	winterland	1739	398	7	0
+P	1094	winterland	1655	352	7	0
+F	1095	D	106	Sword Demon
+P	1095	winterland	1619	1182	58	0
+P	1095	winterland	1599	554	22	0
+P	1095	winterland	1643	698	17	0
+P	1095	winterland	1492	475	15	0
+P	1095	winterland	1685	1122	12	0
+P	1095	winterland	1872	613	12	0
+P	1095	winterland	1892	565	10	0
+P	1095	winterland	1547	626	10	0
+F	1097	D	109	Demonic Soul
+P	1097	winterland	1863	771	40	0
+P	1097	winterland	1880	827	40	0
+P	1097	winterland	1863	893	30	0
+F	1098	D	110	Nightmare
+P	1098	winterland	1835	1015	37	0
+P	1098	winterland	1919	963	35	0
+P	1098	winterland	1863	893	20	0
+P	1098	winterland	1755	1077	17	0
+P	1098	winterland	1685	1122	12	0
+P	1098	winterland	1527	1015	5	0
+P	1098	winterland	1967	1082	5	0
+P	1098	winterland	2007	1154	5	0
+F	1099	D	96	Stone Dragon Lord
+P	1099	winterland	456	1332	1	0
+F	1100	D	105	Evil Snow Leopard
+P	1100	winterland	1104	358	1	0
+F	1101	D	110	Icy Soul Lord
+P	1101	winterland	1595	687	1	0
+F	1102	D	109	Arctic Spirit
+P	1102	mjing1	248	446	43	0
+P	1102	mjing1	367	446	10	0
+P	1102	mjing1	243	506	10	0
+P	1102	mjing1	127	429	5	0
+F	1103	D	102	Swift Snow Leopard
+P	1103	mjing1	298	322	35	0
+P	1103	mjing1	224	301	25	0
+P	1103	mjing1	371	306	24	0
+P	1103	mjing1	247	163	10	0
+P	1103	mjing1	347	146	7	0
+P	1103	mjing1	296	226	7	0
+P	1103	mjing1	384	226	5	0
+P	1103	mjing1	351	191	3	0
+F	1105	D	130	Firm Guard
+P	1105	mjing1	187	102	1	0
+F	1106	D	94	Crimson Golem
+P	1106	mjing2	248	446	43	0
+P	1106	mjing2	367	446	10	0
+P	1106	mjing2	243	506	10	0
+P	1106	mjing2	127	429	5	0
+F	1107	D	106	Icy Soul
+P	1107	mjing2	298	322	35	0
+P	1107	mjing2	224	301	25	0
+P	1107	mjing2	371	306	24	0
+P	1107	mjing2	247	163	10	0
+P	1107	mjing2	347	146	7	0
+P	1107	mjing2	296	226	7	0
+P	1107	mjing2	384	226	5	0
+P	1107	mjing2	351	191	3	0
+F	1108	D	92	Evil Stone Dragon
+P	1108	mjing2	131	179	25	0
+P	1108	mjing2	244	61	20	0
+P	1108	mjing2	283	98	15	0
+P	1108	mjing2	95	289	15	0
+P	1108	mjing2	95	414	15	0
+P	1108	mjing2	247	163	10	0
+P	1108	mjing2	82	357	10	0
+P	1108	mjing2	347	146	7	0
+F	1109	D	135	Fury Kara
+P	1109	mjing2	187	102	1	0
+F	1110	D	96	Spirit Killer
+P	1110	mjing3	196	142	32	0
+P	1110	mjing3	248	198	25	0
+P	1110	mjing3	92	165	20	0
+P	1110	mjing3	320	298	15	0
+P	1110	mjing3	148	293	10	0
+P	1110	mjing3	311	141	10	0
+P	1110	mjing3	100	314	8	0
+P	1110	mjing3	99	105	5	0
+F	1111	D	105	Bloodwing Angel
+P	1111	mjing3	136	434	25	0
+P	1111	mjing3	248	198	20	0
+P	1111	mjing3	242	405	13	0
+P	1111	mjing3	148	293	10	0
+P	1111	mjing3	253	485	8	0
+P	1111	mjing3	100	314	8	0
+P	1111	mjing3	195	305	7	0
+P	1111	mjing3	152	502	5	0
+F	1112	D	110	Sleepless Demon
+P	1112	mjing3	292	463	37	0
+P	1112	mjing3	359	167	25	0
+P	1112	mjing3	388	282	20	0
+P	1112	mjing3	336	427	20	0
+P	1112	mjing3	320	298	15	0
+P	1112	mjing3	242	405	12	0
+P	1112	mjing3	311	141	10	0
+P	1112	mjing3	380	358	10	0
+F	1113	D	130	Vicious Relic Protector
+P	1113	mjing3	252	459	1	0
+F	1116	D	110	Mystic Black Devious Angel
+P	1116	mjing4	292	463	37	0
+P	1116	mjing4	359	167	25	0
+P	1116	mjing4	388	282	20	0
+P	1116	mjing4	336	427	20	0
+P	1116	mjing4	320	298	15	0
+P	1116	mjing4	242	405	12	0
+P	1116	mjing4	311	141	10	0
+P	1116	mjing4	380	358	10	0
+F	1117	D	135	Morpheus Abyss Demon
+P	1117	mjing4	252	459	1	0
+F	1118	D	110	Aurora Area Chest
+P	1118	mjing1	248	446	4	0
+P	1118	mjing1	298	322	3	0
+P	1118	mjing1	371	306	3	0
+P	1118	mjing1	244	61	2	0
+P	1118	mjing1	131	179	2	0
+P	1118	mjing1	247	163	2	0
+P	1118	mjing1	283	98	2	0
+P	1118	mjing1	347	146	2	0
+P	1118	mjing2	248	446	4	0
+P	1118	mjing2	298	322	3	0
+P	1118	mjing2	371	306	3	0
+P	1118	mjing2	244	61	2	0
+P	1118	mjing2	131	179	2	0
+P	1118	mjing2	247	163	2	0
+P	1118	mjing2	283	98	2	0
+P	1118	mjing2	347	146	2	0
+F	100000	C	0	Missing Tool Box
+P	100000	garner	1593	2753	2	0
+P	100000	garner	1633	2650	1	0
+F	100001	C	0	Missing Tool Box
+P	100001	garner	1544	2705	3	0
+F	100002	C	0	Missing Tool Box
+P	100002	garner	1570	2679	2	0
+P	100002	garner	1637	2778	1	0
+F	100003	C	0	Unknown Barrel
+P	100003	garner	2217	2546	1	0
+F	100004	C	0	Fearsome Tortoise Lair
+P	100004	garner	911	2635	2	0
+P	100004	garner	971	2665	1	0
+F	100005	C	0	Grassland Tortoise Lair
+P	100005	garner	1145	3142	2	0
+P	100005	garner	1214	3151	1	0
+P	100005	garner	1228	3107	1	0
+P	100005	garner	1155	3087	1	0
+P	100005	garner	1206	3050	1	0
+F	100006	C	0	Lucky Magical Stone
+P	100006	garner	1098	2572	3	0
+F	100007	C	0	Owlie Lair
+P	100007	garner	1263	2960	2	0
+P	100007	garner	1268	3060	1	0
+F	100008	C	0	Barbaric Bee Hive
+P	100008	garner	1544	3133	1	0
+P	100008	garner	1568	3183	1	0
+P	100008	garner	1615	3158	1	0
+F	100009	C	0	Forsaken Fearsome Tortoise Lair
+P	100009	garner	883	2572	1	0
+P	100009	garner	991	2652	1	0
+P	100009	garner	1024	2516	1	0
+F	100010	C	0	Money Chest of the Bandits
+P	100010	garner	1025	3061	1	0
+F	100011	C	0	Expensive Herbs
+P	100011	garner	1323	2641	1	0
+P	100011	garner	1264	2662	1	0
+P	100011	garner	1203	2620	1	0
+F	100012	C	0	Lizard Lair
+P	100012	garner	685	2634	1	0
+P	100012	garner	683	2706	1	0
+P	100012	garner	734	2681	1	0
+F	100013	C	0	Snow Crystal
+P	100013	darkblue	865	595	2	0
+P	100013	darkblue	950	557	1	0
+P	100013	darkblue	989	587	1	0
+F	100014	C	0	Sword in Stone
+P	100014	darkblue	2168	602	1	0
+F	100015	C	0	Fungus Spore
+P	100015	magicsea	1299	3418	1	0
+P	100015	magicsea	1238	3428	1	0
+P	100015	magicsea	1278	3467	1	0
+F	100016	C	0	Stolen Chest
+P	100016	magicsea	650	3319	1	0
+F	100017	C	0	Money Box
+P	100017	magicsea	1066	2955	1	0
+S	15	243	4
+S	118	74	2500
+S	154	734	7042
+S	156	735	6711
+S	158	736	6535
+S	165	748	2500
+S	165	761	2500
+S	176	818	1200
+S	178	818	500
+S	271	796	3508
+S	271	1109	1000
+S	271	1117	1000
+S	271	805	500
+S	271	807	500
+S	271	815	500
+S	295	141	5
+S	295	274	5
+S	376	66	40
+S	466	184	50
+S	481	238	40
+S	511	119	40
+S	541	48	50
+S	1201	584	2801
+S	1201	1084	500
+S	1234	617	2702
+S	1239	622	3508
+S	1239	1087	2500
+S	1255	638	900
+S	1260	643	2702
+S	1291	583	3508
+S	1292	584	2702
+S	1295	587	3003
+S	1296	588	2304
+S	1346	638	3508
+S	1350	642	1945
+S	1351	643	3508
+S	1358	651	1594
+S	1362	655	2801
+S	1365	660	3003
+S	1478	462	1250
+S	1478	461	1000
+S	1503	800	3003
+S	1503	1105	3003
+S	1503	1113	3003
+S	1503	819	2000
+S	1573	75	3003
+S	1574	185	4608
+S	1579	185	1901
+S	1584	247	1000
+S	1584	514	1000
+S	1584	86	800
+S	1584	132	800
+S	1584	194	500
+S	1595	104	1100
+S	1595	203	1100
+S	1597	215	3300
+S	1597	217	3300
+S	1597	218	3300
+S	1597	220	3300
+S	1597	216	2500
+S	1608	102	1300
+S	1608	193	1300
+S	1608	100	900
+S	1608	504	900
+S	1608	142	700
+S	1608	298	700
+S	1608	238	400
+S	1614	39	3300
+S	1614	186	900
+S	1620	103	4201
+S	1620	32	1200
+S	1620	128	1200
+S	1620	139	1100
+S	1620	189	1000
+S	1620	51	800
+S	1620	224	600
+S	1626	813	4000
+S	1626	817	4000
+S	1626	521	1000
+S	1626	541	900
+S	1626	506	800
+S	1626	546	800
+S	1626	549	800
+S	1632	201	400
+S	1632	519	400
+S	1632	270	100
+S	1632	516	100
+S	1635	508	300
+S	1635	563	300
+S	1635	196	200
+S	1635	205	200
+S	1635	539	200
+S	1635	244	100
+S	1635	248	100
+S	1638	797	1200
+S	1638	736	1000
+S	1638	543	500
+S	1638	812	500
+S	1638	813	500
+S	1638	814	500
+S	1638	567	400
+S	1638	547	300
+S	1638	518	200
+S	1638	107	100
+S	1638	194	100
+S	1638	250	100
+S	1638	545	100
+S	1641	79	700
+S	1641	800	500
+S	1641	806	500
+S	1641	809	500
+S	1641	816	500
+S	1641	53	400
+S	1641	261	400
+S	1641	570	400
+S	1641	562	300
+S	1641	513	200
+S	1644	568	600
+S	1644	787	600
+S	1644	1093	500
+S	1644	565	400
+S	1644	66	300
+S	1644	515	200
+S	1648	188	3205
+S	1648	251	1501
+S	1648	213	1000
+S	1648	229	900
+S	1648	233	900
+S	1648	265	900
+S	1648	277	753
+S	1648	132	200
+S	1649	214	1100
+S	1649	229	1000
+S	1649	199	900
+S	1649	257	900
+S	1649	134	700
+S	1649	213	700
+S	1649	292	600
+S	1650	93	600
+S	1650	222	600
+S	1650	51	300
+S	1678	125	1801
+S	1681	97	900
+S	1681	238	900
+S	1681	298	900
+S	1681	240	800
+S	1690	71	2304
+S	1691	96	5000
+S	1691	294	800
+S	1692	95	2202
+S	1692	43	1300
+S	1704	70	4901
+S	1704	234	2702
+S	1705	69	4739
+S	1705	70	2403
+S	1725	184	5524
+S	1757	241	1400
+S	1774	187	800
+S	1777	188	2403
+S	1777	103	1901
+S	1777	237	1300
+S	1777	144	800
+S	1777	145	800
+S	1777	293	800
+S	1777	235	700
+S	1777	232	600
+S	1777	257	500
+S	1777	214	300
+S	1777	228	300
+S	1779	239	2100
+S	1779	247	2100
+S	1779	255	1200
+S	1779	133	1027
+S	1779	54	1000
+S	1779	88	1000
+S	1779	94	1000
+S	1779	144	1000
+S	1779	145	1000
+S	1779	293	1000
+S	1779	297	936
+S	1779	49	900
+S	1779	104	900
+S	1779	295	900
+S	1779	70	800
+S	1779	76	800
+S	1779	234	800
+S	1779	126	700
+S	1779	141	700
+S	1779	206	700
+S	1779	130	600
+S	1779	228	600
+S	1779	45	500
+S	1779	128	400
+S	1779	139	400
+S	1779	134	300
+S	1779	125	200
+S	1779	258	200
+S	1779	131	100
+S	1779	227	100
+S	1779	237	100
+S	1783	568	310
+S	1783	68	290
+S	1783	65	280
+S	1783	263	280
+S	1787	812	4000
+S	1787	814	4000
+S	1787	816	4000
+S	1787	820	2000
+S	1787	232	700
+S	1787	520	500
+S	1787	607	500
+S	1787	55	400
+S	1787	53	300
+S	1787	616	300
+S	1787	197	200
+S	1787	578	200
+S	1788	590	500
+S	1788	621	500
+S	1788	91	300
+S	1788	635	300
+S	1788	579	200
+S	1789	819	1200
+S	1789	58	1100
+S	1789	299	1100
+S	1789	266	700
+S	1789	569	600
+S	1789	566	500
+S	1789	591	500
+S	1789	639	500
+S	1789	65	400
+S	1789	552	400
+S	1789	198	300
+S	1789	617	300
+S	1789	204	200
+S	1789	598	200
+S	1790	625	500
+S	1790	640	500
+S	1790	59	300
+S	1790	636	300
+S	1790	599	200
+S	1791	641	500
+S	1791	661	500
+S	1791	651	300
+S	1791	92	200
+S	1791	614	200
+S	1792	797	4000
+S	1792	800	3003
+S	1792	819	1200
+S	1792	67	500
+S	1792	627	500
+S	1792	642	500
+S	1792	68	300
+S	1792	202	300
+S	1792	233	300
+S	1792	580	300
+S	1792	58	200
+S	1792	633	200
+S	1793	608	500
+S	1793	643	500
+S	1793	600	300
+S	1793	242	200
+S	1793	572	200
+S	1804	44	500
+S	1804	595	300
+S	1805	577	500
+S	1805	613	300
+S	1839	69	3508
+S	1839	232	3508
+S	1840	70	3508
+S	1840	233	900
+S	1841	93	1400
+S	1844	119	1801
+S	1844	135	1000
+S	1864	761	2000
+S	2384	817	1250
+S	2386	817	4000
+S	2386	799	2000
+S	2386	808	2000
+S	2386	818	2000
+S	2387	807	10000
+S	2388	812	300
+S	2389	813	300
+S	2390	808	300
+S	2391	808	300
+S	2392	817	300
+S	2393	800	300
+S	2394	799	300
+S	2395	799	300
+S	2408	812	2000
+S	2409	813	2000
+S	2410	808	2000
+S	2411	808	2000
+S	2412	817	2000
+S	2413	814	10000
+S	2414	816	10000
+S	2415	814	2000
+S	2416	816	1000
+S	2417	815	10000
+S	2419	809	4000
+S	2419	806	2801
+S	2419	797	1200
+S	2427	806	10000
+S	2428	805	10000
+S	2429	815	10000
+S	2438	806	3802
+S	2438	809	3802
+S	2438	814	3802
+S	2438	797	2000
+S	2438	816	2000
+S	2441	807	10000
+S	2444	818	3333
+S	2463	806	2
+S	2468	814	2
+S	2468	822	1
+S	2469	797	2
+S	2469	825	1
+S	2470	800	2
+S	2474	816	2
+S	2474	824	1
+S	2478	813	2
+S	2484	812	2
+S	2484	821	1
+S	2487	808	2
+S	2487	823	1
+S	3116	75	2500
+S	3116	215	2500
+S	3116	216	2500
+S	3116	217	2500
+S	3116	218	2500
+S	3116	220	2500
+S	3116	819	2000
+S	3116	595	900
+S	3116	613	900
+S	3116	575	800
+S	3116	32	400
+S	3116	103	400
+S	3116	136	100
+S	3117	95	1400
+S	3117	62	1000
+S	3117	71	900
+S	3117	127	900
+S	3117	294	900
+S	3117	96	700
+S	3117	49	500
+S	3117	69	500
+S	3117	203	500
+S	3117	140	100
+S	3118	184	1801
+S	3121	819	2000
+S	3121	53	1000
+S	3121	79	1000
+S	3122	86	600
+S	3122	516	600
+S	3122	579	600
+S	3122	597	600
+S	3122	271	500
+S	3122	500	500
+S	3122	577	500
+S	3122	578	500
+S	3122	800	200
+S	3122	813	200
+S	3129	62	1501
+S	3129	60	1200
+S	3129	85	1200
+S	3129	75	500
+S	3129	222	200
+S	3131	224	1300
+S	3131	43	500
+S	3131	189	400
+S	3134	539	400
+S	3134	602	400
+S	3134	267	300
+S	3134	506	300
+S	3134	538	300
+S	3134	593	300
+S	3134	594	300
+S	3134	620	300
+S	3136	130	700
+S	3136	83	400
+S	3136	38	300
+S	3136	284	300
+S	3136	574	300
+S	3136	658	300
+S	3136	196	200
+S	3136	515	200
+S	3136	573	200
+S	3136	637	200
+S	3141	241	900
+S	3141	1088	500
+S	3141	1100	500
+S	3141	94	300
+S	3143	819	2000
+S	3143	591	900
+S	3143	657	900
+S	3143	520	800
+S	3143	588	800
+S	3143	590	800
+S	3143	607	800
+S	3143	628	800
+S	3143	629	800
+S	3143	640	800
+S	3143	205	700
+S	3143	547	700
+S	3143	605	700
+S	3143	989	700
+S	3143	990	700
+S	3143	991	700
+S	3143	992	700
+S	3143	1111	700
+S	3143	1116	700
+S	3143	68	600
+S	3143	202	600
+S	3143	567	600
+S	3143	522	500
+S	3143	52	100
+S	3143	66	100
+S	3143	604	100
+S	3143	666	100
+S	3147	292	1501
+S	3147	290	1400
+S	3147	141	1200
+S	3147	291	1200
+S	3147	97	1000
+S	3147	298	1000
+S	3147	39	900
+S	3147	299	800
+S	3147	266	600
+S	3361	603	400
+S	3361	38	300
+S	3361	515	300
+S	3361	248	100
+S	3362	648	300
+S	3362	644	150
+S	3363	227	200
+S	3363	214	50
+S	3366	1097	2500
+S	3366	1102	2500
+S	3366	734	500
+S	3366	202	260
+S	3366	571	210
+S	3366	546	190
+S	3366	520	130
+S	3366	52	100
+S	3366	521	80
+S	3366	601	70
+S	3366	562	50
+S	3366	564	50
+S	3367	649	310
+S	3367	653	310
+S	3367	289	300
+S	3367	528	270
+S	3367	522	260
+S	3367	242	200
+S	3367	570	120
+S	3372	235	3401
+S	3380	105	1200
+S	3380	106	1200
+S	3380	91	200
+S	3380	552	120
+S	3380	551	110
+S	3433	707	3003
+S	3433	708	3003
+S	3433	679	1000
+S	3433	709	500
+S	3433	711	500
+S	3433	716	500
+S	3434	686	6535
+S	3435	689	6535
+S	3436	687	6535
+S	3437	688	6535
+S	3443	697	6535
+S	3444	696	6535
+S	3445	698	6535
+S	3445	818	6535
+S	3790	145	7042
+S	3791	146	6711
+S	3792	291	6535
+S	3820	669	6535
+S	3821	670	6535
+S	3822	671	6535
+S	3827	679	6535
+S	3915	590	1298
+S	3915	591	1298
+S	3915	607	1298
+S	3915	608	1298
+S	3915	609	1298
+S	3915	625	1298
+S	3915	627	1298
+S	3915	628	1298
+S	3915	629	1298
+S	3915	644	1298
+S	3915	647	1298
+S	3915	648	1298
+S	3915	649	1298
+S	3915	653	1298
+S	3915	657	1298
+S	3915	661	1298
+S	3935	243	2100
+S	3963	213	5000
+S	3964	39	5000
+S	3964	292	5000
+S	3964	293	5000
+S	3968	237	5000
+S	3969	126	5000
+S	3970	229	10000
+S	3973	100000	10000
+S	3974	100001	10000
+S	3975	100002	10000
+S	3976	274	10000
+S	3977	100003	10000
+S	3979	106	10000
+S	3980	290	10000
+S	3982	98	5000
+S	3984	257	5000
+S	3989	888	10000
+S	4069	281	5000
+S	4070	98	5000
+S	4071	289	10000
+S	4073	100004	10000
+S	4073	277	5000
+S	4074	64	5000
+S	4075	85	5000
+S	4076	82	5000
+S	4077	189	5000
+S	4078	214	5000
+S	4079	94	5000
+S	4080	80	5000
+S	4081	253	5000
+S	4081	503	5000
+S	4081	695	5000
+S	4083	99	10000
+S	4084	243	500
+S	4085	100008	10000
+S	4086	100007	10000
+S	4087	100010	10000
+S	4088	85	3003
+S	4089	100005	10000
+S	4090	100011	10000
+S	4091	299	3003
+S	4092	100006	10000
+S	4093	100009	10000
+S	4094	100012	10000
+S	4095	62	3003
+S	4096	100	3003
+S	4097	43	3003
+S	4098	203	3003
+S	4099	100016	10000
+S	4100	100015	10000
+S	4101	100017	10000
+S	4102	83	3003
+S	4103	51	3003
+S	4104	130	3003
+S	4105	228	3003
+S	4106	100013	10000
+S	4107	143	3003
+S	4108	257	3003
+S	4109	100014	10000
+S	4140	92	3003
+S	4143	60	3003
+S	4145	270	500
+S	4219	145	500
+S	4219	146	500
+S	4219	291	500
+S	4230	89	10000
+S	4234	45	100
+S	4238	650	1000
+S	4238	573	500
+S	4238	574	500
+S	4245	68	500
+S	4246	567	500
+S	4247	669	1000
+S	4247	670	1000
+S	4247	671	1000
+S	4247	672	1000
+S	4255	54	3003
+S	4255	78	3003
+S	4260	187	3003
+S	4263	187	500
+S	4301	501	6
+S	4342	227	5524
+S	4347	224	5714
+S	4352	85	6369
+S	4362	269	5208
+S	4362	821	1200
+S	4362	822	1200
+S	4363	253	4901
+S	4364	225	6134
+S	4367	243	6410
+S	4368	204	6024
+S	4372	299	7246
+S	4377	293	6451
+S	4393	143	6451
+S	4415	62	1972
+S	4418	51	3508
+S	4419	258	3205
+S	4421	43	2100
+S	4426	227	3003
+S	4427	46	1700
+S	4428	228	2202
+S	4431	255	2906
+S	4432	224	2801
+S	4433	264	2304
+S	4435	76	800
+S	4436	251	2906
+S	4438	281	2227
+S	4439	102	2145
+S	4442	265	3508
+S	4442	1082	500
+S	4443	64	3508
+S	4446	98	2906
+S	4448	88	3003
+S	4450	253	3508
+S	4451	225	2403
+S	4453	1085	2500
+S	4453	259	2304
+S	4454	243	700
+S	4455	204	2500
+S	4455	1083	2500
+S	4455	1099	2500
+S	4455	1108	2500
+S	4456	268	3508
+S	4460	295	2906
+S	4464	293	2066
+S	4465	135	2028
+S	4466	134	2202
+S	4468	133	2304
+S	4469	136	2304
+S	4472	128	3205
+S	4473	127	1300
+S	4474	140	2604
+S	4475	294	3003
+S	4476	129	2801
+S	4478	200	2604
+S	4478	131	1400
+S	4481	138	2008
+S	4482	132	3003
+S	4490	31	6578
+S	4494	274	6410
+S	4495	211	6329
+S	4500	274	2127
+S	4503	229	2304
+S	4511	97	6410
+S	4526	78	5813
+S	4543	471	2500
+S	4543	207	1000
+S	4544	465	1000
+S	4545	898	5000
+S	4546	208	1000
+S	4546	209	1000
+S	4606	587	300
+S	4606	609	300
+S	4606	628	300
+S	4606	652	300
+S	4606	54	200
+S	4606	199	200
+S	4606	582	100
+S	4606	593	100
+S	4606	626	100
+S	4606	645	100
+S	4720	504	5524
+S	4730	514	5319
+S	4735	1091	7042
+S	4735	518	4201
+S	4738	522	5813
+S	4738	990	5813
+S	4738	991	5813
+S	4738	1111	5813
+S	4738	1116	5813
+S	4762	1095	7042
+S	4762	1101	7042
+S	4762	1107	7042
+S	4762	549	4807
+S	4763	989	7633
+S	4763	992	7633
+S	4782	52	5813
+S	4782	823	5813
+S	4782	824	5813
+S	4783	55	4739
+S	4789	202	5917
+S	4802	571	5714
+S	4804	86	7042
+S	4808	1094	7042
+S	4808	195	4504
+S	4809	37	5102
+S	4821	501	3105
+S	4822	502	2702
+S	4823	503	3508
+S	4824	504	3003
+S	4825	505	2202
+S	4825	800	300
+S	4825	902	100
+S	4826	506	2066
+S	4833	513	3508
+S	4834	514	3205
+S	4835	515	2155
+S	4836	516	1901
+S	4837	521	1945
+S	4838	517	3508
+S	4848	528	3508
+S	4850	530	2304
+S	4858	541	2304
+S	4861	194	2304
+S	4862	195	3508
+S	4862	1094	2500
+S	4879	565	900
+S	4883	41	1594
+S	4883	825	1594
+S	4884	42	3508
+S	4884	826	3508
+S	4886	52	2702
+S	4886	823	2702
+S	4886	824	2702
+S	4886	1088	2500
+S	4890	186	3508
+S	4893	202	2604
+S	4895	244	2702
+S	4907	271	3508
+S	4910	544	2604
+S	4911	270	3508
+S	4912	545	2257
+S	4914	248	3508
+S	4915	107	3508
+S	4916	272	2304
+S	4917	267	1782
+S	4918	284	2049
+S	4919	38	1310
+S	4920	196	2100
+S	4921	261	1700
+S	4922	666	1700
+S	4938	585	6369
+S	4957	604	6535
+S	4974	621	4201
+S	4976	623	5000
+S	6200	1099	10000
+S	6215	1095	500
+S	6217	1097	500
+S	6231	1105	8000
+S	6231	1118	800
+S	6236	1082	4000
+S	6237	1083	7042
+S	6237	1099	7042
+S	6237	1108	7042
+S	6238	1084	7042
+S	6238	1106	7042
+S	6239	1085	7042
+S	6240	1086	7042
+S	6240	1110	7042
+S	6241	1087	7042
+S	6242	1088	7042
+S	6243	1090	7042
+S	6243	1100	7042
+S	6243	1103	7042
+S	6244	1091	2500
+S	6247	1095	2500
+S	6247	1101	2500
+S	6247	1107	2500
+S	6248	1097	7042
+S	6248	1102	7042
+S	6249	1098	7042
+S	6249	1112	7042

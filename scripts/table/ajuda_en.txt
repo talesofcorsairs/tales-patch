@@ -37,6 +37,8 @@ What to do at each level:
 * {Alt+S}: skills
 * {Alt+A}: character stats
 * {Alt+Q}: Quest Log. Progress of each quest, rewards and {Find} / {Go there}, which walk you to the monster or place.
+* Each objective shows {where to find it}: monster, level, drop chance and coordinates. Click the blue ones to walk there.
+* {Gold pins} on the World Map (Alt+W) and minimap mark your quest targets. {Map} in the Quest Log opens the spot.
 ! If the place is on another map, the window tells you which one. Some story quests cannot be abandoned.
 * {Alt+W}: World Map
 * {Alt+R}: Radar
