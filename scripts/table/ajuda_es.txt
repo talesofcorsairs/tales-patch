@@ -32,7 +32,8 @@ Que hacer en cada nivel:
 * {Alt+E}: inventario y equipo
 * {Alt+S}: habilidades
 * {Alt+A}: atributos del personaje
-* {Alt+Q}: misiones
+* {Alt+Q}: Quest Log. Progreso de cada mision, premios y {Find} / {Go there}, que te llevan al monstruo o al lugar.
+! Si el lugar esta en otro mapa, la ventana te dice cual. Algunas misiones de historia no se pueden abandonar.
 * {Alt+W}: Mapa Mundi
 * {Alt+R}: Radar
 * {Alt+C}: gremio

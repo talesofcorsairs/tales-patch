@@ -86,6 +86,9 @@ texture/ui/corsairs/btnAbandonar.tga
 texture/ui/corsairs/btnAbandonar.wsd
 texture/ui/corsairs/missoes.png
 texture/ui/corsairs/missoes.wsd
+texture/ui/corsairs/missoes_monstros.png
+texture/ui/corsairs/missoes_monstros.wsd
+texture/ui/corsairs/missoes_monstros.txt
 scripts/lua/forms/minimap.bin
 scripts/lua/forms/minimap.clu
 texture/ui/corsairs/minimapa.png
