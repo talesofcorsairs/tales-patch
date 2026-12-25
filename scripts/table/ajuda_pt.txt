@@ -234,6 +234,7 @@ Apparel sao roupas de aparencia do IMP Mall e dos Apparel Chests.
 =stall|Barraca e Market||
 * Abra uma {barraca} para vender itens. Ela continua vendendo com voce offline.
 * O {Market} mostra todas as barracas, com categorias, favoritos, preco medio e provador.
+* {Golden Stall}: pague 500.000 de ouro uma vez e todos os personagens da conta tem para sempre. Placa dourada e topo do Market.
 * {Buy orders} (Market): peca qualquer item trocavel, diga o seu preco e receba quando alguem vender, mesmo offline. Sem taxa.
 * O seu ouro fica guardado no servidor; cancele quando quiser e ele volta inteiro. Ate {5 pedidos}, abertos por {7 dias}.
 * Em equips, fadas e gemas, escolha o minimo de soquetes, forja ou nivel. Voce recebe a peca exata que foi vendida.

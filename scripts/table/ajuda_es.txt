@@ -234,6 +234,7 @@ Los apparel son ropas de apariencia del IMP Mall y de los Apparel Chests.
 =stall|Puesto y Market||
 * Abre un {puesto} para vender objetos. Sigue vendiendo aunque estes desconectado.
 * El {Market} muestra todos los puestos, con categorias, favoritos, precio medio y probador.
+* {Golden Stall}: paga 500.000 de oro una vez y todos los personajes de la cuenta la tienen para siempre. Cartel dorado y arriba en el Market.
 * {Buy orders} (Market): pide cualquier objeto comerciable, pon tu precio y recibelo cuando alguien te lo venda, aunque estes desconectado. Sin comision.
 * El servidor guarda tu oro; cancela cuando quieras y vuelve entero. Hasta {5 pedidos}, abiertos por {7 dias}.
 * En equipo, hadas y gemas, elige el minimo de ranuras, forja o nivel. Recibes la pieza exacta que se vendio.
