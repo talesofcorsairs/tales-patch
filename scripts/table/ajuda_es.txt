@@ -5,7 +5,7 @@
 =welcome|Bienvenido a bordo||
 Bienvenido a {Tales of Corsairs}! Esta ventana explica como funciona todo en este servidor. Elige un tema a la izquierda o escribe una palabra en la busqueda.
 * Abre siempre el juego por el {launcher}: descarga la version mas nueva antes de jugar.
-* Rates: {EXP 2x}, y cada miembro extra del grupo suma {+50% de EXP}.
+* Rates: {EXP 2x}, y cada miembro extra del grupo suma {+37,5% de EXP}.
 * Los horarios del juego son de Brasilia (UTC-3), el mismo reloj que aparece bajo el minimapa.
 * Dudas? Pregunta en el canal {#help} de nuestro Discord, en ingles, espanol o portugues.
 ! Pulsa {Alt+H} cuando quieras para abrir esta ventana de nuevo.
@@ -158,7 +158,7 @@ Los portales abren cada {3 horas} (00:00, 03:00, 06:00...) y quedan abiertos 1 h
 * Cada 5 pisos rompes 1 de 3 barriles y ganas una {reliquia} hasta el final del descenso. Cada 10 pisos queda un {ancla} en cuanto cae el guardian: tu proximo descenso de la semana empieza ahi, aunque caigas despues.
 * Cada lunes cambian las {corrientes}: dos reglas de la semana (mas vida, mas dano, menos tiempo...).
 * Premios: {50 de reputacion} cada 5 pisos nuevos en la semana y {300} en tu primera victoria de la semana en el piso 50. Los records y victorias salen en el juego y en Discord.
-* Cada {guardian} suelta en el suelo un premio solo tuyo, una vez por semana en cada piso 10/20/30/40/50: gemas, oro directo a tu bolsa, Fairy Box, Strengthening o Hi-Amplifier, y {1%} de Refining Gem. Solo tu recoges el tuyo durante 10 minutos. El Mob Info del guardian muestra el premio.
+* Cada {guardian} suelta en el suelo un premio solo tuyo, una vez por semana en cada piso 10/20/30/40/50: gemas, oro directo a tu bolsa, Fairy Box, Strengthening o Hi-Amplifier, {1%} de Refining Gem y {1%} de Mount Chest. Solo tu recoges el tuyo durante 10 minutos. El Mob Info del guardian muestra el premio.
 * {Top 3 de la semana} (piso 10 o mas): titulo por 7 dias, desde el lunes. En empate gana el descenso mas rapido, contando solo los que empiezan en el piso 1: usa {Dive from depth 1} con Morwen, tu ancla sigue guardada.
 * Logros en el {Captain's Journal} (Alt+J) en los pisos {10}, {25} y {50}, con titulos permanentes.
 * Sin grupo? {Find a crew} con Morwen pone tu nombre en un tablero por 30 minutos y muestra quien busca y puede bajar contigo.
@@ -222,6 +222,14 @@ Los apparel son ropas de apariencia del IMP Mall y de los Apparel Chests.
 * El {Apparel Fusion} (100%) pone la apariencia del apparel en tu equipo y mantiene sus atributos.
 * Registra los sets en el {Wardrobe} para tener bonos en la cuenta.
 
+=mounts|Monturas y Auras||
+* {16 monturas}: pon una en la casilla {Mount} del inventario (Alt+E) para montarla. Todas dan lo mismo: defensa +50, recuperacion de HP y SP +8 y velocidad +20. Solo cambia la apariencia.
+* {Mount Chest}: una montura al azar, 6,25% cada una. En el {IMP Mall} (150 IMPs) o {1%} de drop de los guardianes de The Maelstrom.
+* {5 auras}: pon una en la casilla {Aura}, debajo de la montura. Solo visual, sin atributos. Funciona junto con alas y montura.
+* {Aura Chest}: un aura al azar, 20% cada una. En el {IMP Mall} (60 IMPs) o en el {Award Center} del sitio (930 creditos).
+* Al montar, los efectos grandes del arma forjada se ocultan para no tapar la montura.
+! Las monturas no llevan gemas: no hace falta forjarlas.
+
 =mobinfo|Mob Info y drops||
 * Mira el {Mob Info} de un monstruo: que suelta y la probabilidad de cada objeto.
 * Los drops {legendarios} brillan en dorado, y todo el servidor recibe el aviso cuando alguien consigue uno.
@@ -241,7 +249,7 @@ Los apparel son ropas de apariencia del IMP Mall y de los Apparel Chests.
 * Para vender, abre {Items I have}; lo que compraste se retira en {My orders}.
 
 =mall|IMP Mall||
-* La tienda del juego para {IMPs}: apparel, alas, hadas, frutas y el Captain's Pass.
+* La tienda del juego para {IMPs}: apparel, alas, monturas, auras, hadas, frutas y el Captain's Pass.
 * Prueba la ropa en el {probador} antes de comprar.
 * Los IMPs vienen de donaciones y de algunos premios del Journal y de la Voyage.
 

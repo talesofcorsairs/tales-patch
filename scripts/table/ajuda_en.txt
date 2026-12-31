@@ -9,7 +9,7 @@
 =welcome|Welcome aboard||
 Welcome to {Tales of Corsairs}! This window explains how everything works on this server. Pick a topic on the left or type a word in the search box.
 * Always open the game through the {launcher}: it downloads the newest version before playing.
-* Rates: {EXP 2x}, and every extra party member adds {+50% EXP}.
+* Rates: {EXP 2x}, and every extra party member adds {+37.5% EXP}.
 * Times in the game are Brasilia time (UTC-3), the same clock shown under the minimap.
 * Questions? Ask in the {#help} channel on our Discord, in English, Spanish or Portuguese.
 ! Press {Alt+H} at any time to open this window again.
@@ -162,7 +162,7 @@ Portals open every {3 hours} (00:00, 03:00, 06:00...) and stay open for 1 hour. 
 * Every 5 floors you break 1 of 3 barrels for a {relic} until the dive ends. Every 10 floors you drop an {anchor} as soon as the guardian falls: your next dive that week starts there, even if you fall afterwards.
 * Every Monday the {currents} change: two rules for the week (more HP, more damage, less time...).
 * Rewards: {50 reputation} every 5 new floors in the week and {300} on your first win of the week at floor 50. New records and wins show in game and on Discord.
-* Each {guardian} drops a reward just for you, once a week on each floor 10/20/30/40/50: gems, gold straight to your bag, Fairy Box, Strengthening or Hi-Amplifier, and a {1%} Refining Gem. Only you can pick yours up for 10 minutes. The guardian's Mob Info shows the reward.
+* Each {guardian} drops a reward just for you, once a week on each floor 10/20/30/40/50: gems, gold straight to your bag, Fairy Box, Strengthening or Hi-Amplifier, a {1%} Refining Gem and a {1%} Mount Chest. Only you can pick yours up for 10 minutes. The guardian's Mob Info shows the reward.
 * {Top 3 of the week} (floor 10 or deeper): a title for 7 days, from Monday. Ties go to the fastest dive, counting only dives that start at floor 1: pick {Dive from depth 1} at Morwen, your anchor stays saved.
 * {Captain's Journal} (Alt+J) achievements at floors {10}, {25} and {50}, with permanent titles.
 * No crew? {Find a crew} at Morwen posts your name on a board for 30 minutes and shows who is looking and can dive with you.
@@ -226,6 +226,14 @@ Apparel are cosmetic outfits from the IMP Mall and the Apparel Chests.
 * {Apparel Fusion} (100%) puts the look of the apparel on your gear and keeps its stats.
 * Register sets in the {Wardrobe} for account bonuses.
 
+=mounts|Mounts and Auras||
+* {16 mounts}: put one in the {Mount} slot of your inventory (Alt+E) to ride it. All give the same bonus: defense +50, HP and SP recovery +8 and speed +20. Only the look changes.
+* {Mount Chest}: a random mount, 6.25% each. In the {IMP Mall} (150 IMPs) or a {1%} drop of the Maelstrom guardians.
+* {5 auras}: put one in the {Aura} slot, under the mount. Looks only, no stats. Works together with wings and a mount.
+* {Aura Chest}: a random aura, 20% each. In the {IMP Mall} (60 IMPs) or in the {Award Center} on the site (930 credits).
+* While you ride, the big effects of a forged weapon are hidden so they do not cover the mount.
+! Mounts cannot hold gems, so there is no need to forge them.
+
 =mobinfo|Mob Info and drops||
 * Check a monster's {Mob Info}: what it drops and the chance of each item.
 * {Legendary} drops glow gold, and the whole server is told when someone gets one.
@@ -245,7 +253,7 @@ Apparel are cosmetic outfits from the IMP Mall and the Apparel Chests.
 * To sell, open {Items I have}, then collect what you bought in {My orders}.
 
 =mall|IMP Mall||
-* The in-game shop for {IMPs}: apparel, wings, fairies, fruits and the Captain's Pass.
+* The in-game shop for {IMPs}: apparel, wings, mounts, auras, fairies, fruits and the Captain's Pass.
 * Try clothes in the {fitting room} before buying.
 * IMPs come from donations and some Journal and Voyage rewards.
 
