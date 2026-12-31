@@ -225,8 +225,8 @@ Los apparel son ropas de apariencia del IMP Mall y de los Apparel Chests.
 =mounts|Monturas y Auras||
 * {16 monturas}: pon una en la casilla {Mount} del inventario (Alt+E) para montarla. Todas dan lo mismo: defensa +50, recuperacion de HP y SP +8 y velocidad +20. Solo cambia la apariencia.
 * {Mount Chest}: una montura al azar, 6,25% cada una. En el {IMP Mall} (150 IMPs) o {1%} de drop de los guardianes de The Maelstrom.
-* {5 auras}: pon una en la casilla {Aura}, debajo de la montura. Solo visual, sin atributos. Funciona junto con alas y montura.
-* {Aura Chest}: un aura al azar, 20% cada una. En el {IMP Mall} (60 IMPs) o en el {Award Center} del sitio (930 creditos).
+* {20 auras}: pon una en la casilla {Aura}, debajo de la montura. Solo visual, sin atributos. Funciona junto con alas y montura.
+* {Aura Chest}: un aura al azar, 5% cada una. En el {IMP Mall} (60 IMPs) o en el {Award Center} del sitio (930 creditos).
 * Al montar, los efectos grandes del arma forjada se ocultan para no tapar la montura.
 ! Las monturas no llevan gemas: no hace falta forjarlas.
 

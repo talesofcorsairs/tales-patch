@@ -229,8 +229,8 @@ Apparel are cosmetic outfits from the IMP Mall and the Apparel Chests.
 =mounts|Mounts and Auras||
 * {16 mounts}: put one in the {Mount} slot of your inventory (Alt+E) to ride it. All give the same bonus: defense +50, HP and SP recovery +8 and speed +20. Only the look changes.
 * {Mount Chest}: a random mount, 6.25% each. In the {IMP Mall} (150 IMPs) or a {1%} drop of the Maelstrom guardians.
-* {5 auras}: put one in the {Aura} slot, under the mount. Looks only, no stats. Works together with wings and a mount.
-* {Aura Chest}: a random aura, 20% each. In the {IMP Mall} (60 IMPs) or in the {Award Center} on the site (930 credits).
+* {20 auras}: put one in the {Aura} slot, under the mount. Looks only, no stats. Works together with wings and a mount.
+* {Aura Chest}: a random aura, 5% each. In the {IMP Mall} (60 IMPs) or in the {Award Center} on the site (930 credits).
 * While you ride, the big effects of a forged weapon are hidden so they do not cover the mount.
 ! Mounts cannot hold gems, so there is no need to forge them.
 
