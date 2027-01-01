@@ -1661,3 +1661,14 @@ model/effect/tcotesov.lgo
 model/effect/tcotimao.lgo
 model/effect/tcotubar.lgo
 model/effect/tcserpe3d.lgo
+model/effect/tcofenix.lgo
+model/effect/tcofenas.lgo
+model/effect/tcoferas.lgo
+texture/effect/tcofenix.tga
+texture/effect/tcoferf1.tga
+texture/effect/tcoferf2.tga
+texture/effect/tcoferf3.tga
+texture/effect/tcoferf4.tga
+texture/effect/tcoferf5.tga
+texture/effect/tcoferf6.tga
+texture/effect/tcefenr.tga
