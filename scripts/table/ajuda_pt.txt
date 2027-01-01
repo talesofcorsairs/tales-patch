@@ -225,8 +225,8 @@ Apparel sao roupas de aparencia do IMP Mall e dos Apparel Chests.
 =mounts|Montarias e Auras||
 * {16 montarias}: ponha uma na casa {Mount} do inventario (Alt+E) para montar. Todas dao o mesmo bonus: defesa +50, recuperacao de HP e SP +8 e velocidade +20. So o visual muda.
 * {Mount Chest}: uma montaria aleatoria, 6,25% cada. No {IMP Mall} (150 IMPs) ou {1%} de drop dos chefoes do The Maelstrom.
-* {20 auras}: ponha uma na casa {Aura}, embaixo da montaria. So visual, sem atributos. Funciona junto com asas e montaria.
-* {Aura Chest}: uma aura aleatoria, 5% cada. No {IMP Mall} (60 IMPs) ou no {Award Center} do site (930 creditos).
+* {32 auras}, no chao ou saindo do corpo: ponha uma na casa {Aura}, embaixo da montaria. So visual, sem atributos. Funciona junto com asas e montaria.
+* {Aura Chest}: uma aura aleatoria, cerca de 3% cada. No {IMP Mall} (60 IMPs) ou no {Award Center} do site (930 creditos).
 * Montado, os efeitos grandes da arma forjada ficam escondidos para nao cobrir a montaria.
 ! Montaria nao recebe gema: nao precisa forjar.
 
