@@ -158,7 +158,7 @@ Los portales abren cada {3 horas} (00:00, 03:00, 06:00...) y quedan abiertos 1 h
 * Cada 5 pisos rompes 1 de 3 barriles y ganas una {reliquia} hasta el final del descenso. Cada 10 pisos queda un {ancla} en cuanto cae el guardian: tu proximo descenso de la semana empieza ahi, aunque caigas despues.
 * Cada lunes cambian las {corrientes}: dos reglas de la semana (mas vida, mas dano, menos tiempo...).
 * Premios: {50 de reputacion} cada 5 pisos nuevos en la semana y {300} en tu primera victoria de la semana en el piso 50. Los records y victorias salen en el juego y en Discord.
-* Cada {guardian} suelta en el suelo un premio solo tuyo, una vez por semana en cada piso 10/20/30/40/50: gemas, oro directo a tu bolsa, Fairy Box, Strengthening o Hi-Amplifier, {1%} de Refining Gem y {1%} de Mount Chest. Solo tu recoges el tuyo durante 10 minutos. El Mob Info del guardian muestra el premio.
+* Cada {guardian} suelta en el suelo un premio solo tuyo, una vez por semana en cada piso 10/20/30/40/50: gemas, oro directo a tu bolsa, Fairy Box, Strengthening o Hi-Amplifier, {1%} de Refining Gem y {0,1%} de Mount Chest. Solo tu recoges el tuyo durante 10 minutos. El Mob Info del guardian muestra el premio.
 * {Top 3 de la semana} (piso 10 o mas): titulo por 7 dias, desde el lunes. En empate gana el descenso mas rapido, contando solo los que empiezan en el piso 1: usa {Dive from depth 1} con Morwen, tu ancla sigue guardada.
 * Logros en el {Captain's Journal} (Alt+J) en los pisos {10}, {25} y {50}, con titulos permanentes.
 * Sin grupo? {Find a crew} con Morwen pone tu nombre en un tablero por 30 minutos y muestra quien busca y puede bajar contigo.
@@ -223,8 +223,8 @@ Los apparel son ropas de apariencia del IMP Mall y de los Apparel Chests.
 * Registra los sets en el {Wardrobe} para tener bonos en la cuenta.
 
 =mounts|Monturas y Auras||
-* {16 monturas}: pon una en la casilla {Mount} del inventario (Alt+E) para montarla. Todas dan lo mismo: defensa +50, recuperacion de HP y SP +8 y velocidad +20. Solo cambia la apariencia.
-* {Mount Chest}: una montura al azar, 6,25% cada una. En el {IMP Mall} (150 IMPs) o {1%} de drop de los guardianes de The Maelstrom.
+* {28 monturas}: pon una en la casilla {Mount} del inventario (Alt+E) para montarla. Todas dan lo mismo: defensa +50, recuperacion de HP y SP +8 y velocidad +20. Solo cambia la apariencia.
+* {Mount Chest}: una montura al azar, cerca del 3,6% cada una. En el {IMP Mall} (150 IMPs) o {0,1%} de drop de los guardianes de The Maelstrom.
 * {32 auras}, en el suelo o saliendo de tu cuerpo: pon una en la casilla {Aura}, debajo de la montura. Solo visual, sin atributos. Funciona junto con alas y montura.
 * {Aura Chest}: un aura al azar, cerca del 3% cada una. En el {IMP Mall} (60 IMPs) o en el {Award Center} del sitio (930 creditos).
 * Al montar, los efectos grandes del arma forjada se ocultan para no tapar la montura.
