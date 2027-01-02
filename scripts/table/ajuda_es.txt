@@ -112,6 +112,7 @@ Cada {lunes} cada personaje (Nv 10+) recibe {6 contratos}: cazas, un jefe buscad
 Cada dia 1 empieza una nueva {temporada}, con {30 niveles}.
 * Gana puntos jugando: conexion, diarias, semanales, Bounties, World Boss, Guerra de Gremios y Hexathlon.
 * El {Captain's Pass} (60 IMPs) libera los premios. El nivel 30 da un Apparel Chest de tu personaje y el titulo {Tidecaller}.
+* El Captain's Pass tiene 5 {Great fruits} (+2 niveles del hada cada una) y {50.000, 100.000 y 150.000 de oro} en los niveles 1, 11 y 21.
 * Los premios no reclamados antes del fin de la temporada se pierden.
 
 =wardrobe|Wardrobe||
@@ -181,6 +182,8 @@ Los Mini Bosses reaparecen cada {30 minutos} y sueltan buenos objetos y gemas. E
 =pvp|Chaos Argent y Sacred War||
 * {Chaos Argent}: 01:00, 07:00, 13:00 y 19:00. Nv 20+, solo, sin grupo. Necesita la {Medal of Valor} (Arena Administrator, Argent 2210, 2893, 50.000 de oro).
 * En {Chaos Argent}, el marcador bajo el minimapa muestra el tiempo, quien sigue vivo, tus bajas y el {top 5}.
+* Cada minuto el chat muestra cuantos de cada {gremio} siguen vivos.
+* La {barra de vida} bajo cada jugador siempre esta visible: {verde} para aliados y en paz, {roja} para enemigos.
 * Al terminar la ronda, el {top 3 en bajas} gana {300, 200 y 100 de reputacion} (minimo 3 bajas a 2 jugadores distintos). Llega aunque ya hayas salido.
 ! No cuentan las bajas a tu propia cuenta o conexion, a jugadores con mas de 20 niveles menos, ni al mismo jugador antes de 2 minutos (maximo 5 veces por ronda).
 * {Sacred War}: cada 4 horas, desde las 03:00.

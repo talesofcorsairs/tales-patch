@@ -116,6 +116,7 @@ Every {Monday} each character (Lv 10+) gets {6 contracts}: hunts, a wanted boss,
 A new {season} starts on the 1st of every month, with {30 levels}.
 * Earn points by playing: login, dailies, weeklies, Bounties, World Boss, Guild War and Hexathlon.
 * The {Captain's Pass} (60 IMPs) unlocks the rewards. Level 30 gives an Apparel Chest of your character and the {Tidecaller} title.
+* The Captain's Pass has 5 {Great fruits} (+2 fairy levels each) and {50,000, 100,000 and 150,000 gold} at levels 1, 11 and 21.
 * Rewards not claimed before the season ends are lost.
 
 =wardrobe|Wardrobe||
@@ -185,6 +186,8 @@ Mini Bosses respawn every {30 minutes} and drop good items and gems. Timers show
 =pvp|Chaos Argent and Sacred War||
 * {Chaos Argent}: 01:00, 07:00, 13:00 and 19:00. Lv 20+, solo, no party. Needs the {Medal of Valor} (Arena Administrator, Argent 2210, 2893, 50,000 gold).
 * At {Chaos Argent}, the board under the minimap shows the time left, who is alive, your kills and the {top 5}.
+* Every minute the chat shows how many of each {guild} are still alive.
+* The {HP bar} under every player is always visible: {green} for allies and peace, {red} for enemies.
 * When the round ends, the {top 3 in kills} earn {300, 200 and 100 reputation} (at least 3 kills on 2 different players). It arrives even if you already left.
 ! Kills on your own account or connection, on players more than 20 levels below you, or on the same player within 2 minutes do not count (5 times per round at most).
 * {Sacred War}: every 4 hours, from 03:00.
